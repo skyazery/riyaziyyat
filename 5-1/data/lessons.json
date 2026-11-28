@@ -1,0 +1,1864 @@
+{
+ "191": {
+  "scenes": [
+   {
+    "say": "Çoxrəqəmli ədədi sağdan üç-üç siniflərə ayırırıq.",
+    "audio": "ade12357f9",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l191_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təkliklər, minliklər və milyonlar sinfi.",
+    "audio": "0ea25cbd99",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l191_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l191_03.webp",
+      "at": 0.23,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l191_04.webp",
+      "at": 0.555,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Belə oxunur: iki milyon üç yüz qırx beş min altı yüz yeddi.",
+    "audio": "064a66b4c0",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l191_05.webp",
+      "at": 0.183,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l191_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "192": {
+  "scenes": [
+   {
+    "say": "Rəqəmlərinin sayı çox olan natural ədəd böyükdür: 1000000 böyükdür 999999-dan.",
+    "audio": "369051e011",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l192_01.webp",
+      "at": 0.292,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Rəqəmlərin sayı eyni olanda soldan başlayaraq müqayisə edirik: 3456789 və 3465789.",
+    "audio": "47f3e450d9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l192_02.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l192_03.webp",
+      "at": 0.134,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onminliklərdə 5 kiçikdir 6-dan. Deməli, 3456789 kiçikdir 3465789-dan.",
+    "audio": "86d74c083e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l192_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l192_05.webp",
+      "at": 0.196,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l192_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "193": {
+  "scenes": [
+   {
+    "say": "4678-i yüzlüklərə qədər yuvarlaqlaşdıraq. Yüzlüklərdən sağdakı rəqəmə baxırıq: 7.",
+    "audio": "be10047923",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l193_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l193_02.webp",
+      "at": 0.703,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "7 – 5, 6, 7, 8, 9-dan biridir. Yüzlüklər bir vahid artır: 6 olur 7.",
+    "audio": "c8d3171a6f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l193_03.webp",
+      "at": 0.052,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sağdakı rəqəmlər sıfırla əvəz olunur: 4678 təqribən 4700.",
+    "audio": "6819f2f5b7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l193_04.webp",
+      "at": 0.684,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l193_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "194": {
+  "scenes": [
+   {
+    "say": "Eyni mərtəbələri bir-birinin altında yazırıq: 35648 üstəgəl 12371.",
+    "audio": "143fae420d",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l194_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hesablamanı təkliklərdən başlayırıq. Cavab 48019.",
+    "audio": "e3d1e9ee55",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l194_02.webp",
+      "at": 0.139,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l194_03.webp",
+      "at": 0.502,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Toplananların yerini dəyişdikdə cəm dəyişmir: a üstəgəl b bərabərdir b üstəgəl a.",
+    "audio": "6174b55de9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l194_04.webp",
+      "at": 0.14,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l194_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "195": {
+  "scenes": [
+   {
+    "say": "Ədədin kvadratı onun özünə vurulmasıdır: 5-in kvadratı 5 vur 5, yəni 25.",
+    "audio": "2c2060b2e3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l195_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l195_02.webp",
+      "at": 0.631,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ədədin kubu üç dəfə özünə vurulmasıdır: 2-nin kubu 2 vur 2 vur 2, yəni 8.",
+    "audio": "d4c371b382",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l195_03.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l195_04.webp",
+      "at": 0.585,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kvadratın sahəsi tərəfin kvadratına, kubun həcmi tilin kubuna bərabərdir.",
+    "audio": "02f20df77b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l195_05.webp",
+      "at": 0.103,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l195_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "196": {
+  "scenes": [
+   {
+    "say": "9072 böl 9 bərabərdir 1008.",
+    "audio": "14957223e3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l196_01.webp",
+      "at": 0.1,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bölməni yoxlamaq üçün qisməti bölənə vururuq: 1008 vur 9 bərabərdir 9072.",
+    "audio": "76839c5735",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l196_02.webp",
+      "at": 0.336,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Vurmanı yoxlamaq üçün isə hasili vuruqlardan birinə bölürük.",
+    "audio": "e6a2474fc4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l196_03.webp",
+      "at": 0.397,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l196_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "197": {
+  "scenes": [
+   {
+    "say": "Mötərizə yoxdursa, əvvəl vurma: 48 çıx 6 vur 7. 6 vur 7 bərabərdir 42, 48 çıx 42 bərabərdir 6.",
+    "audio": "3f9ee354b3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l197_01.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l197_02.webp",
+      "at": 0.427,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mötərizə varsa, əvvəl mötərizənin içi: 48 çıx 6, vur 7. 42 vur 7 bərabərdir 294.",
+    "audio": "da995ab96e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l197_03.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l197_04.webp",
+      "at": 0.562,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Qüvvətə yüksəltmə vurmadan da əvvəl gəlir.",
+    "audio": "4d4ca15a0a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l197_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l197_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "198": {
+  "scenes": [
+   {
+    "say": "3 ədədi 12-nin bölənidir, çünki 12 böl 3 bərabərdir 4, qalıq yoxdur.",
+    "audio": "cfb99be6a5",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l198_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l198_02.webp",
+      "at": 0.424,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "12 ədədi isə 3-ün bölünənidir.",
+    "audio": "cb58f637ca",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l198_03.webp",
+      "at": 0.609,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Rəqəmlərinin cəmi 3-ə bölünürsə, ədəd 3-ə bölünür: 471 – 4 üstəgəl 7 üstəgəl 1 bərabərdir 12.",
+    "audio": "13e1b1934e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l198_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l198_05.webp",
+      "at": 0.827,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l198_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "199": {
+  "scenes": [
+   {
+    "say": "Surəti məxrəcindən kiçik olan kəsr düzgün kəsrdir: 4/5 kiçikdir 1-dən.",
+    "audio": "c70d0344a7",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l199_01.webp",
+      "at": 0.605,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Surəti məxrəcindən böyük olan kəsr düzgün olmayan kəsrdir: 7/5 böyükdür 1-dən.",
+    "audio": "30f718fa58",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l199_02.webp",
+      "at": 0.632,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onu qarışıq ədəd kimi yazmaq olar: 7/5 bərabərdir 1 tam 2/5.",
+    "audio": "78d65e0644",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l199_03.webp",
+      "at": 0.018,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l199_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "200": {
+  "scenes": [
+   {
+    "say": "2/3 və 3/4-ü müqayisə edək. Məxrəclər müxtəlifdir.",
+    "audio": "e1f66dd706",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l200_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ortaq məxrəcə gətiririk: 2/3 bərabərdir 8/12, 3/4 bərabərdir 9/12.",
+    "audio": "574c377315",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l200_02.webp",
+      "at": 0.417,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l200_03.webp",
+      "at": 0.805,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Deməli, 2/3 kiçikdir 3/4-dən.",
+    "audio": "de9b85ce77",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l200_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l200_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "201": {
+  "scenes": [
+   {
+    "say": "1/2 üstəgəl 1/3. Ortaq məxrəc 6-dır.",
+    "audio": "5ea70b2df4",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l201_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l201_02.webp",
+      "at": 0.538,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1/2 bərabərdir 3/6, 1/3 bərabərdir 2/6.",
+    "audio": "b9e46d7045",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l201_03.webp",
+      "at": 0.293,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Surətləri toplayırıq: 3/6 üstəgəl 2/6 bərabərdir 5/6.",
+    "audio": "1abfe5d1d1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l201_04.webp",
+      "at": 0.098,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l201_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "202": {
+  "scenes": [
+   {
+    "say": "3 tam 2/7 üstəgəl 4 tam 6/7.",
+    "audio": "b978b58123",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l202_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tam hissələri ayrıca, kəsr hissələri ayrıca toplayırıq: 7 tam 8/7.",
+    "audio": "99955abc66",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l202_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l202_03.webp",
+      "at": 0.236,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l202_04.webp",
+      "at": 0.651,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "8/7 düzgün olmayan kəsrdir: ondan 1 tam ayırırıq. Cavab 8 tam 1/7.",
+    "audio": "2405338fef",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l202_05.webp",
+      "at": 0.65,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l202_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "203": {
+  "scenes": [
+   {
+    "say": "4 tam 1/4 çıx 1 tam 3/4. 1/4-dən 3/4 çıxmaq olmur.",
+    "audio": "f5d4ae26b8",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l203_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tam hissədən bir vahid ayırırıq: 4 tam 1/4 bərabərdir 3 tam 5/4.",
+    "audio": "e0ac09e3c5",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l203_02.webp",
+      "at": 0.242,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 tam 5/4 çıx 1 tam 3/4 bərabərdir 2 tam 2/4, yəni 2 tam 1/2.",
+    "audio": "994587db1a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l203_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l203_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "204": {
+  "scenes": [
+   {
+    "say": "Kəsrləri vurmaq üçün surəti surətə, məxrəci məxrəcə vururuq.",
+    "audio": "6e17945795",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l204_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2 vur 4 bərabərdir 8, 3 vur 5 bərabərdir 15: cavab 8/15.",
+    "audio": "de471d3031",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l204_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kəsri natural ədədə vurduqda surəti həmin ədədə vururuq: 2/7 vur 3 bərabərdir 6/7.",
+    "audio": "8e93ccde24",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l204_03.webp",
+      "at": 0.029,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l204_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "205": {
+  "scenes": [
+   {
+    "say": "1 tam 1/3 vur 1 tam 1/2.",
+    "audio": "a0c27b919a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l205_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Qarışıq ədədləri düzgün olmayan kəsr şəklində yazırıq: 4/3 vur 3/2.",
+    "audio": "ae3a074da4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l205_02.webp",
+      "at": 0.655,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "4 vur 3 bərabərdir 12, 3 vur 2 bərabərdir 6. 12/6 bərabərdir 2.",
+    "audio": "b540b31687",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l205_03.webp",
+      "at": 0.632,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l205_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "206": {
+  "scenes": [
+   {
+    "say": "3/4 kəsrinin tərsi 4/3 kəsridir: surət və məxrəc yer dəyişir.",
+    "audio": "e1aa1f4a80",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l206_01.webp",
+      "at": 0.233,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kəsri kəsrə bölmək üçün bölünəni bölənin tərsinə vururuq: 2/5 böl 4/7 bərabərdir 2/5 vur 7/4.",
+    "audio": "e4ef6b827a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l206_02.webp",
+      "at": 0.429,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "14/20, ixtisar etsək 7/10.",
+    "audio": "929b8d7d9b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l206_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l206_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "207": {
+  "scenes": [
+   {
+    "say": "4 tam 1/2 böl 1 tam 1/2.",
+    "audio": "586413d4f7",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l207_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Düzgün olmayan kəsr şəklində yazırıq: 9/2 böl 3/2.",
+    "audio": "035c4ba5e6",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l207_02.webp",
+      "at": 0.541,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bölənin tərsinə vururuq: 9/2 vur 2/3 bərabərdir 3.",
+    "audio": "7085c986b0",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l207_03.webp",
+      "at": 0.204,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l207_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "208": {
+  "scenes": [
+   {
+    "say": "60-ın 2/3 hissəsini tapaq.",
+    "audio": "c28bbe7b48",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l208_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ədədi həmin kəsrə vururuq: 60 vur 2/3 bərabərdir 40.",
+    "audio": "fd1946327e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l208_02.webp",
+      "at": 0.246,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1/4 hissəsi 12 olan ədədi tapmaq üçün 12-ni 1/4-ə bölürük: 48.",
+    "audio": "6cbde63b4b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l208_03.webp",
+      "at": 0.748,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l208_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "209": {
+  "scenes": [
+   {
+    "say": "1,125 ədədinə baxaq.",
+    "audio": "f0517202ae",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l209_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Vergüldən sonra birinci rəqəm ondabirləri, ikinci yüzdəbirləri, üçüncü mindəbirləri göstərir.",
+    "audio": "31449b1311",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l209_02.webp",
+      "at": 0.292,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l209_03.webp",
+      "at": 0.507,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l209_04.webp",
+      "at": 0.733,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1,125 bərabərdir 1 üstəgəl 0,1 üstəgəl 0,02 üstəgəl 0,005. Oxunur: bir tam mində yüz iyirmi beş.",
+    "audio": "7d36818271",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l209_05.webp",
+      "at": 0.152,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l209_06.webp",
+      "at": 0.755,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l209_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "210": {
+  "scenes": [
+   {
+    "say": "Əvvəl tam hissələri, sonra ondabirləri, yüzdəbirləri müqayisə edirik: 2,47 kiçikdir 2,5-dən.",
+    "audio": "533d6759fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l210_01.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l210_02.webp",
+      "at": 0.185,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onluq kəsrin sağına sıfır yazdıqda kəsr dəyişmir: 0,8 bərabərdir 0,80.",
+    "audio": "b01de2f5b6",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l210_03.webp",
+      "at": 0.156,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l210_04.webp",
+      "at": 0.341,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l210_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "211": {
+  "scenes": [
+   {
+    "say": "3,47-ni ondabirlərə qədər yuvarlaqlaşdıraq. Sağdakı rəqəm 7-dir.",
+    "audio": "904c5c5086",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l211_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l211_02.webp",
+      "at": 0.696,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "7 böyükdür 5-dən: ondabirlər bir vahid artır, 4 olur 5.",
+    "audio": "d451388325",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l211_03.webp",
+      "at": 0.647,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sağdakı rəqəmlər atılır: 3,47 təqribən 3,5.",
+    "audio": "34ba58368f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l211_04.webp",
+      "at": 0.625,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l211_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "212": {
+  "scenes": [
+   {
+    "say": "3/4-ü onluq kəsrə çevirək: məxrəci 100 olan kəsr şəklində yazırıq.",
+    "audio": "cd185773bf",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l212_01.webp",
+      "at": 0.432,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Surəti məxrəcə bölmək də olar: 3 böl 4 bərabərdir 0,75.",
+    "audio": "f98ff4fe82",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l212_02.webp",
+      "at": 0.151,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "0,6-nı adi kəsr şəklində yazıb ixtisar edirik: 6/10 bərabərdir 3/5.",
+    "audio": "54cdd6cd8f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l212_03.webp",
+      "at": 0.636,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l212_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "213": {
+  "scenes": [
+   {
+    "say": "3,45 üstəgəl 2,70. Vergül vergülün altında olmaqla yazırıq.",
+    "audio": "52037eeaa5",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l213_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l213_02.webp",
+      "at": 0.544,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Natural ədədlər kimi toplayırıq.",
+    "audio": "13d8ecd6de",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l213_03.webp",
+      "at": 0.605,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Cavabda vergülü həmin yerdə qoyuruq: 6,15.",
+    "audio": "821657d941",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l213_04.webp",
+      "at": 0.097,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l213_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "214": {
+  "scenes": [
+   {
+    "say": "10-a vurduqda vergülü 1 rəqəm sağa keçiririk: 3,45 vur 10 bərabərdir 34,5.",
+    "audio": "2b925ed5df",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l214_01.webp",
+      "at": 0.661,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l214_02.webp",
+      "at": 0.254,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "100-ə böldükdə vergülü 2 rəqəm sola keçiririk: 7,5 böl 100 bərabərdir 0,075.",
+    "audio": "3c64cb7267",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l214_03.webp",
+      "at": 0.635,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l214_04.webp",
+      "at": 0.256,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Neçə sıfır varsa, vergül o qədər yer dəyişir.",
+    "audio": "fccdbdf6b3",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l214_05.webp",
+      "at": 0.069,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l214_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "215": {
+  "scenes": [
+   {
+    "say": "0,35 vur 6. Vergülə fikir vermədən vururuq: 35 vur 6 bərabərdir 210.",
+    "audio": "67e4c42473",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l215_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l215_02.webp",
+      "at": 0.517,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "0,35-də vergüldən sonra 2 rəqəm var. Hasildə sağdan 2 rəqəmi ayırırıq: 2,10.",
+    "audio": "eb430b51bf",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l215_03.webp",
+      "at": 0.813,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sondakı sıfırı atmaq olar: 2,1.",
+    "audio": "379867fe86",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l215_04.webp",
+      "at": 0.291,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l215_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "216": {
+  "scenes": [
+   {
+    "say": "1,5 vur 0,4. Vergülsüz vururuq: 15 vur 4 bərabərdir 60.",
+    "audio": "804325aea1",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l216_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l216_02.webp",
+      "at": 0.423,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hər iki vuruqda vergüldən sonra cəmi 2 rəqəm var. Hasildə 2 rəqəm ayırırıq: 0,60.",
+    "audio": "f01d7e0f14",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l216_03.webp",
+      "at": 0.278,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yəni 1,5 vur 0,4 bərabərdir 0,6.",
+    "audio": "d2ca0f71bf",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l216_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l216_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "217": {
+  "scenes": [
+   {
+    "say": "8,4 böl 4. Tam hissəni bölürük: 8 böl 4 bərabərdir 2. Qismətdə vergül qoyuruq.",
+    "audio": "6c6b2e511e",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l217_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l217_02.webp",
+      "at": 0.833,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra 4 böl 4 bərabərdir 1. Cavab 2,1.",
+    "audio": "e1765b5319",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l217_03.webp",
+      "at": 0.563,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Lazım olsa, sağa sıfır yazırıq: 3 böl 8 bərabərdir 0,375.",
+    "audio": "21d582446a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l217_04.webp",
+      "at": 0.154,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l217_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "218": {
+  "scenes": [
+   {
+    "say": "4,8 böl 0,6. Böləndə vergüldən sonra 1 rəqəm var.",
+    "audio": "e917bf05a4",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l218_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hər ikisində vergülü 1 rəqəm sağa keçiririk: 48 böl 6.",
+    "audio": "3dc9be95b9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l218_02.webp",
+      "at": 0.421,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "48 böl 6 bərabərdir 8.",
+    "audio": "68ec76f698",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l218_03.webp",
+      "at": 0.493,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l218_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "219": {
+  "scenes": [
+   {
+    "say": "1/2 üstəgəl 0,3. Biri adi, biri onluq kəsrdir.",
+    "audio": "6228312d53",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l219_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hər ikisini onluq kəsrə gətiririk: 1/2 bərabərdir 0,5.",
+    "audio": "75db35ba3d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l219_02.webp",
+      "at": 0.707,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "0,5 üstəgəl 0,3 bərabərdir 0,8.",
+    "audio": "b1a11ba822",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l219_03.webp",
+      "at": 0.548,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l219_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "220": {
+  "scenes": [
+   {
+    "say": "Bir faiz tamın yüzdə bir hissəsidir: 1/100 bərabərdir 1%.",
+    "audio": "eeb70876c7",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l220_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l220_02.webp",
+      "at": 0.509,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "100 hissədən 17-si 17%-dir.",
+    "audio": "a3db7d2aa5",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l220_03.webp",
+      "at": 0.266,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l220_04.webp",
+      "at": 0.551,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onluq kəsri faizlə yazmaq üçün 100-ə vururuq: 0,43 bərabərdir 43%.",
+    "audio": "2b6293534f",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l220_05.webp",
+      "at": 0.359,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l220_06.webp",
+      "at": 0.454,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l220_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "221": {
+  "scenes": [
+   {
+    "say": "200-ün 15%-ni tapaq.",
+    "audio": "da39b36338",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l221_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Faizi onluq kəsr şəklində yazırıq: 15% bərabərdir 0,15. 200 vur 0,15 bərabərdir 30.",
+    "audio": "35f57ffee7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l221_02.webp",
+      "at": 0.017,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l221_03.webp",
+      "at": 0.587,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Və ya 200-ü 100-ə bölüb 15-ə vururuq: 2 vur 15 bərabərdir 30.",
+    "audio": "ce7737b039",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l221_04.webp",
+      "at": 0.175,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l221_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "222": {
+  "scenes": [
+   {
+    "say": "Ədədin 25%-i 12-dir. Ədədi tapaq.",
+    "audio": "f77b82a83a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l222_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "12-ni faizin onluq kəsr şəklinə bölürük: 12 böl 0,25 bərabərdir 48.",
+    "audio": "cc5c55b888",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l222_02.webp",
+      "at": 0.307,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Və ya 12-ni 25-ə bölüb 100-ə vururuq: 48.",
+    "audio": "559029a794",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l222_03.webp",
+      "at": 0.222,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l222_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "223": {
+  "scenes": [
+   {
+    "say": "80-i 10% artırmaq üçün onun 110%-ni tapırıq: 80 vur 1,1 bərabərdir 88.",
+    "audio": "56a943d579",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l223_01.webp",
+      "at": 0.05,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l223_02.webp",
+      "at": 0.489,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "200-ü 25% azaltmaq üçün onun 75%-ni tapırıq: 200 vur 0,75 bərabərdir 150.",
+    "audio": "98333b5405",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l223_03.webp",
+      "at": 0.05,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l223_04.webp",
+      "at": 0.514,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l223_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1709 @@
+{
+ "117": {
+  "scenes": [
+   {
+    "say": "Kəsişən düz xətlər bir nöqtədə kəsişir.",
+    "audio": "333df7ccf4",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l117_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l117_02.webp",
+      "at": 0.749,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Paralel düz xətlər kəsişmir.",
+    "audio": "c2cf8f501c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l117_03.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l117_04.webp",
+      "at": 0.623,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Perpendikulyar düz xətlər düz bucaq əmələ gətirir.",
+    "audio": "815ce5283e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l117_05.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l117_06.webp",
+      "at": 0.48,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l117_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "122": {
+  "scenes": [
+   {
+    "say": "Mötərizədə 3 üstəgəl 9, vur 5.",
+    "audio": "6c96c1d5e9",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l122_01.webp",
+      "at": 0.1,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l122_02.webp",
+      "at": 0.4,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hər toplananı 5-ə vururuq: 3 vur 5 bərabərdir 15, 9 vur 5 bərabərdir 45.",
+    "audio": "057f24656a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l122_03.webp",
+      "at": 0.278,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l122_04.webp",
+      "at": 0.597,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hasilləri toplayırıq: 15 üstəgəl 45 bərabərdir 60.",
+    "audio": "991424eb08",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l122_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l122_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "123": {
+  "scenes": [
+   {
+    "say": "32 vur 4-ü alt-alta vuraq.",
+    "audio": "06f2456570",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l123_01.webp",
+      "at": 0.1,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Əvvəlcə təklikləri vururuq: 2 vur 4 bərabərdir 8.",
+    "audio": "54047dce9b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l123_02.webp",
+      "at": 0.099,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l123_03.webp",
+      "at": 0.658,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra onluqları: 3 vur 4 bərabərdir 12. Cavab 128.",
+    "audio": "e0e36052d8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l123_04.webp",
+      "at": 0.049,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l123_05.webp",
+      "at": 0.369,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l123_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "124": {
+  "scenes": [
+   {
+    "say": "234 vur 2.",
+    "audio": "ed60612751",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l124_01.webp",
+      "at": 0.1,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təkliklər: 4 vur 2 bərabərdir 8.",
+    "audio": "d76aa9c367",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l124_02.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l124_03.webp",
+      "at": 0.528,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onluqlar: 3 vur 2 bərabərdir 6.",
+    "audio": "e6fe8f65b7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l124_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l124_05.webp",
+      "at": 0.521,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yüzlüklər: 2 vur 2 bərabərdir 4. Cavab 468.",
+    "audio": "da1de11b26",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l124_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l124_07.webp",
+      "at": 0.299,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l124_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "125": {
+  "scenes": [
+   {
+    "say": "13 keks var. Hər boşqaba 3 keks qoyuruq.",
+    "audio": "894a54f863",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l125_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "4 boşqab doldu, 1 keks qaldı.",
+    "audio": "feb4f15800",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l125_02.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l125_03.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l125_04.webp",
+      "at": 0.16666666666666669,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l125_05.webp",
+      "at": 0.2833333333333334,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l125_06.webp",
+      "at": 0.4,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l125_07.webp",
+      "at": 0.774,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "13 böl 3 bərabərdir 4, qalıq 1. Qalıq həmişə böləndən kiçikdir.",
+    "audio": "4f97f8dcb6",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l125_08.webp",
+      "at": 0.147,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l125_09.webp",
+      "at": 0.536,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l125_10.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "126": {
+  "scenes": [
+   {
+    "say": "76 böl 2. Bu, 7 onluq və 6 təklikdir.",
+    "audio": "c5017d3032",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l126_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l126_02.webp",
+      "at": 0.416,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "7 onluğu 2-yə bölürük: hər tərəfə 3 onluq, 1 onluq qalır.",
+    "audio": "dc15dc8b39",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l126_03.webp",
+      "at": 0.404,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l126_04.webp",
+      "at": 0.874,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Qalan onluğu 10 təkliyə açırıq: 16 təklik. 16 böl 2 bərabərdir 8.",
+    "audio": "097a6555b9",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l126_05.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l126_06.webp",
+      "at": 0.748,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hər tərəfdə 3 onluq və 8 təklik: 76 böl 2 bərabərdir 38.",
+    "audio": "571ee17a00",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l126_07.webp",
+      "at": 0.687,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l126_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "127": {
+  "scenes": [
+   {
+    "say": "732 böl 3.",
+    "audio": "b7a37a67f8",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l127_01.webp",
+      "at": 0.1,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yüzlüklər: 7 böl 3 bərabərdir 2, qalıq 1 yüzlük.",
+    "audio": "1d4f124071",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l127_02.webp",
+      "at": 0.155,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onluqlar: 13 böl 3 bərabərdir 4, qalıq 1 onluq.",
+    "audio": "2ac9cd02f8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l127_03.webp",
+      "at": 0.141,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təkliklər: 12 böl 3 bərabərdir 4. Cavab 244.",
+    "audio": "d3e3fd503b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l127_04.webp",
+      "at": 0.132,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l127_05.webp",
+      "at": 0.601,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l127_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "128": {
+  "scenes": [
+   {
+    "say": "52 vur 9. 52-ni 50 və 2-yə ayırırıq.",
+    "audio": "eb888be604",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l128_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l128_02.webp",
+      "at": 0.805,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "450 üstəgəl 18 bərabərdir 468.",
+    "audio": "c6a4634149",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l128_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "39 vur 6. 39 – bu, 40 çıx 1-dir: 240 çıx 6 bərabərdir 234.",
+    "audio": "db92b06fd1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l128_04.webp",
+      "at": 0.338,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l128_05.webp",
+      "at": 0.503,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l128_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "129": {
+  "scenes": [
+   {
+    "say": "Zolağı 4 bərabər hissəyə bölürük.",
+    "audio": "a688ec41d2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l129_01.webp",
+      "at": 0.1,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Bir hissəni rəngləyirik. Bu, dörddə birdir.",
+    "audio": "d7319b8170",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l129_02.webp",
+      "at": 0.236,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l129_03.webp",
+      "at": 0.631,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Xəttin altındakı ədəd məxrəcdir: tam neçə hissəyə bölünüb.",
+    "audio": "2fc446fa56",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l129_04.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l129_05.webp",
+      "at": 0.342,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Üstdəki ədəd surətdir: neçə hissə götürülüb.",
+    "audio": "da89e179ba",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l129_06.webp",
+      "at": 0.253,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l129_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "130": {
+  "scenes": [
+   {
+    "say": "7 bayraq var. Onlardan 3-ü yaşıldır.",
+    "audio": "a9448ae761",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l130_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l130_02.webp",
+      "at": 0.614,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yaşıl bayraqlar bütün bayraqların yeddidə üç hissəsidir.",
+    "audio": "492b4c44aa",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l130_03.webp",
+      "at": 0.569,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "8-in yarısını tapmaq üçün 8-i 2-yə bölürük: 8 böl 2 bərabərdir 4.",
+    "audio": "dbe70bdb11",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l130_04.webp",
+      "at": 0.083,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l130_05.webp",
+      "at": 0.612,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l130_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "131": {
+  "scenes": [
+   {
+    "say": "İki zolaq 6 bərabər hissəyə bölünüb.",
+    "audio": "c79d5cdf51",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l131_01.webp",
+      "at": 0.1,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Birində 5 hissə, o birində 2 hissə rənglənib: altıda beş və altıda iki.",
+    "audio": "a323034209",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l131_02.webp",
+      "at": 0.073,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l131_03.webp",
+      "at": 0.353,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l131_04.webp",
+      "at": 0.633,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l131_05.webp",
+      "at": 0.82,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Məxrəclər bərabərdirsə, surəti böyük olan kəsr böyükdür.",
+    "audio": "ccbc897098",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l131_06.webp",
+      "at": 0.801,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l131_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "132": {
+  "scenes": [
+   {
+    "say": "10 yüzlük 1 minlik edir.",
+    "audio": "ec2c7a5ade",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l132_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l132_02.webp",
+      "at": 0.48,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2324 ədədində sağdan dördüncü rəqəm minlikləri göstərir: 2 minlik.",
+    "audio": "af68e16810",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l132_03.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l132_04.webp",
+      "at": 0.447,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2324 bərabərdir 2000 üstəgəl 300 üstəgəl 20 üstəgəl 4.",
+    "audio": "4932efd358",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l132_05.webp",
+      "at": 0.272,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l132_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "133": {
+  "scenes": [
+   {
+    "say": "1 manat 100 qəpikdir. 2 manat 68 qəpik 268 qəpikdir.",
+    "audio": "fbe5f70683",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l133_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l133_02.webp",
+      "at": 0.251,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "268 qəpik üstəgəl 345 qəpik bərabərdir 613 qəpik.",
+    "audio": "2cdf428edf",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l133_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "613 qəpik – 6 manat 13 qəpikdir.",
+    "audio": "e1a585d976",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l133_04.webp",
+      "at": 0.429,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l133_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "134": {
+  "scenes": [
+   {
+    "say": "Satıb əldə etdiyimiz pul gəlirdir: 150 manat.",
+    "audio": "67c5088a07",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l134_01.webp",
+      "at": 0.46,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Xərclədiyimiz pul xərcdir: 90 manat.",
+    "audio": "fc9cb070ee",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l134_02.webp",
+      "at": 0.405,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Gəlirdən xərci çıxanda qazanc qalır: 150 çıx 90 bərabərdir 60 manat.",
+    "audio": "effc23a604",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l134_03.webp",
+      "at": 0.424,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l134_04.webp",
+      "at": 0.252,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l134_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "135": {
+  "scenes": [
+   {
+    "say": "Xətkeşdə 1 santimetr 10 kiçik bölgüdür. Hər bölgü 1 millimetrdir.",
+    "audio": "372cd9212c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l135_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l135_02.webp",
+      "at": 0.299,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l135_03.webp",
+      "at": 0.777,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1 desimetr 10 santimetrdir. 1 metr 10 desimetr, yəni 100 santimetrdir.",
+    "audio": "3e2c9adc98",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l135_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l135_05.webp",
+      "at": 0.372,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1 kilometr 1000 metrdir.",
+    "audio": "57c85da703",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l135_06.webp",
+      "at": 0.1,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l135_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "136": {
+  "scenes": [
+   {
+    "say": "Düzbucaqlının tərəfləri 6 santimetr və 3 santimetrdir.",
+    "audio": "5bf61a1856",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l136_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l136_02.webp",
+      "at": 0.377,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tərəflərin cəmi perimetrdir: 6 üstəgəl 3 üstəgəl 6 üstəgəl 3 bərabərdir 18 santimetr.",
+    "audio": "14d61156e4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l136_03.webp",
+      "at": 0.26,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Fiqurun tutduğu kvadrat xanaların sayı sahədir: 18 xana.",
+    "audio": "4b3fe188e0",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l136_04.webp",
+      "at": 0.218,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l136_05.webp",
+      "at": 0.583,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l136_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "137": {
+  "scenes": [
+   {
+    "say": "1 kiloqram 1000 qramdır.",
+    "audio": "fd5b503d7a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l137_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yarım kiloqram 500 qramdır. 1 kiloqram 200 qram 1200 qramdır.",
+    "audio": "8f51c697b2",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l137_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l137_03.webp",
+      "at": 0.377,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Çox ağır yükləri tonla ölçürük: 1 ton 1000 kiloqramdır.",
+    "audio": "d1edcce95f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l137_04.webp",
+      "at": 0.034,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l137_05.webp",
+      "at": 0.534,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l137_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "138": {
+  "scenes": [
+   {
+    "say": "Kiçik qabların tutumunu millilitrlə ölçürük: 1 litr 1000 millilitrdir.",
+    "audio": "d59a7e76fc",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l138_01.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l138_02.webp",
+      "at": 0.6,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yarım litr 500 millilitrdir.",
+    "audio": "ca1fb3c5a5",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l138_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2 litr 500 millilitr 2500 millilitrdir.",
+    "audio": "9418c0af93",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l138_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l138_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "139": {
+  "scenes": [
+   {
+    "say": "Rəqəmsal saatda saat 12-yə qədər günün birinci yarısıdır.",
+    "audio": "520c03e988",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l139_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l139_02.webp",
+      "at": 0.669,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Saat 12-dən sonra günün ikinci yarısı başlayır.",
+    "audio": "3cd4fffc09",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l139_03.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l139_04.webp",
+      "at": 0.509,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "13 15 – günortadan sonra saat 1-i 15 dəqiqə keçir.",
+    "audio": "870e003cc3",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l139_05.webp",
+      "at": 0.472,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l139_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l139_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "140": {
+  "scenes": [
+   {
+    "say": "Xətti diaqram kəmiyyətin zamana görə dəyişməsini göstərir.",
+    "audio": "dd3901c2f5",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l140_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Hər ay üçün nöqtə qoyuruq və nöqtələri xətlə birləşdiririk.",
+    "audio": "7ac9f58ef2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l140_02.webp",
+      "at": 0.166,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l140_03.webp",
+      "at": 0.726,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Yanvarda ekskursiyaya 150 şagird gedib.",
+    "audio": "3dc323ae8a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l140_04.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l140_05.webp",
+      "at": 0.457,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l140_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "141": {
+  "scenes": [
+   {
+    "say": "Torbada 5 göy və 1 qırmızı kub var.",
+    "audio": "694178efc2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l141_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Baxmadan bir kub çıxarırıq. Çox güman ki, göy olacaq.",
+    "audio": "0e6eb9b382",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l141_02.webp",
+      "at": 0.489,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l141_03.webp",
+      "at": 0.754,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Qırmızı çıxması çətin ki, olsun. Yaşıl çıxması isə mümkün deyil.",
+    "audio": "deebf2abb2",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l141_04.webp",
+      "at": 0.214,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l141_05.webp",
+      "at": 0.761,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l141_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "142": {
+  "scenes": [
+   {
+    "say": "Sorğu keçiririk: hamıya eyni sualı veririk.",
+    "audio": "35e855aa85",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l142_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l142_02.webp",
+      "at": 0.515,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Cavabları cədvəldə qeyd edirik.",
+    "audio": "dfb1523328",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l142_03.webp",
+      "at": 0.27,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Diaqram qururuq.",
+    "audio": "4d5e93f50e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l142_04.webp",
+      "at": 0.0,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Diaqrama baxıb nəticə çıxarırıq: ən çox uşaq yayı sevir.",
+    "audio": "13f67f808f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l142_05.webp",
+      "at": 0.551,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l142_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "118": {
+  "scenes": [
+   {
+    "say": "Tərəflərinə görə üçbucaqlar: bərabərtərəfli, bərabəryanlı və müxtəliftərəfli.",
+    "audio": "3c15a940da",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l118_01.webp",
+      "at": 0.344,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l118_02.webp",
+      "at": 0.551,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l118_03.webp",
+      "at": 0.759,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bucaqlarına görə: düzbucaqlı, itibucaqlı və korbucaqlı.",
+    "audio": "31ba3d371c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l118_04.webp",
+      "at": 0.289,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l118_05.webp",
+      "at": 0.507,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l118_06.webp",
+      "at": 0.762,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l118_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "119": {
+  "scenes": [
+   {
+    "say": "Bu fiquru ortadan qatlayaq.",
+    "audio": "cf562958dd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l119_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hissələri üst-üstə düşür. Deməli, fiqur simmetrikdir.",
+    "audio": "2ba4ebbf81",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l119_02.webp",
+      "at": 0.15,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l119_03.webp",
+      "at": 0.452,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Bu qırıq xətt simmetriya oxudur.",
+    "audio": "2a0388aeb0",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l119_04.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l119_05.webp",
+      "at": 0.386,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l119_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "120": {
+  "scenes": [
+   {
+    "say": "Bu, dördbucaqlı piramidadır. Oturacağı dördbucaqlı, yan üzləri üçbucaqdır.",
+    "audio": "9a8dad0c44",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l120_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l120_02.webp",
+      "at": 0.669,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Onun 5 üzü, 5 təpəsi var.",
+    "audio": "70e83ec3aa",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l120_03.webp",
+      "at": 0.428,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l120_04.webp",
+      "at": 0.118,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l120_05.webp",
+      "at": 0.428,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Və 8 tili var.",
+    "audio": "abe4fa0306",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l120_06.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l120_07.webp",
+      "at": 0.085,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l120_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "121": {
+  "scenes": [
+   {
+    "say": "Fəza fiqurlarının üzləri müstəvi fiqurlardır.",
+    "audio": "9c3063a91e",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l121_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Silindrin oturacaqları dairədir.",
+    "audio": "5677566e0e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l121_02.webp",
+      "at": 0.667,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kubun üzləri kvadratdır.",
+    "audio": "bf8124f72b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l121_03.webp",
+      "at": 0.48,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Piramidanın yan üzləri üçbucaqdır.",
+    "audio": "f9c8c85b88",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l121_04.webp",
+      "at": 0.627,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l121_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}

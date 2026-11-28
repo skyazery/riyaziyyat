@@ -1,0 +1,1277 @@
+{
+ "171": {
+  "scenes": [
+   {
+    "say": "2/3: zolağın 3 hissəsindən 2-si rənglənib.",
+    "audio": "ee96526a6d",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l171_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Surəti və məxrəci 2-yə vursaq, 4/6 alınır. Rənglənən hissə eyni qalır.",
+    "audio": "dcb269b999",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l171_02.webp",
+      "at": 0.375,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l171_03.webp",
+      "at": 0.276,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Deməli, 2/3 bərabərdir 4/6. Surəti və məxrəci eyni ədədə bölmək isə kəsri ixtisar etməkdir: 9/12 bərabərdir 3/4.",
+    "audio": "3250f1012e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l171_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l171_05.webp",
+      "at": 0.706,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l171_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "172": {
+  "scenes": [
+   {
+    "say": "Məxrəcləri eyni olanda surəti böyük olan kəsr böyükdür: 5/8 böyükdür 3/8-dən.",
+    "audio": "ee7fc0ce02",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l172_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l172_02.webp",
+      "at": 0.553,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Surətləri eyni olanda məxrəci kiçik olan kəsr böyükdür: 1/3 böyükdür 1/5-dən.",
+    "audio": "237325791d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l172_03.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l172_04.webp",
+      "at": 0.591,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bütövü az hissəyə bölsək, hər hissə böyük olur.",
+    "audio": "6f029f7231",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l172_05.webp",
+      "at": 0.512,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l172_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "173": {
+  "scenes": [
+   {
+    "say": "2/7 üstəgəl 3/7. Məxrəclər eynidir, surətləri toplayırıq: 5/7.",
+    "audio": "706446fe05",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l173_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l173_02.webp",
+      "at": 0.685,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l173_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l173_04.webp",
+      "at": 0.821,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Məxrəc dəyişmir.",
+    "audio": "2907d844b1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l173_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "5/9 çıx 2/9: surətləri çıxırıq, 3/9 alınır.",
+    "audio": "0cf5a8a380",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l173_06.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l173_07.webp",
+      "at": 0.563,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l173_08.webp",
+      "at": 0.688,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l173_09.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "174": {
+  "scenes": [
+   {
+    "say": "Bir bütöv pizza və pizzanın yeddidə ikisi.",
+    "audio": "4e79e8240c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l174_01.webp",
+      "at": 0.051,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l174_02.webp",
+      "at": 0.623,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bunu 1 2/7 kimi yazırıq: 1 tam və 2/7.",
+    "audio": "d0bfc73101",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l174_03.webp",
+      "at": 0.449,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l174_04.webp",
+      "at": 0.589,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Belə oxunur: bir tam yeddidə iki.",
+    "audio": "cceccfb910",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l174_05.webp",
+      "at": 0.101,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l174_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "175": {
+  "scenes": [
+   {
+    "say": "Bütövü 10 bərabər hissəyə bölək. Bir hissə 1/10 və ya 0,1-dir.",
+    "audio": "77c59a1a0e",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l175_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l175_02.webp",
+      "at": 0.486,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "4 hissə 4/10, yəni 0,4-dür.",
+    "audio": "c123b998c7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l175_03.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l175_04.webp",
+      "at": 0.169,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tam hissədən sonra vergül qoyulur: 2 3/10 bərabərdir 2,3. Vergüldən sonra birinci mərtəbə ondabirlərdir.",
+    "audio": "8b9343337d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l175_05.webp",
+      "at": 0.122,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l175_06.webp",
+      "at": 0.862,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l175_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "176": {
+  "scenes": [
+   {
+    "say": "Əvvəlcə tam hissələri müqayisə edirik: 2,5 böyükdür 1,9-dan.",
+    "audio": "dc20cabc3b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l176_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l176_02.webp",
+      "at": 0.057,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tam hissələr bərabər olanda ondabirlərə baxırıq: 0,7 böyükdür 0,4-dən.",
+    "audio": "d83c5d7213",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l176_03.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l176_04.webp",
+      "at": 0.237,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra yüzdəbirlərə: 3,45 kiçikdir 3,48-dən.",
+    "audio": "c1b00a9313",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l176_05.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l176_06.webp",
+      "at": 0.041,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l176_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "177": {
+  "scenes": [
+   {
+    "say": "2,4 üstəgəl 1,3. Vergülü vergülün altında yazırıq.",
+    "audio": "c1a11e573a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l177_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l177_02.webp",
+      "at": 0.544,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Adi ədədlər kimi toplayırıq: 3,7.",
+    "audio": "e185d08d19",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l177_03.webp",
+      "at": 0.313,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "5,6 çıx 2,3 bərabərdir 3,3. Cavabda vergülü eyni yerdə qoyuruq.",
+    "audio": "8da77c4b3b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l177_04.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l177_05.webp",
+      "at": 0.359,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l177_06.webp",
+      "at": 0.708,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l177_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "178": {
+  "scenes": [
+   {
+    "say": "1 manat 100 qəpikdir.",
+    "audio": "43cccfa894",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l178_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "50 qəpik manatın yarısıdır: sıfır tam yüzdə əlli manat.",
+    "audio": "898569642a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l178_02.webp",
+      "at": 0.489,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2 manat 35 qəpik iki tam yüzdə otuz beş manat kimi yazılır.",
+    "audio": "97edbf30dc",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l178_03.webp",
+      "at": 0.846,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l178_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "179": {
+  "scenes": [
+   {
+    "say": "2 manat 60 qəpik üstəgəl 1 manat 70 qəpik.",
+    "audio": "3a0a64b105",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l179_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Manatı manata toplayırıq: 3 manat. Qəpiyi qəpiyə: 130 qəpik.",
+    "audio": "abb5f5d5b9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l179_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l179_03.webp",
+      "at": 0.51,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "130 qəpik – 1 manat 30 qəpikdir. Cəmi 4 manat 30 qəpik.",
+    "audio": "e0f55b3924",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l179_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l179_05.webp",
+      "at": 0.574,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l179_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "180": {
+  "scenes": [
+   {
+    "say": "Məbləği aydan-aya dəyişən xərclər: ərzaq, elektrik, qaz.",
+    "audio": "4159895b2c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l180_01.webp",
+      "at": 0.284,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l180_02.webp",
+      "at": 0.5,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l180_03.webp",
+      "at": 0.7,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l180_04.webp",
+      "at": 0.9,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Məbləği dəyişməyən xərclər: internet, telefon abunəsi, kirayə.",
+    "audio": "26e4b0be4f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l180_05.webp",
+      "at": 0.093,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l180_06.webp",
+      "at": 0.45,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l180_07.webp",
+      "at": 0.675,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l180_08.webp",
+      "at": 0.9,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Dəyişməyən xərc hər ay eyni olur.",
+    "audio": "57cb7a131c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l180_09.webp",
+      "at": 0.435,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l180_10.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "181": {
+  "scenes": [
+   {
+    "say": "1 kilometr 1000 metr, 1 metr 100 santimetr, 1 santimetr 10 millimetrdir.",
+    "audio": "0bf90c791c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l181_01.webp",
+      "at": 0.019,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l181_02.webp",
+      "at": 0.266,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l181_03.webp",
+      "at": 0.629,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Böyük vahidi kiçik vahidlə ifadə etmək üçün vururuq: 3 kilometr 3000 metrdir.",
+    "audio": "d9c3d7dfcc",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l181_04.webp",
+      "at": 0.63,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "5 metr 500 santimetrdir.",
+    "audio": "d0ddeb254d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l181_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l181_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "182": {
+  "scenes": [
+   {
+    "say": "Perimetr fiqurun bütün tərəflərinin cəmidir.",
+    "audio": "c083876786",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l182_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Düzbucaqlının perimetri: P bərabərdir a üstəgəl b, vur 2.",
+    "audio": "c183dcc2cc",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l182_02.webp",
+      "at": 0.387,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kvadratın perimetri: P bərabərdir a vur 4.",
+    "audio": "d599883294",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l182_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l182_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "183": {
+  "scenes": [
+   {
+    "say": "Sahə kvadrat vahidlərlə ölçülür. Hər xana 1 kvadrat santimetrdir.",
+    "audio": "3be4800ff4",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l183_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l183_02.webp",
+      "at": 0.458,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Uzunluq 5, en 3. Sahə uzunluqla enin hasilidir: 5 vur 3 bərabərdir 15 kvadrat santimetr.",
+    "audio": "1225df261c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l183_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l183_04.webp",
+      "at": 0.378,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kvadratın sahəsi: S bərabərdir a vur a.",
+    "audio": "a3233131e4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l183_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l183_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "184": {
+  "scenes": [
+   {
+    "say": "1 ton 1000 kiloqram, 1 kiloqram 1000 qram, 1 litr 1000 millilitrdir.",
+    "audio": "1e55d62a19",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l184_01.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l184_02.webp",
+      "at": 0.276,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l184_03.webp",
+      "at": 0.6,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Böyük vahidi kiçik vahidlə ifadə etmək üçün 1000-ə vururuq: 3 kiloqram 3000 qramdır.",
+    "audio": "7e7023f097",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l184_04.webp",
+      "at": 0.654,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2 litr 2000 millilitrdir.",
+    "audio": "8f302f6be5",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l184_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l184_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "185": {
+  "scenes": [
+   {
+    "say": "Həcm kub vahidlərlə ölçülür. Hər kub 1 kub santimetrdir.",
+    "audio": "bcde9abb79",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l185_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l185_02.webp",
+      "at": 0.463,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Uzunluğu 4, eni 2, hündürlüyü 3 olan paralelepiped.",
+    "audio": "7c66d4cfbc",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l185_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l185_04.webp",
+      "at": 0.226,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Həcm: V bərabərdir a vur b vur c. 4 vur 2 vur 3 bərabərdir 24 kub santimetr.",
+    "audio": "8617b82e5d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l185_05.webp",
+      "at": 0.035,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l185_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "186": {
+  "scenes": [
+   {
+    "say": "1 sutka 24 saat, 1 saat 60 dəqiqə, 1 dəqiqə 60 saniyədir.",
+    "audio": "5bf592b188",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l186_01.webp",
+      "at": 0.017,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l186_02.webp",
+      "at": 0.318,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l186_03.webp",
+      "at": 0.617,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1 ildə 12 ay var.",
+    "audio": "84c5981a4c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l186_04.webp",
+      "at": 0.328,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2 saat 120 dəqiqədir: 2 vur 60 bərabərdir 120.",
+    "audio": "e0af97ef61",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l186_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l186_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "187": {
+  "scenes": [
+   {
+    "say": "Avtomobil 1 saatda 60 kilometr gedir. Bu, onun sürətidir: 60 km/saat.",
+    "audio": "be8100a2d8",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l187_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l187_02.webp",
+      "at": 0.578,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 saatda nə qədər yol gedər? Yolu tapmaq üçün sürəti zamana vururuq.",
+    "audio": "f3d6a66d02",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l187_03.webp",
+      "at": 0.1,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l187_04.webp",
+      "at": 0.35,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l187_05.webp",
+      "at": 0.6,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "60 vur 3 bərabərdir 180 kilometr. Sürəti tapmaq üçün yolu zamana, zamanı tapmaq üçün yolu sürətə bölürük.",
+    "audio": "1db18b5178",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l187_06.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l187_07.webp",
+      "at": 0.365,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l187_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "188": {
+  "scenes": [
+   {
+    "say": "Piktoqramda bir şəkil bir neçə vahidi göstərə bilər. Bir bilet şəkli 8 bilet deməkdir.",
+    "audio": "42772bf0aa",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l188_01.webp",
+      "at": 0.551,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bazar ertəsi 3 bilet şəkli var.",
+    "audio": "1c1f8f5b25",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l188_02.webp",
+      "at": 0.355,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Deməli, 3 vur 8 bərabərdir 24 bilet satılıb.",
+    "audio": "81d4334b6e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l188_03.webp",
+      "at": 0.149,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l188_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "189": {
+  "scenes": [
+   {
+    "say": "Dairəvi diaqramda bütöv dairə bütün məlumatı göstərir: sinifdə 24 şagird.",
+    "audio": "d58b90f906",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l189_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l189_02.webp",
+      "at": 0.736,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sektorlar onun hissələridir. Dairənin yarısı futbolu göstərir.",
+    "audio": "d65d19a0a0",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l189_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l189_04.webp",
+      "at": 0.577,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "24-ün yarısı 12-dir. Deməli, 12 şagird futbolu seçib.",
+    "audio": "0e6858c288",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l189_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l189_06.webp",
+      "at": 0.766,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l189_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "190": {
+  "scenes": [
+   {
+    "say": "Xətti diaqram kəmiyyətin zamanla necə dəyişdiyini göstərir.",
+    "audio": "123360da11",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l190_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Xətt yuxarı qalxırsa, kəmiyyət artır.",
+    "audio": "4cec6b9e7a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l190_02.webp",
+      "at": 0.277,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l190_03.webp",
+      "at": 0.791,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Aşağı enirsə, azalır.",
+    "audio": "8bfaddcb94",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l190_04.webp",
+      "at": 0.218,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l190_05.webp",
+      "at": 0.599,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l190_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}

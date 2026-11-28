@@ -1,0 +1,1160 @@
+{
+ "224": {
+  "scenes": [
+   {
+    "say": "3a yazılışı 3 vur a deməkdir.",
+    "audio": "9e7ea1706c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l224_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l224_02.webp",
+      "at": 0.464,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "a bərabərdir 5 olsun. Dəyişənin yerinə 5 yazırıq: 3 vur 5 üstəgəl 4.",
+    "audio": "ab2289b527",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l224_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l224_04.webp",
+      "at": 0.544,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "15 üstəgəl 4 bərabərdir 19.",
+    "audio": "532bf73ab3",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l224_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l224_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "225": {
+  "scenes": [
+   {
+    "say": "Eyni hərf hissəsi olan toplananlar oxşardır: 3x üstəgəl 5x.",
+    "audio": "5a1571dea3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l225_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l225_02.webp",
+      "at": 0.528,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Əmsalları toplayırıq: 3 üstəgəl 5 bərabərdir 8. Cavab 8x.",
+    "audio": "026227bfff",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l225_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mötərizəni açmaq üçün 4-ü hər toplanana vururuq: 4 vur, mötərizədə x üstəgəl 3, bərabərdir 4x üstəgəl 12.",
+    "audio": "24c3f1629b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l225_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l225_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "226": {
+  "scenes": [
+   {
+    "say": "3x üstəgəl 5 bərabərdir 26. Tənliyi doğru edən ədəd onun köküdür.",
+    "audio": "f945f9080f",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l226_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3x bərabərdir 26 çıx 5, yəni 21. x bərabərdir 21 böl 3, yəni 7.",
+    "audio": "95b18f7d36",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l226_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l226_03.webp",
+      "at": 0.001,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yoxlama: 3 vur 7 üstəgəl 5 bərabərdir 26.",
+    "audio": "140472a091",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l226_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l226_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "227": {
+  "scenes": [
+   {
+    "say": "Bir ədədin 3 mislinə 12 əlavə etdikdə 45 alınır. Naməlum ədədi x ilə işarə edirik.",
+    "audio": "2c79c34eb2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l227_01.webp",
+      "at": 0.088,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tənlik: 3x üstəgəl 12 bərabərdir 45.",
+    "audio": "7b42cc4094",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l227_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3x bərabərdir 33, x bərabərdir 11.",
+    "audio": "0f5ef774f5",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l227_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l227_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "228": {
+  "scenes": [
+   {
+    "say": "x böyükdür 5. Bu bərabərsizliyin həlləri 5-dən böyük ədədlərdir.",
+    "audio": "b0eebd9c2a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l228_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l228_02.webp",
+      "at": 0.48,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l228_03.webp",
+      "at": 0.715,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "5 özü həll deyil.",
+    "audio": "3602555a2c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l228_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kiçik və ya bərabər, böyük və ya bərabər işarələri də var.",
+    "audio": "3e9cea1e50",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l228_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l228_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "229": {
+  "scenes": [
+   {
+    "say": "y bərabərdir 10x. Burada x asılı olmayan dəyişəndir.",
+    "audio": "1153e546e9",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l229_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l229_02.webp",
+      "at": 0.48,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "x bərabərdir 3 olanda y bərabərdir 30.",
+    "audio": "b260e51e08",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l229_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Gedilən yol sürətdən və zamandan asılıdır: S bərabərdir v vur t.",
+    "audio": "c1e51204d9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l229_04.webp",
+      "at": 0.089,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l229_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "230": {
+  "scenes": [
+   {
+    "say": "Dərəcə ölçüləri bərabər olan bucaqlar konqruyentdir.",
+    "audio": "e7621a641c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l230_01.webp",
+      "at": 0.268,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "80°-li bucaq çəkək.",
+    "audio": "5c9ed6068a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l230_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tənbölən onu 40°-li iki bucağa bölür.",
+    "audio": "d48b5f08f3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l230_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l230_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l230_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "231": {
+  "scenes": [
+   {
+    "say": "Bir tərəfi ortaq, digər tərəfləri düz xətt olan bucaqlar qonşudur. Onların cəmi 180°-dir.",
+    "audio": "11c19cb228",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l231_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l231_02.webp",
+      "at": 0.713,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İki düz xətt kəsişəndə qarşı-qarşıya duran bucaqlar qarşılıqlıdır.",
+    "audio": "93cfd47e30",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l231_03.webp",
+      "at": 0.162,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Qarşılıqlı bucaqlar bərabərdir.",
+    "audio": "ad8904c212",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l231_04.webp",
+      "at": 0.0,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l231_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "232": {
+  "scenes": [
+   {
+    "say": "Düzbucaqlının tərəfləri 6 sm və 4 sm-dir. Sahəsi 24 sm².",
+    "audio": "c6bd841f49",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l232_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l232_02.webp",
+      "at": 0.251,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Diaqonal onu iki bərabər düzbucaqlı üçbucağa bölür.",
+    "audio": "c1f3fefcb4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l232_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Üçbucağın sahəsi katetlərin hasilinin yarısıdır: 6 vur 4 böl 2 bərabərdir 12 sm².",
+    "audio": "99ebfc738c",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l232_04.webp",
+      "at": 0.232,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l232_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "233": {
+  "scenes": [
+   {
+    "say": "Mürəkkəb fiqurun sahəsini tapaq.",
+    "audio": "14f17e6934",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l233_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Onu düzbucaqlılara bölürük: 4 vur 6 və 4 vur 3.",
+    "audio": "741d3eb923",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l233_02.webp",
+      "at": 0.296,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Hissələrin sahələrini toplayırıq: 24 üstəgəl 12 bərabərdir 36.",
+    "audio": "570576a392",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l233_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l233_04.webp",
+      "at": 0.236,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l233_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "234": {
+  "scenes": [
+   {
+    "say": "Kəsişməyən düz xətlər paraleldir: a paraleldir b-yə.",
+    "audio": "6268958cd7",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l234_01.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l234_02.webp",
+      "at": 0.653,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Düz bucaq altında kəsişən düz xətlər perpendikulyardır.",
+    "audio": "73847e8202",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l234_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l234_04.webp",
+      "at": 0.635,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Düzbucaqlının qarşı tərəfləri paralel, qonşu tərəfləri perpendikulyardır.",
+    "audio": "5ef3cb993a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l234_05.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l234_06.webp",
+      "at": 0.377,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l234_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "235": {
+  "scenes": [
+   {
+    "say": "Bucaqlarına görə: itibucaqlı, düzbucaqlı və korbucaqlı.",
+    "audio": "2380cd598b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l235_01.webp",
+      "at": 0.289,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l235_02.webp",
+      "at": 0.507,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l235_03.webp",
+      "at": 0.762,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tərəflərinə görə: bərabərtərəfli, bərabəryanlı və müxtəliftərəfli.",
+    "audio": "daefbf8424",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l235_04.webp",
+      "at": 0.238,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l235_05.webp",
+      "at": 0.48,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l235_06.webp",
+      "at": 0.722,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l235_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "236": {
+  "scenes": [
+   {
+    "say": "Kubun 6 bərabər kvadrat üzü var: səthinin sahəsi 6 a kvadrat.",
+    "audio": "cb836c10d2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l236_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l236_02.webp",
+      "at": 0.502,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Kuboidin qarşı üzləri bərabərdir: S bərabərdir 2, mötərizədə ab üstəgəl bc üstəgəl ac.",
+    "audio": "9a890c18d2",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l236_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ölçüləri 4, 3, 2 sm olan kuboid: 2 vur, 12 üstəgəl 6 üstəgəl 8, bərabərdir 52 sm².",
+    "audio": "ac65f752a1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l236_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l236_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "238": {
+  "scenes": [
+   {
+    "say": "Düz prizmanın həcmi oturacağın sahəsi ilə hündürlüyün hasilidir: V bərabərdir S vur h.",
+    "audio": "4a4bf3bb01",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l238_01.webp",
+      "at": 0.131,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ölçüləri 5, 4, 3 sm olan kuboid.",
+    "audio": "822b4756a0",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l238_02.webp",
+      "at": 0.769,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "V bərabərdir 5 vur 4 vur 3, yəni 60 sm³.",
+    "audio": "72dcaf5fae",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l238_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l238_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "239": {
+  "scenes": [
+   {
+    "say": "1 m² 100 dm²-dir, 1 dm² 100 sm²-dir.",
+    "audio": "d8148db555",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l239_01.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l239_02.webp",
+      "at": 0.447,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Deməli, 1 m² 10000 sm²-dir.",
+    "audio": "f44a230ace",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l239_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Torpaq sahələri ar və hektarla ölçülür: 1 ar 100 m², 1 hektar 10000 m².",
+    "audio": "977edd3340",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l239_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l239_05.webp",
+      "at": 0.386,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l239_06.webp",
+      "at": 0.647,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l239_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "240": {
+  "scenes": [
+   {
+    "say": "1 dm³ 1000 sm³-dir. 1 m³ 1000 dm³-dir.",
+    "audio": "36e909e5bf",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l240_01.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l240_02.webp",
+      "at": 0.507,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mayelərin həcmi litrlə ölçülür: 1 litr 1 dm³-dir.",
+    "audio": "a40aaa9920",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l240_03.webp",
+      "at": 0.222,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1 litr 1000 ml-dir.",
+    "audio": "3a35675032",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l240_04.webp",
+      "at": 0.38,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l240_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "241": {
+  "scenes": [
+   {
+    "say": "4, 6 və 8 ədədlərinin ədədi ortasını tapaq.",
+    "audio": "19fb464910",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l241_01.webp",
+      "at": 0.03,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l241_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Cəmini ədədlərin sayına bölürük: 4 üstəgəl 6 üstəgəl 8, böl 3, bərabərdir 6.",
+    "audio": "ffae688181",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l241_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sütunları bərabərləşdirsək, hər biri 6 olar.",
+    "audio": "a314c77bf3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l241_04.webp",
+      "at": 0.171,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l241_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "242": {
+  "scenes": [
+   {
+    "say": "Bütün dairə 100%-dir.",
+    "audio": "a0e2e2695f",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l242_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l242_02.webp",
+      "at": 0.438,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yarısı 50%, dörddə biri 25%-dir.",
+    "audio": "4c82c05ea1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l242_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l242_04.webp",
+      "at": 0.327,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1% 3,6°-yə uyğundur.",
+    "audio": "0c56aa5183",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l242_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l242_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "243": {
+  "scenes": [
+   {
+    "say": "Sütunlu diaqram kəmiyyətləri müqayisə etmək üçün əlverişlidir.",
+    "audio": "90dedc08a7",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l243_01.webp",
+      "at": 0.0,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Xətti diaqram dəyişməni göstərir.",
+    "audio": "22d938d28d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l243_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Dairəvi diaqram bütövün hissələrini göstərir.",
+    "audio": "9f3fe12fae",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l243_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l243_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "237": {
+  "scenes": [
+   {
+    "say": "Oturacağı düzbucaqlı üçbucaq olan düz prizma.",
+    "audio": "d301ed7d7a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l237_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Onun 2 üçbucaq oturacağı və 3 düzbucaqlı yan üzü var.",
+    "audio": "20998cb118",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l237_02.webp",
+      "at": 0.051,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Səthin sahəsi: 2 vur oturacağın sahəsi üstəgəl perimetr vur hündürlük.",
+    "audio": "b7530d0128",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l237_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l237_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}
