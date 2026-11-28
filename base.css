@@ -199,3 +199,6 @@ textarea{font:inherit;font-size:14px;width:100%;box-sizing:border-box;min-height
 }
 .lstage img.gone{opacity:0;transition:opacity .35s}
 @media (prefers-color-scheme:dark){.lplay{background:rgba(30,30,30,.7);color:#fff}.lbtn{background:#2a2a2a;color:#eee;border-color:#444}.ldots i{background:#444}}
+
+/* admin rejimi nişanı */
+.adminbadge{position:fixed;top:8px;right:8px;z-index:50;background:#2b2f36;color:#ffd166;font:800 13px/1 var(--font);padding:6px 10px;border-radius:999px;box-shadow:0 2px 6px rgba(0,0,0,.25);pointer-events:none}

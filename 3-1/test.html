@@ -182,9 +182,9 @@ const KOD=sagirdKodu();
 const KEY='az-math-test-3-1-v1-'+(KOD||'x');
 const app=document.getElementById('app'), bar=document.getElementById('bar'), barIn=document.getElementById('barIn');
 let S=fresh();S.stage='loading';
-function fresh(){return{stage:'start',name:'',i:0,ans:{},checked:{},hints:{},sound:true,sent:false,date:null}}
+function fresh(){return{admin:ADMIN,stage:'start',name:'',i:0,ans:{},checked:{},hints:{},sound:true,sent:false,date:null}}
 function load(){try{return JSON.parse(localStorage.getItem(KEY))}catch(e){return null}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function save(){if(S&&S.admin)return;try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 function h(tag,attrs={},...kids){const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs)){if(k==='class')e.className=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(v!==false&&v!=null)e.setAttribute(k,v===true?'':v)}for(const k of kids.flat()){if(k==null||k===false)continue;e.append(k.nodeType?k:document.createTextNode(k))}return e}
 
 /* ---------- sound ---------- */
@@ -232,6 +232,7 @@ function nolink(){msgCard('🔒','Şəxsi link lazımdır','Yoxlama testi yalnı
 function sending(){msgCard('📨','Nəticə göndərilir...','Bir az gözləyin, internetə qoşulmanı bağlamayın.')}
 function neterr(){msgCard('📶','Göndərilmədi','İnternet bağlantısını yoxlayın və yenidən cəhd edin. Cavablar bu telefonda saxlanılıb.',h('button',{class:'big',onclick(){if(S.retryBoot){S.retryBoot=false;S.stage='loading';boot()}else submit()}},'🔄 Yenidən cəhd edin'))}
 async function submit(){
+  if(S.admin){S.checked={};DATA.items.forEach((_,k)=>S.checked[k]=true);S.sent=true;S.stage='report';render();return}
   S.stage='sending';save();render();
   try{
     const hints=Object.keys(S.hints).map(Number);
@@ -247,6 +248,7 @@ function useServer(r){
   S.date=res.date||null;S.sent=true;S.stage='report';save();render();
 }
 async function boot(){
+  if(ADMIN){S=fresh();S.name='Admin';render();return} // admin baxışı: heç nə saxlanmır və göndərilmir
   if(!KOD||!API_URL){S.stage='nolink';render();return}
   const local=load();
   render();
