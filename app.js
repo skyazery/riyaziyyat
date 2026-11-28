@@ -55,6 +55,7 @@ function home(){
 }
 function testCard(){
   if(BOOK.noTest)return h('div',{class:'testcard lock'},h('span',{class:'ic'},'🛠️'),h('div',{},h('b',{},'Yoxlama testi'),h('span',{},'Bu kitabın testi hazırlanır, tezliklə açılacaq.'))); // test.html hələ yoxdur
+  if(ADMIN)return h('a',{class:'testcard',href:'test.html'},h('span',{class:'ic'},'🔑'),h('div',{},h('b',{},'Yoxlama testi (admin baxışı)'),h('span',{},'Nəticə cədvələ göndərilmir')));
   if(!KOD)return h('div',{class:'testcard lock'},h('span',{class:'ic'},'🔒'),h('div',{},h('b',{},'Yoxlama testi'),h('span',{},'Test yalnız müəllimin göndərdiyi şəxsi linklə açılır.')));
   if(SAGIRD&&SAGIRD.done)return h('a',{class:'testcard done',href:'test.html?s='+KOD},h('span',{class:'ic'},'📋'),h('div',{},h('b',{},'Testin nəticəsi'),h('span',{},'Valideyn hesabatına baxın')));
   return h('a',{class:'testcard',href:'test.html?s='+KOD},h('span',{class:'ic'},'🏆'),h('div',{},h('b',{},'Yoxlama testi'),h('span',{},'Bütün mövzulardan sonra · yalnız 1 dəfə · 20 tapşırıq')));
@@ -244,7 +245,7 @@ function lvResult(){
     h('a',{class:'backlink',href:'#',style:'align-self:center'},'← Bütün mövzular')));
 }
 function maybeAutoLevel(){
-  if(!D||location.hash||lvStart()!=null)return;
+  if(ADMIN||!D||location.hash||lvStart()!=null)return;
   if(KOD&&!(SAGIRD&&SAGIRD.loaded))return;
   try{if(sessionStorage.getItem('riyaziyyat-lv-auto-'+BOOK.id))return;sessionStorage.setItem('riyaziyyat-lv-auto-'+BOOK.id,'1')}catch(e){return}
   location.hash='#seviyye';
@@ -469,7 +470,7 @@ function setBar(k,label,fn,kind,disabled){
 function render(){stop();LVM=false;LOCKV=false;app.replaceChildren();bar.hidden=true;if(location.hash==='#seviyye'){levelPage();return}const m=location.hash.match(/^#t(\d+)$/);if(m&&TP(+m[1]))topic(+m[1]);else home();playPraise();showFb()}
 function go(){lessonStop();render();scrollTo(0,0)}
 addEventListener('hashchange',()=>{dLeave();st=null;step=0;lastAuto=null;if(location.hash!=='#seviyye'||!LT||LT.phase!=='intro')LT=null;go()});
-const KOD=sagirdKodu();
+const KOD=ADMIN?null:sagirdKodu(); // admin rejimində şagird kodu istifadə olunmur – hər şey açıqdır, heç nə göndərilmir
 let SAGIRD=KOD?{name:sagirdAdiYaddas(KOD),done:false}:null;
 if(KOD&&API_URL)sagirdMelumati(KOD).then(r=>{if(r&&r.ok){
   SAGIRD={name:r.name,done:!!r.done,level:r.level||null,daily:r.daily||null,loaded:true};sagirdAdiYaddas(KOD,r.name);
@@ -480,3 +481,4 @@ if(KOD&&API_URL)sagirdMelumati(KOD).then(r=>{if(r&&r.ok){
   if(D){if(!location.hash||LOCKV)render();maybeAutoLevel()}
 }}).catch(()=>{});
 Promise.all([fetch('data/topics.json').then(r=>r.json()),fetch('data/audio.json').then(r=>r.json()).catch(()=>[]),fetch('data/lessons.json').then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([d,a,l])=>{D=d;LES=l||{};a.forEach(id=>AUD[id]=1);go();maybeAutoLevel()}).catch(()=>{app.replaceChildren(h('p',{class:'muted'},'Məlumat yüklənmədi. Səhifəni yeniləyin.'))});
+if(ADMIN)document.body.append(h('div',{class:'adminbadge',title:'?admin=0 ilə bağlanır'},'🔑 Admin'));

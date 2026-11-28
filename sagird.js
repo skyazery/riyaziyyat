@@ -4,6 +4,17 @@ const API_URL = 'https://script.google.com/macros/s/AKfycbxjApYNtMnXK15asxzco_qI
 
 const SAGIRD_KEY = 'riyaziyyat-sagird';
 
+/* Admin rejimi: ?admin=1040 açır, ?admin=0 (və ya başqa kod) bağlayır. Telefonda yadda qalır.
+   Admin rejimində bütün mövzular açıqdır, səviyyə testinə avtomatik keçmir, nəticələr cədvələ göndərilmir. */
+const ADMIN_KEY = 'riyaziyyat-admin', ADMIN_KOD = '1040';
+const ADMIN = (function () {
+  try {
+    const q = new URLSearchParams(location.search).get('admin');
+    if (q !== null) { if (q.trim() === ADMIN_KOD) localStorage.setItem(ADMIN_KEY, '1'); else localStorage.removeItem(ADMIN_KEY); }
+    return localStorage.getItem(ADMIN_KEY) === '1';
+  } catch (e) { return false; }
+})();
+
 /* Hansı kitab: səhifədə KITAB ('1-1' və ya '1-2') təyin olunubsa onu götürür */
 function kitab() { try { if (typeof KITAB !== 'undefined' && KITAB) return KITAB; } catch (e) {} return '1-1'; }
 
