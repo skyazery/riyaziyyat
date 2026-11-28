@@ -1,0 +1,2048 @@
+{
+ "143": {
+  "scenes": [
+   {
+    "say": "325236 ədədində rəqəmlər sağdan üç-üç qruplaşdırılır.",
+    "audio": "d5cfd8aa63",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l143_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_02.webp",
+      "at": 0.724,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sağdakı qrup təkliklər sinfi, soldakı qrup minliklər sinfidir.",
+    "audio": "ab7e606cdb",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l143_03.webp",
+      "at": 0.174,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_04.webp",
+      "at": 0.657,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 yüzminlik, 2 onminlik, 5 minlik, 2 yüzlük, 3 onluq və 6 təklik.",
+    "audio": "3e74081e0e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l143_05.webp",
+      "at": 0.006,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_06.webp",
+      "at": 0.204,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_07.webp",
+      "at": 0.059,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_08.webp",
+      "at": 0.546,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_09.webp",
+      "at": 0.691,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l143_10.webp",
+      "at": 0.875,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l143_11.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "144": {
+  "scenes": [
+   {
+    "say": "10042 və 9435. Rəqəmləri çox olan ədəd böyükdür.",
+    "audio": "a313cae114",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l144_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l144_02.webp",
+      "at": 0.565,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l144_03.webp",
+      "at": 0.858,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "14328 və 14426. Rəqəmlərin sayı eynidir, ən yüksək mərtəbədən başlayırıq.",
+    "audio": "b235d8c7f7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l144_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l144_05.webp",
+      "at": 0.72,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yüzlüklərdə 3 kiçikdir 4-dən. Deməli, 14328 kiçikdir 14426-dan.",
+    "audio": "b3d36c4582",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l144_06.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l144_07.webp",
+      "at": 0.253,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l144_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "145": {
+  "scenes": [
+   {
+    "say": "32318-i minliklərə qədər yuvarlaqlaşdıraq. Minliklərin sağındakı rəqəmə baxırıq: 3.",
+    "audio": "a5bdc4b898",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l145_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l145_02.webp",
+      "at": 0.702,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 kiçikdir 5-dən: minliklər dəyişmir, sağdakılar sıfır olur. 32318 təqribən 32000.",
+    "audio": "87a9f10189",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l145_03.webp",
+      "at": 0.782,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "276925-i onminliklərə qədər yuvarlaqlaşdıraq: sağdakı rəqəm 6-dır, 5-dən böyükdür. 7 artıb 8 olur: 276925 təqribən 280000.",
+    "audio": "ca5c50241a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l145_04.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l145_05.webp",
+      "at": 0.352,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l145_06.webp",
+      "at": 0.852,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l145_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "146": {
+  "scenes": [
+   {
+    "say": "44134 üstəgəl 7628-i alt-alta toplayaq. Eyni mərtəbələr bir-birinin altında yazılır.",
+    "audio": "63ec70cfa9",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l146_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təkliklər: 4 üstəgəl 8 bərabərdir 12. 2-ni yazırıq, 1 keçir.",
+    "audio": "665fd71d53",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l146_02.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_03.webp",
+      "at": 0.717,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_04.webp",
+      "at": 0.888,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Onluqlar: 3 üstəgəl 2 üstəgəl 1 bərabərdir 6. Yüzlüklər: 1 üstəgəl 6 bərabərdir 7.",
+    "audio": "2da1e462a8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l146_06.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_07.webp",
+      "at": 0.344,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_05.webp",
+      "at": 0.515,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Minliklər: 4 üstəgəl 7 bərabərdir 11. 1-i yazırıq, 1 keçir. Sonra 4 üstəgəl 1 bərabərdir 5. Cavab 51762.",
+    "audio": "b7a6e4d320",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l146_10.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_11.webp",
+      "at": 0.331,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_12.webp",
+      "at": 0.415,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l146_08.webp",
+      "at": 0.461,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l146_09.webp",
+      "at": 0.461,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l146_13.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "147": {
+  "scenes": [
+   {
+    "say": "36235 çıx 14363.",
+    "audio": "736b9260ca",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l147_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təkliklər: 5 çıx 3 bərabərdir 2.",
+    "audio": "f963f728af",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l147_02.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_03.webp",
+      "at": 0.548,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3-dən 6 çıxmaq olmur. 1 yüzlük ayırırıq: 13 çıx 6 bərabərdir 7.",
+    "audio": "fb8001253b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l147_05.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_06.webp",
+      "at": 0.752,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_04.webp",
+      "at": 0.436,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "1-dən 3 çıxmaq olmur. 1 minlik ayırırıq: 11 çıx 3 bərabərdir 8. Sonra 5 çıx 4 bərabərdir 1, 3 çıx 1 bərabərdir 2. Cavab 21872.",
+    "audio": "53632a7d3b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l147_10.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_11.webp",
+      "at": 0.301,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_07.webp",
+      "at": 0.17,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_08.webp",
+      "at": 0.437,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l147_09.webp",
+      "at": 0.594,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l147_12.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "148": {
+  "scenes": [
+   {
+    "say": "1999 üstəgəl 112. 1999-u 2000-ə tamamlayırıq: 112-dən 1 götürürük.",
+    "audio": "21b5e90c12",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l148_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l148_02.webp",
+      "at": 0.649,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2000 üstəgəl 111 bərabərdir 2111.",
+    "audio": "40e1a7305b",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l148_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2312 çıx 997. Hər iki ədədə 3 əlavə edirik: 2315 çıx 1000 bərabərdir 1315.",
+    "audio": "449c5dd431",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l148_04.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l148_05.webp",
+      "at": 0.455,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l148_06.webp",
+      "at": 0.554,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l148_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "149": {
+  "scenes": [
+   {
+    "say": "1127 vur 5.",
+    "audio": "214c44932d",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l149_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təkliklər: 7 vur 5 bərabərdir 35. 5-i yazırıq, 3 onluq keçir.",
+    "audio": "87626872e3",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l149_02.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l149_03.webp",
+      "at": 0.651,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l149_04.webp",
+      "at": 0.888,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Onluqlar: 2 vur 5 bərabərdir 10, üstəgəl 3 bərabərdir 13. 3-ü yazırıq, 1 keçir.",
+    "audio": "53fc8b3664",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l149_05.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l149_06.webp",
+      "at": 0.758,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l149_07.webp",
+      "at": 0.902,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Yüzlüklər: 1 vur 5 üstəgəl 1 bərabərdir 6. Minliklər: 1 vur 5 bərabərdir 5. Cavab 5635.",
+    "audio": "e9776c12a3",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l149_09.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l149_10.webp",
+      "at": 0.256,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l149_08.webp",
+      "at": 0.395,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l149_11.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "150": {
+  "scenes": [
+   {
+    "say": "21354 vur 3. Mərtəbələri sağdan sola vururuq.",
+    "audio": "f5d6c12e6f",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l150_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "4 vur 3 bərabərdir 12: 2-ni yazırıq, 1 keçir. 5 vur 3 üstəgəl 1 bərabərdir 16: 6-nı yazırıq, 1 keçir.",
+    "audio": "146af4862a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l150_03.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l150_04.webp",
+      "at": 0.269,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l150_05.webp",
+      "at": 0.371,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l150_02.webp",
+      "at": 0.425,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 vur 3 üstəgəl 1 bərabərdir 10: 0 yazırıq, 1 keçir. 1 vur 3 üstəgəl 1 bərabərdir 4. 2 vur 3 bərabərdir 6. Cavab 64062.",
+    "audio": "63ccdf96ff",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l150_08.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l150_09.webp",
+      "at": 0.236,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l150_10.webp",
+      "at": 0.315,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l150_06.webp",
+      "at": 0.358,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l150_07.webp",
+      "at": 0.602,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l150_11.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "151": {
+  "scenes": [
+   {
+    "say": "5384 böl 4. Bölünəni hissələrə ayıraq: 4000, 1200, 160 və 24.",
+    "audio": "98565cebdc",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l151_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l151_02.webp",
+      "at": 0.378,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "4000 böl 4 bərabərdir 1000. 1200 böl 4 bərabərdir 300. 160 böl 4 bərabərdir 40. 24 böl 4 bərabərdir 6.",
+    "audio": "34054d75ba",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l151_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l151_04.webp",
+      "at": 0.203,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l151_05.webp",
+      "at": 0.473,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l151_06.webp",
+      "at": 0.723,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Toplayırıq: 1000 üstəgəl 300 üstəgəl 40 üstəgəl 6 bərabərdir 1346.",
+    "audio": "e0495a35df",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l151_07.webp",
+      "at": 0.609,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l151_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "152": {
+  "scenes": [
+   {
+    "say": "25632 böl 8. İlk rəqəm 2 kiçikdir 8-dən. Ona görə ilk iki rəqəmi birlikdə bölürük: 25.",
+    "audio": "8c21ebc25c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l152_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l152_02.webp",
+      "at": 0.642,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "25 böl 8 bərabərdir 3, qalıq 1. 16 böl 8 bərabərdir 2. 3 böl 8 bərabərdir 0, qalıq 3. 32 böl 8 bərabərdir 4.",
+    "audio": "9e988303e6",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l152_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l152_04.webp",
+      "at": 0.272,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l152_05.webp",
+      "at": 0.489,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l152_06.webp",
+      "at": 0.75,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Cavab 3204.",
+    "audio": "9a8669b7b6",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l152_07.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l152_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "153": {
+  "scenes": [
+   {
+    "say": "6-nı bərabər sətirlərə düzək: 1 sətir 6, 2 sətir 3 nöqtə. 6-nın bölənləri 1, 2, 3 və 6-dır.",
+    "audio": "90f2162029",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l153_01.webp",
+      "at": 0.263,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l153_02.webp",
+      "at": 0.405,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l153_03.webp",
+      "at": 0.661,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3-ə tam bölünən ədədlər onun bölünənləridir: 3, 6, 9, 12 və sairə.",
+    "audio": "5b3acc1bd4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l153_04.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l153_05.webp",
+      "at": 0.35,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l153_06.webp",
+      "at": 0.5166666666666666,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l153_07.webp",
+      "at": 0.6833333333333333,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l153_08.webp",
+      "at": 0.85,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "7-nin yalnız iki böləni var: 1 və 7. Belə ədəd sadə ədəddir.",
+    "audio": "c144fc9ee3",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l153_09.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l153_10.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "154": {
+  "scenes": [
+   {
+    "say": "994 vur 7. 994 – bu, 1000 çıx 6-dır.",
+    "audio": "7f6cf9a591",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l154_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "7000 çıx 42 bərabərdir 6958.",
+    "audio": "ecfc9a74a8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l154_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "6324 böl 3: 6000 böl 3, 300 böl 3 və 24 böl 3. Cəmi 2000 üstəgəl 100 üstəgəl 8 bərabərdir 2108.",
+    "audio": "7dacb322d5",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l154_03.webp",
+      "at": 0.199,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l154_04.webp",
+      "at": 0.536,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l154_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "155": {
+  "scenes": [
+   {
+    "say": "Əvvəlcə mötərizənin içində bölmə: 35 böl 5 bərabərdir 7.",
+    "audio": "b504e80e3b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l155_01.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l155_02.webp",
+      "at": 0.465,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra 17 çıx 7 bərabərdir 10.",
+    "audio": "9702197cec",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l155_03.webp",
+      "at": 0.108,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra vurma: 10 vur 4 bərabərdir 40. Ən sonda toplama: 40 üstəgəl 15 bərabərdir 55.",
+    "audio": "1593c70372",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l155_04.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l155_05.webp",
+      "at": 0.48,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l155_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "156": {
+  "scenes": [
+   {
+    "say": "a bərabərdir 15, b bərabərdir 3.",
+    "audio": "97b8f96608",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l156_01.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l156_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hərflərin yerinə qiymətləri yazırıq: 15 böl 5 üstəgəl 8 vur 3 çıx 1.",
+    "audio": "84d1b4e4e1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l156_03.webp",
+      "at": 0.309,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 üstəgəl 24 çıx 1 bərabərdir 26.",
+    "audio": "fac39e06fe",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l156_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l156_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "157": {
+  "scenes": [
+   {
+    "say": "3 vur x bərabərdir 12. Məchul vuruğu tapmaq üçün hasili məlum vuruğa bölürük: x bərabərdir 4.",
+    "audio": "f78c63f85c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l157_01.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l157_02.webp",
+      "at": 0.703,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "x böl 2 bərabərdir 4. Məchul bölünəni tapmaq üçün qisməti bölənə vururuq: x bərabərdir 8.",
+    "audio": "400a823502",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l157_03.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l157_04.webp",
+      "at": 0.677,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "30 böl x bərabərdir 5. Məchul böləni tapmaq üçün bölünəni qismətə bölürük: x bərabərdir 6.",
+    "audio": "37e4f7dd14",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l157_05.webp",
+      "at": 0.02,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l157_06.webp",
+      "at": 0.691,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l157_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "158": {
+  "scenes": [
+   {
+    "say": "Samir 2 qutu çay aldı. Bir qutunun qiymətini x ilə işarə edirik.",
+    "audio": "351a316174",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l158_01.webp",
+      "at": 0.056,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l158_02.webp",
+      "at": 0.677,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "O, 5 manat üstəgəl 1 manat ödədi. Tənlik: 2 vur x bərabərdir 5 üstəgəl 1.",
+    "audio": "d30e6f52f6",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l158_03.webp",
+      "at": 0.004,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l158_04.webp",
+      "at": 0.426,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2 vur x bərabərdir 6, x bərabərdir 3. Bir qutu çay 3 manatdır.",
+    "audio": "12b3ccf867",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l158_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l158_06.webp",
+      "at": 0.603,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l158_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "159": {
+  "scenes": [
+   {
+    "say": "2, 5, 8, 11. Hər dəfə 3 əlavə olunur.",
+    "audio": "53c7d88cc0",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l159_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l159_02.webp",
+      "at": 0.5,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l159_03.webp",
+      "at": 0.7,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l159_04.webp",
+      "at": 0.9,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3, 12, 48, 192. Burada hər ədəd 4-ə vurulur.",
+    "audio": "7422dec44d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l159_05.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l159_06.webp",
+      "at": 0.5,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l159_07.webp",
+      "at": 0.7,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l159_08.webp",
+      "at": 0.9,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Qaydanı bilərək növbəti ədədi tapırıq: 11 üstəgəl 3 bərabərdir 14.",
+    "audio": "67992494a9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l159_09.webp",
+      "at": 0.862,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l159_10.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "160": {
+  "scenes": [
+   {
+    "say": "243 vur 32.",
+    "audio": "c5b39fa519",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l160_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Əvvəlcə 243-ü 2-yə vururuq: 486.",
+    "audio": "167a58c879",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l160_02.webp",
+      "at": 0.377,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l160_03.webp",
+      "at": 0.631,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra 30-a vururuq: 7290.",
+    "audio": "8b3830a62e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l160_04.webp",
+      "at": 0.086,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l160_05.webp",
+      "at": 0.427,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Natamam hasilləri toplayırıq: 486 üstəgəl 7290 bərabərdir 7776.",
+    "audio": "f97d49cc10",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l160_06.webp",
+      "at": 0.634,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l160_07.webp",
+      "at": 0.114,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l160_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "161": {
+  "scenes": [
+   {
+    "say": "214 vur 123. Üç natamam hasil tapırıq.",
+    "audio": "f8d55bf89f",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l161_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "214 vur 3 bərabərdir 642. 214 vur 20 bərabərdir 4280. 214 vur 100 bərabərdir 21400.",
+    "audio": "f4146232db",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l161_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l161_03.webp",
+      "at": 0.277,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l161_04.webp",
+      "at": 0.637,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Toplayırıq: 642 üstəgəl 4280 üstəgəl 21400 bərabərdir 26322.",
+    "audio": "5eccdc0cf8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l161_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l161_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "162": {
+  "scenes": [
+   {
+    "say": "96 böl 32. Qisməti təxmin edirik: 3.",
+    "audio": "0cb42e4fd0",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l162_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l162_02.webp",
+      "at": 0.615,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Vurma ilə yoxlayırıq: 32 vur 3 bərabərdir 96. Deməli, 96 böl 32 bərabərdir 3.",
+    "audio": "b6e4518f25",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l162_03.webp",
+      "at": 0.063,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l162_04.webp",
+      "at": 0.54,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "84 böl 14 bərabərdir 6, çünki 14 vur 6 bərabərdir 84.",
+    "audio": "b13a9ee777",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l162_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l162_06.webp",
+      "at": 0.44,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l162_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "163": {
+  "scenes": [
+   {
+    "say": "2448 böl 24. İlk natamam bölünən 24-dür: 24 böl 24 bərabərdir 1.",
+    "audio": "137d60478b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l163_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l163_02.webp",
+      "at": 0.337,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l163_03.webp",
+      "at": 0.853,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra 4: 4 böl 24 bərabərdir 0.",
+    "audio": "dc0d36b5f4",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l163_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Sonra 48: 48 böl 24 bərabərdir 2. Cavab 102.",
+    "audio": "ec22c369b7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l163_05.webp",
+      "at": 0.214,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l163_06.webp",
+      "at": 0.785,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l163_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "164": {
+  "scenes": [
+   {
+    "say": "Çevrənin bütün nöqtələri mərkəzdən eyni məsafədədir. O – mərkəzdir.",
+    "audio": "5c0a47c2cd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l164_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Mərkəzi çevrənin nöqtəsi ilə birləşdirən parça radiusdur.",
+    "audio": "e5f8e3600d",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l164_02.webp",
+      "at": 0.682,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l164_03.webp",
+      "at": 0.787,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mərkəzdən keçən parça diametrdir. Diametr radiusdan 2 dəfə böyükdür.",
+    "audio": "07e120da90",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l164_04.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l164_05.webp",
+      "at": 0.28,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l164_06.webp",
+      "at": 0.709,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l164_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "165": {
+  "scenes": [
+   {
+    "say": "Bucaqlar dərəcə ilə ölçülür. Düz bucaq 90°-dir.",
+    "audio": "7f43c0c8cf",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l165_01.webp",
+      "at": 0.48,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l165_02.webp",
+      "at": 0.659,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "90°-dən kiçik bucaq iti bucaqdır.",
+    "audio": "4db9496950",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l165_03.webp",
+      "at": 0.361,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l165_04.webp",
+      "at": 0.647,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "90°-dən böyük, 180°-dən kiçik bucaq kor bucaqdır.",
+    "audio": "e3a2d1c507",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l165_05.webp",
+      "at": 0.209,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l165_06.webp",
+      "at": 0.78,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Açıq bucaq 180°-dir.",
+    "audio": "5aaeaa3036",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l165_07.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l165_08.webp",
+      "at": 0.292,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l165_09.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "166": {
+  "scenes": [
+   {
+    "say": "Bucağı transportirlə ölçürük.",
+    "audio": "921a880ad5",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l166_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l166_02.webp",
+      "at": 0.187,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Mərkəzi bucağın təpəsinə qoyuruq, sıfır xəttini bir tərəflə üst-üstə salırıq.",
+    "audio": "48994849d0",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l166_03.webp",
+      "at": 0.175,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l166_04.webp",
+      "at": 0.409,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Digər tərəf 60 bölgüsündən keçir. Bucaq 60°-dir.",
+    "audio": "d4c4fb7a85",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l166_05.webp",
+      "at": 0.16,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l166_06.webp",
+      "at": 0.587,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l166_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "167": {
+  "scenes": [
+   {
+    "say": "Nöqtənin yerini iki ədədlə göstəririk. A (3; 2) nöqtəsini tapaq.",
+    "audio": "ae1ae1c978",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l167_01.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l167_02.webp",
+      "at": 0.547,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Əvvəlcə üfüqi ox üzrə sağa 3 vahid sayırıq.",
+    "audio": "7e4eafdfab",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l167_03.webp",
+      "at": 0.457,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Sonra şaquli ox üzrə yuxarı 2 vahid. Bu, A nöqtəsidir.",
+    "audio": "f7346e2ac8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l167_04.webp",
+      "at": 0.337,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l167_05.webp",
+      "at": 0.659,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l167_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "168": {
+  "scenes": [
+   {
+    "say": "Ornament fiqurların qayda ilə təkrarlanmasından yaranır.",
+    "audio": "e9219b820b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l168_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Fiquru sürüşdürüb təkrarlayırıq.",
+    "audio": "2236f89094",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l168_02.webp",
+      "at": 0.25,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l168_03.webp",
+      "at": 0.4666666666666667,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l168_04.webp",
+      "at": 0.6833333333333333,
+      "fx": "fly"
+     },
+     {
+      "src": "img/lesson/l168_05.webp",
+      "at": 0.9,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Simmetrik yerləşdirəndə gözəl naxış alınır. Azərbaycan xalçalarında belə naxışlar çoxdur.",
+    "audio": "8b1137a725",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l168_06.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l168_07.webp",
+      "at": 0.587,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l168_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "169": {
+  "scenes": [
+   {
+    "say": "Kubun bütün üzlərini müstəvi üzərinə açaq.",
+    "audio": "0284a129be",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l169_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bu, kubun açılışıdır. O, 6 bərabər kvadratdan ibarətdir.",
+    "audio": "f426a0e0cc",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l169_02.webp",
+      "at": 0.133,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l169_03.webp",
+      "at": 0.387,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Düzbucaqlı paralelepipedin açılışı isə 6 düzbucaqlıdan ibarətdir.",
+    "audio": "d36d6f7456",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l169_04.webp",
+      "at": 0.362,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l169_05.webp",
+      "at": 0.539,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l169_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "170": {
+  "scenes": [
+   {
+    "say": "Kublardan fiqur qurulub.",
+    "audio": "1a5e391db4",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l170_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Önündən baxanda hər sütunda neçə kub olduğunu sayırıq: 3, 1 və 2.",
+    "audio": "200320d4b9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l170_02.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l170_03.webp",
+      "at": 0.751,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Yanından və yuxarıdan baxanda başqa şəkillər görürük.",
+    "audio": "5d0461c609",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l170_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l170_05.webp",
+      "at": 0.188,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l170_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}

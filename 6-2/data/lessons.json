@@ -1,0 +1,1316 @@
+{
+ "267": {
+  "scenes": [
+   {
+    "say": "Müəyyən əlamətə görə birləşdirilmiş obyektlər çoxluqdur: A bərabərdir 2, 4, 6, 8.",
+    "audio": "ac34e027c5",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l267_01.webp",
+      "at": 0.459,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "4 A çoxluğunun elementidir.",
+    "audio": "b29d4ebc70",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l267_02.webp",
+      "at": 0.547,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Heç bir elementi olmayan çoxluq boş çoxluqdur.",
+    "audio": "dac6736dc1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l267_03.webp",
+      "at": 0.654,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l267_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "268": {
+  "scenes": [
+   {
+    "say": "A bərabərdir 1, 2, 3, 4. B bərabərdir 3, 4, 5.",
+    "audio": "b27e63a53a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l268_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Ortaq elementlər kəsişmədir: 3 və 4.",
+    "audio": "a727715c70",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l268_02.webp",
+      "at": 0.38,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l268_03.webp",
+      "at": 0.38,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bütün elementlər birləşmədir: 1, 2, 3, 4, 5.",
+    "audio": "e537d6fcf4",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l268_04.webp",
+      "at": 0.276,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l268_05.webp",
+      "at": 0.276,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l268_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "269": {
+  "scenes": [
+   {
+    "say": "Futbol oynayan 17, şahmat oynayan 13 şagird var. 5-i hər ikisini oynayır.",
+    "audio": "22cceefe6b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l269_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Ortaq hissə kəsişmədir: 5 şagird.",
+    "audio": "80f389e72f",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l269_02.webp",
+      "at": 0.0,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Cəmi: 17 üstəgəl 13 çıx 5 bərabərdir 25 şagird.",
+    "audio": "ffcb83eac2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l269_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l269_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l269_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "270": {
+  "scenes": [
+   {
+    "say": "Dəyişənin qiyməti mənfi ədəd də ola bilər: a bərabərdir mənfi 2.",
+    "audio": "1cd906dcb0",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l270_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l270_02.webp",
+      "at": 0.616,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3 vur mənfi 2 üstəgəl 10.",
+    "audio": "e82241fd50",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l270_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mənfi 6 üstəgəl 10 bərabərdir 4.",
+    "audio": "1183de94e2",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l270_04.webp",
+      "at": 0.533,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l270_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "271": {
+  "scenes": [
+   {
+    "say": "Mötərizə qarşısında müsbət ədəd varsa, işarələr dəyişmir: 3x üstəgəl 12.",
+    "audio": "fc42260e0a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l271_01.webp",
+      "at": 0.227,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mənfi işarə varsa, işarələr əksinə dəyişir: mənfi x üstəgəl 7.",
+    "audio": "f2cfd88529",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l271_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mənfi 2, mötərizədə a çıx 5, bərabərdir mənfi 2a üstəgəl 10.",
+    "audio": "6b79b0f1e8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l271_03.webp",
+      "at": 0.465,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l271_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "272": {
+  "scenes": [
+   {
+    "say": "4, mötərizədə 2a çıx 1, çıx 3, mötərizədə a çıx 2.",
+    "audio": "abc73bb5b0",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l272_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mötərizələri açırıq: 8a çıx 4 çıx 3a üstəgəl 6.",
+    "audio": "563b390faa",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l272_02.webp",
+      "at": 0.183,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Oxşar toplananları toplayırıq: 5a üstəgəl 2.",
+    "audio": "4a52a1b26d",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l272_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l272_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "273": {
+  "scenes": [
+   {
+    "say": "5x üstəgəl 4 bərabərdir 2x üstəgəl 19.",
+    "audio": "d3b48d1da6",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l273_01.webp",
+      "at": 0.03,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Toplananı o biri tərəfə keçirəndə işarəsini dəyişirik: 5x çıx 2x bərabərdir 19 çıx 4.",
+    "audio": "ef4f366998",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l273_02.webp",
+      "at": 0.212,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3x bərabərdir 15, x bərabərdir 5.",
+    "audio": "1ba48ee802",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l273_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l273_04.webp",
+      "at": 0.53,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l273_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "274": {
+  "scenes": [
+   {
+    "say": "İki ədədin cəmi 64-dür. Biri digərindən 12 çoxdur.",
+    "audio": "dda4573792",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l274_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tənlik: x üstəgəl, mötərizədə x üstəgəl 12, bərabərdir 64.",
+    "audio": "1e4f8c90ec",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l274_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "2x bərabərdir 52, x bərabərdir 26. O biri ədəd 38-dir.",
+    "audio": "43c05f4bc8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l274_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l274_04.webp",
+      "at": 0.617,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l274_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "275": {
+  "scenes": [
+   {
+    "say": "x üstəgəl 5 böyükdür 9. Tənlik kimi həll edirik: x böyükdür 4.",
+    "audio": "2d9b0f47b2",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l275_01.webp",
+      "at": 0.563,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Həllər 4-dən böyük ədədlərdir. Ən kiçik tam həll 5-dir.",
+    "audio": "68403600c9",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l275_02.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l275_03.webp",
+      "at": 0.23,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l275_04.webp",
+      "at": 0.53,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mənfi 3 kiçikdir x kiçikdir 2: tam həllər mənfi 2, mənfi 1, 0 və 1-dir.",
+    "audio": "54a65eb1b7",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l275_05.webp",
+      "at": 0.03,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l275_06.webp",
+      "at": 0.373,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l275_07.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l275_08.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "276": {
+  "scenes": [
+   {
+    "say": "Təpəni qarşı tərəfin orta nöqtəsi ilə birləşdirən parça mediandır.",
+    "audio": "9ea1c2b64d",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l276_01.webp",
+      "at": 0.283,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l276_02.webp",
+      "at": 0.813,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təpədəki bucağı yarıya bölən parça tənböləndir.",
+    "audio": "fdc20aaee6",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l276_03.webp",
+      "at": 0.299,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l276_04.webp",
+      "at": 0.703,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Təpədən qarşı tərəfə çəkilən perpendikulyar hündürlükdür. Hər üçbucağın 3 medianı, 3 tənböləni, 3 hündürlüyü var.",
+    "audio": "fedd35d0e3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l276_05.webp",
+      "at": 0.221,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l276_06.webp",
+      "at": 0.351,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l276_07.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "277": {
+  "scenes": [
+   {
+    "say": "İki tərəfi və onların arasındakı bucaq bərabərdirsə, üçbucaqlar konqruyentdir: TBT.",
+    "audio": "b7930bedc8",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l277_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l277_02.webp",
+      "at": 0.92,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bir tərəfi və ona bitişik iki bucağı bərabərdirsə: BTB.",
+    "audio": "7166328211",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l277_03.webp",
+      "at": 0.889,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Üç tərəfi bərabərdirsə: TTT.",
+    "audio": "326df2f77b",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l277_04.webp",
+      "at": 0.801,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l277_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "278": {
+  "scenes": [
+   {
+    "say": "İki paralel düz xətti üçüncü düz xətt kəsir.",
+    "audio": "38b6329535",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l278_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Uyğun bucaqlar bərabərdir. Daxili çarpaz bucaqlar da bərabərdir.",
+    "audio": "e8f17b26d5",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l278_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l278_03.webp",
+      "at": 0.496,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l278_04.webp",
+      "at": 0.199,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Birtərəfli daxili bucaqların cəmi 180°-dir.",
+    "audio": "6a9e86b648",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l278_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l278_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "279": {
+  "scenes": [
+   {
+    "say": "Hər üçbucağın bucaqlarının cəmi 180°-dir.",
+    "audio": "09785fb429",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l279_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l279_02.webp",
+      "at": 0.471,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İki bucaq 50° və 60°-dirsə, üçüncü bucaq 180° çıx 50° çıx 60°, yəni 70°-dir.",
+    "audio": "e5221c7d33",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l279_03.webp",
+      "at": 0.311,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Bərabərtərəfli üçbucağın hər bucağı 60°-dir.",
+    "audio": "90a29b892a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l279_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l279_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "280": {
+  "scenes": [
+   {
+    "say": "Üçbucağın hər tərəfi digər iki tərəfin cəmindən kiçikdir.",
+    "audio": "445f30738c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l280_01.webp",
+      "at": 0.805,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "3, 4 və 8 sm-dən üçbucaq olmaz, çünki 3 üstəgəl 4 kiçikdir 8-dən.",
+    "audio": "0fdb154dda",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l280_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l280_03.webp",
+      "at": 0.462,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "5, 6 və 10 sm-dən isə olar.",
+    "audio": "f14da4f427",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l280_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l280_05.webp",
+      "at": 0.792,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l280_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "281": {
+  "scenes": [
+   {
+    "say": "Oturacaq 10 sm, hündürlük 6 sm.",
+    "audio": "4b128b2ae9",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l281_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l281_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Üçbucağın sahəsi oturacaqla hündürlüyün hasilinin yarısıdır: S bərabərdir a vur h böl 2.",
+    "audio": "c563a43baa",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l281_03.webp",
+      "at": 0.647,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "10 vur 6 böl 2 bərabərdir 30 sm².",
+    "audio": "94a845641e",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l281_04.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l281_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "282": {
+  "scenes": [
+   {
+    "say": "Paraleloqramın sahəsi oturacaqla hündürlüyün hasilidir: S bərabərdir a vur h.",
+    "audio": "4038be05e3",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l282_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l282_02.webp",
+      "at": 0.694,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Rombun sahəsi diaqonalların hasilinin yarısıdır.",
+    "audio": "c0fdc8cad2",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l282_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l282_04.webp",
+      "at": 0.251,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l282_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "283": {
+  "scenes": [
+   {
+    "say": "Çevrənin uzunluğu C bərabərdir 2 pi r.",
+    "audio": "a4977fed2c",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l283_01.webp",
+      "at": 0.05,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l283_02.webp",
+      "at": 0.405,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Dairənin sahəsi S bərabərdir pi r kvadrat. Pi təqribən 3,14-dür.",
+    "audio": "3f044bdb1d",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l283_03.webp",
+      "at": 0.0,
+      "fx": "fade"
+     },
+     {
+      "src": "img/lesson/l283_04.webp",
+      "at": 0.165,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Radiusu 5 sm olan çevrə: 2 vur 3,14 vur 5 bərabərdir 31,4 sm.",
+    "audio": "e04e047e33",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l283_05.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l283_06.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "284": {
+  "scenes": [
+   {
+    "say": "Silindrin yan səthi açılanda düzbucaqlı alınır.",
+    "audio": "46c29a5e5a",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l284_01.webp",
+      "at": 0.576,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Onun tərəfləri 2 pi r və h-dır: yan səth 2 pi r h.",
+    "audio": "ec24cad197",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l284_02.webp",
+      "at": 0.591,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Tam səth: yan səth üstəgəl iki oturacaq: 2 pi r, mötərizədə r üstəgəl h.",
+    "audio": "a5959bed52",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l284_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l284_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "285": {
+  "scenes": [
+   {
+    "say": "Prizmanın və silindrin həcmi oturacağın sahəsi ilə hündürlüyün hasilidir: V bərabərdir S vur h.",
+    "audio": "ddb82f0161",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l285_01.webp",
+      "at": 0.748,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Silindrin həcmi: V bərabərdir pi r kvadrat h.",
+    "audio": "18f0b8decb",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l285_02.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Radiusu 2 sm, hündürlüyü 10 sm: 3,14 vur 4 vur 10 bərabərdir 125,6 sm³.",
+    "audio": "ee135dbffd",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l285_03.webp",
+      "at": 0.24,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l285_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "286": {
+  "scenes": [
+   {
+    "say": "Sıraya düzülmüş ədədlər: 2, 4, 6, 7, 9.",
+    "audio": "cc6027bc40",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l286_01.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ortadakı ədəd mediandır: 6.",
+    "audio": "0b036150ab",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l286_02.webp",
+      "at": 0.413,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ən çox təkrarlanan ədəd modadır: 3, 5, 5, 8 sırasında moda 5-dir.",
+    "audio": "4446ccc50f",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l286_03.webp",
+      "at": 0.396,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l286_04.webp",
+      "at": 0.798,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l286_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "287": {
+  "scenes": [
+   {
+    "say": "Mütləq baş verən hadisə yəqin hadisədir.",
+    "audio": "25769548ad",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l287_01.webp",
+      "at": 0.555,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Heç vaxt baş verməyən hadisə mümkün olmayan hadisədir.",
+    "audio": "8d4fb3640a",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l287_02.webp",
+      "at": 0.499,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Baş verə də bilən, verməyə də bilən hadisə təsadüfidir. Zəri atanda 6 nəticə mümkündür.",
+    "audio": "080b24b4bf",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l287_03.webp",
+      "at": 0.447,
+      "fx": "pop"
+     },
+     {
+      "src": "img/lesson/l287_04.webp",
+      "at": 0.591,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l287_05.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "288": {
+  "scenes": [
+   {
+    "say": "Ehtimal əlverişli nəticələrin sayının bütün nəticələrin sayına nisbətidir.",
+    "audio": "1ebca77271",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l288_01.webp",
+      "at": 0.818,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Zəri atanda 3 düşməsinin ehtimalı 1/6-dir.",
+    "audio": "cd58949399",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l288_02.webp",
+      "at": 0.196,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Cüt ədəd düşməsinin ehtimalı 3/6, yəni 1/2-dir.",
+    "audio": "6cbeb6cff1",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l288_03.webp",
+      "at": 0.0,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l288_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "289": {
+  "scenes": [
+   {
+    "say": "Tezlik cədvəlində hər qiymətin neçə dəfə təkrarlandığı yazılır.",
+    "audio": "b103d15108",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l289_01.webp",
+      "at": 0.0,
+      "fx": "fade"
+     }
+    ]
+   },
+   {
+    "say": "Məlumatları sütunlu diaqramla da göstərə bilərik.",
+    "audio": "be87ceb5c8",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l289_02.webp",
+      "at": 0.204,
+      "fx": "fly"
+     }
+    ]
+   },
+   {
+    "say": "Cədvəldən moda, median və ədədi ortanı tapmaq olar. Burada moda 4-dür.",
+    "audio": "aa051f8c61",
+    "keep": true,
+    "layers": [
+     {
+      "src": "img/lesson/l289_03.webp",
+      "at": 0.775,
+      "fx": "pop"
+     }
+    ]
+   },
+   {
+    "say": "İndi siz cəhd edin!",
+    "audio": "ba1fb868fd",
+    "keep": false,
+    "layers": [
+     {
+      "src": "img/lesson/l289_04.webp",
+      "at": 0.05,
+      "fx": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}

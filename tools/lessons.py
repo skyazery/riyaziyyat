@@ -1,6 +1,7 @@
 """Qısa video dərslər (mövzudan əvvəl ~30 s): hər səhnə = səs + üst-üstə düşən şəkil qatları.
 Qatlar eyni ölçüdə (800×600, şəffaf) çəkilir, app.js onları səsə uyğun vaxtda göstərir.
 Köməkçilər; dərslərin özü tools/lessons11.py, lessons12.py, lessons21.py, lessons22.py-dadır."""
+import re
 import hashlib, json, math, os, sys
 from PIL import Image, ImageDraw
 sys.path.insert(0, os.path.dirname(__file__))
@@ -39,7 +40,7 @@ class Lesson:
         """layers: [(qat, an, effekt[, gizlənmə anı])] – an səsin uzunluğunun hissəsidir (0..1)"""
         sc = {'say': say, 'audio': aid(say), 'keep': keep, 'layers': []}
         for L in layers:
-            d = {'src': L[0], 'at': L[1], 'fx': L[2]}
+            d = {'src': L[0], 'at': when(say, L[1]), 'fx': L[2]}
             if len(L) > 3:
                 d['out'] = L[3]
             sc['layers'].append(d)
@@ -64,6 +65,49 @@ class Lesson:
             voice[s['audio']] = s['say']
         json.dump(voice, open(vp, 'w'), ensure_ascii=False, indent=1)
         print(self.book, self.n, len(self.scenes), 'səhnə')
+
+
+_ONE = ['', 'bir', 'iki', 'üç', 'dörd', 'beş', 'altı', 'yeddi', 'səkkiz', 'doqquz']
+_TEN = ['', 'on', 'iyirmi', 'otuz', 'qırx', 'əlli', 'altmış', 'yetmiş', 'səksən', 'doxsan']
+
+
+def az_num(n):
+    """ədədi sözlə (yalnız səs uzunluğunu təxmin etmək üçün)"""
+    if n == 0:
+        return 'sıfır'
+    out = []
+    if n >= 1000:
+        k = n // 1000
+        out.append(('' if k == 1 else az_num(k) + ' ') + 'min')
+        n %= 1000
+    if n >= 100:
+        h = n // 100
+        out.append(('' if h == 1 else _ONE[h] + ' ') + 'yüz')
+        n %= 100
+    if n >= 10:
+        out.append(_TEN[n // 10])
+        n %= 10
+    if n:
+        out.append(_ONE[n])
+    return ' '.join(out)
+
+
+def spoken(s):
+    from speak import speakable
+    return re.sub(r'\d+', lambda m: az_num(int(m.group())), speakable(s))
+
+
+def when(say, at):
+    """an: ədəd (0..1) və ya cümlədəki söz – həmin söz deyiləndə görünür ('söz#2' – ikinci dəfə)"""
+    if not isinstance(at, str):
+        return at
+    word, k = (at.rsplit('#', 1) + ['1'])[:2] if '#' in at else (at, '1')
+    i = -1
+    for _ in range(int(k)):
+        i = say.find(word, i + 1)
+        assert i >= 0, (say, at)
+    full = len(spoken(say))
+    return round(max(0.0, min(0.95, len(spoken(say[:i])) / full - 0.02)), 3)
 
 
 def big(s, size=96, color=INK):
@@ -169,7 +213,8 @@ def nline(a, b, y=330, x0=70, x1=730, marks=(), size=34):
     d.polygon([(x1 + 44, y), (x1 + 26, y - 10), (x1 + 26, y + 10)], fill=INK + (255,))
     for v in range(a, b + 1):
         d.line([(X(v), y - 12), (X(v), y + 12)], fill=INK + (255,), width=4)
-        d.text((X(v), y + 36), str(v), font=font(size), fill=(RED if v in marks else INK) + (255,), anchor='mm')
+        if size:
+            d.text((X(v), y + 36), str(v), font=font(size), fill=(RED if v in marks else INK) + (255,), anchor='mm')
     return im, X
 
 
@@ -313,4 +358,173 @@ def label(s, size=40, color=INK, pad=14):
     im = Image.new('RGBA', (t.width + 2 * pad, t.height + 2 * pad), (0, 0, 0, 0))
     ImageDraw.Draw(im).rounded_rectangle([0, 0, im.width - 1, im.height - 1], 12, fill=(255, 255, 255, 235))
     im.alpha_composite(t, (pad, pad))
+    return im
+
+
+# ---- sütunla hesablama (rəqəmlər dəqiq sütunlarda) ----
+class Col:
+    """rəqəmləri sağdan sola sabit sütunlarda yazır. k=0 təkliklər, 1 onluqlar, 2 yüzlüklər…"""
+
+    def __init__(self, xr=500, dx=62, y0=130, dy=88, size=74):
+        self.xr, self.dx, self.y0, self.dy, self.size = xr, dx, y0, dy, size
+
+    def x(self, k):
+        return self.xr - k * self.dx
+
+    def y(self, i):
+        return self.y0 + i * self.dy
+
+    def num(self, s, i, color=INK, size=None):
+        s = str(s)
+        return [(txt(ch, size or self.size, color), self.x(k), self.y(i)) for k, ch in enumerate(reversed(s)) if ch != ' ']
+
+    def digit(self, ch, k, i, color=GREEN, size=None):
+        return [(txt(str(ch), size or self.size, color), self.x(k), self.y(i))]
+
+    def setup(self, nums, op, width=None):
+        """ədədlər, işarə və xətt; nəticə sətri = len(nums)"""
+        n = width or max(len(str(v)) for v in nums)
+        out = []
+        for i, v in enumerate(nums):
+            out += self.num(v, i)
+        out.append((txt('×' if op == '·' else op, self.size, BLUE), self.x(n) - 10, self.y(len(nums) - 1)))
+        w = (n + 1) * self.dx
+        im = Image.new('RGBA', (w, 10), (0, 0, 0, 0))
+        ImageDraw.Draw(im).rectangle([0, 2, w - 1, 8], fill=INK + (255,))
+        self.liney = self.y(len(nums) - 1) + self.dy * 0.55
+        out.append((im, self.x(0) + self.dx / 2 - w / 2, self.liney))
+        self.res = len(nums) + 0.1
+        return out
+
+    def ring(self, k, i0, i1, color=ORANGE):
+        h = (i1 - i0) * self.dy + self.dy * 0.95
+        return [(ring(int(self.dx * 0.92), int(h), color), self.x(k), (self.y(i0) + self.y(i1)) / 2)]
+
+    def carry(self, ch, k, color=RED):
+        """yuxarıda kiçik rəqəm (keçən onluq və s.)"""
+        return [(txt(str(ch), int(self.size * 0.5), color), self.x(k), self.y(0) - self.dy * 0.62)]
+
+    def cross(self, k, i=0):
+        im = Image.new('RGBA', (int(self.dx * 0.7), int(self.size * 0.9)), (0, 0, 0, 0))
+        ImageDraw.Draw(im).line([(0, im.height), (im.width, 0)], fill=RED + (255,), width=5)
+        return [(im, self.x(k), self.y(i))]
+
+
+def hto(h, t, o, x, y, cell=14):
+    """yüzlük lövhələr, onluq çubuqlar, təkliklər soldan sağa; [(şəkil,x,y)], sonda növbəti x"""
+    out = []
+    F, R, U = flat(cell), rod(cell), unit(cell)
+    for i in range(h):
+        out.append((F, x + F.width / 2, y))
+        x += F.width + 10
+    for i in range(t):
+        out.append((R, x + R.width / 2, y))
+        x += R.width + 6
+    x += 10
+    for i in range(o):
+        out.append((U, x + (i % 3) * (cell + 6) + cell / 2, y - 3 * cell + (i // 3) * (cell + 6)))
+    return out
+
+
+def frac(a, b, size=70, color=INK):
+    """kəsr şəkli a/b"""
+    ta, tb = txt(str(a), size, color), txt(str(b), size, color)
+    w = max(ta.width, tb.width) + 20
+    im = Image.new('RGBA', (w, ta.height + tb.height + 24), (0, 0, 0, 0))
+    im.alpha_composite(ta, ((w - ta.width) // 2, 0))
+    ImageDraw.Draw(im).rectangle([0, ta.height + 8, w - 1, ta.height + 14], fill=color + (255,))
+    im.alpha_composite(tb, ((w - tb.width) // 2, ta.height + 22))
+    return im
+
+
+def fbar(n, k, w=480, h=90, color=BLUE, parts=True):
+    """n bərabər hissəyə bölünmüş zolaq, k hissəsi rənglənib"""
+    im = Image.new('RGBA', (w + 8, h + 8), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for i in range(n):
+        x0, x1 = 4 + i * w / n, 4 + (i + 1) * w / n
+        fill = tuple(int(v * 0.45 + 255 * 0.55) for v in color) if i < k else (255, 255, 255)
+        d.rectangle([x0, 4, x1, 4 + h], fill=fill + (255,), outline=INK + (255,), width=4)
+    return im
+
+
+def pie(n, k, r=110, color=ORANGE):
+    im = Image.new('RGBA', (2 * r + 10, 2 * r + 10), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for i in range(n):
+        a0, a1 = -90 + 360 * i / n, -90 + 360 * (i + 1) / n
+        fill = tuple(int(v * 0.45 + 255 * 0.55) for v in color) if i < k else (255, 255, 255)
+        d.pieslice([5, 5, 5 + 2 * r, 5 + 2 * r], a0, a1, fill=fill + (255,), outline=INK + (255,), width=4)
+    return im
+
+
+def arrow(x0, y0, x1, y1, color=ORANGE, width=6):
+    im, d = canvas()
+    d.line([(x0, y0), (x1, y1)], fill=color + (255,), width=width)
+    a = math.atan2(y1 - y0, x1 - x0)
+    for s in (2.6, -2.6):
+        d.line([(x1, y1), (x1 + 22 * math.cos(a + s), y1 + 22 * math.sin(a + s))], fill=color + (255,), width=width)
+    return (im, W / 2, H / 2)
+
+
+def dots(rows, cols, x, y, dx=46, dy=46, color=RED, r=17):
+    return [(dot(color, r), x + c * dx, y + rr * dy) for rr in range(rows) for c in range(cols)]
+
+
+def fline(parts, y, size=56, cx=W / 2, gap=16, color=INK):
+    """kəsrli sətir: parts – sətir və ya (a, b) kəsr; ortalanmış [(şəkil,x,y)]"""
+    pics = []
+    for p in parts:
+        if isinstance(p, tuple):
+            pics.append(frac(p[0], p[1], size * 0.72, color))
+        else:
+            pics.append(txt(p, size, BLUE if p in '+−=·:<>≈' else color))
+    tot = sum(p.width for p in pics) + gap * (len(pics) - 1)
+    x = cx - tot / 2
+    out = []
+    for p in pics:
+        out.append((p, x + p.width / 2, y))
+        x += p.width + gap
+    return out
+
+
+def chars(s, cx, y, size=70, color=INK, colors=None):
+    """mətni hərf-hərf; qaytarır (items, [x mərkəzləri])"""
+    pics = [txt(ch, size, (colors or {}).get(i, color)) if ch != ' ' else None for i, ch in enumerate(s)]
+    sp = size * 0.32
+    ws = [p.width if p else sp for p in pics]
+    tot = sum(ws) + 2 * (len(ws) - 1)
+    x = cx - tot / 2
+    items, xs = [], []
+    for p, w in zip(pics, ws):
+        xs.append(x + w / 2)
+        if p:
+            items.append((p, x + w / 2, y))
+        x += w + 2
+    return items, xs
+
+
+def box3(a, b, c, cell=40, cx=330, cy=330, show_units=True):
+    """a×b×c kublar (uzunluq, en, hündürlük)"""
+    im, d = canvas()
+    ox, oy = cell * 0.5, cell * 0.5
+    for z in range(c):
+        for y in range(b - 1, -1, -1):
+            for x in range(a):
+                X = cx - a * cell / 2 + x * cell + y * ox
+                Y = cy - z * cell - y * oy
+                d.polygon([(X, Y), (X + ox, Y - oy), (X + cell + ox, Y - oy), (X + cell, Y)], fill=(210, 230, 250, 255), outline=INK + (255,))
+                d.polygon([(X + cell, Y), (X + cell + ox, Y - oy), (X + cell + ox, Y + cell - oy), (X + cell, Y + cell)], fill=(170, 200, 240, 255), outline=INK + (255,))
+                d.rectangle([X, Y, X + cell, Y + cell], fill=(190, 215, 250, 255), outline=INK + (255,))
+    return im
+
+
+def cube3(cx, cy, s=130, o=50, color=(180, 225, 180)):
+    im, d = canvas()
+    F = [(cx - s / 2, cy - s / 2 + o / 2), (cx + s / 2, cy - s / 2 + o / 2), (cx + s / 2, cy + s / 2 + o / 2), (cx - s / 2, cy + s / 2 + o / 2)]
+    Bk = [(x + o, y - o) for x, y in F]
+    lt = tuple(min(255, v + 30) for v in color)
+    d.polygon([F[0], F[1], Bk[1], Bk[0]], fill=lt + (255,), outline=INK + (255,), width=5)
+    d.polygon([F[1], F[2], Bk[2], Bk[1]], fill=lt + (255,), outline=INK + (255,), width=5)
+    d.polygon(F, fill=color + (255,), outline=INK + (255,), width=5)
     return im
