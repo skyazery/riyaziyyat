@@ -471,7 +471,7 @@ t = T(84, 'Alış-veriş',
       vstack([hstack([priced('🧢', '9 man'), priced('🧣', '15 man'), unit_expr(['9', 'man', '+', '15', 'man', '=', '24', 'man'], 44)], 18), unit_expr(['4', '·', '2', 'man', '=', '8', 'man'], 44)], 16))
 t.num('Ödəniləcək məbləği tapın.', [56], vstack([hstack([priced('👢', '42 man'), priced('🧤', '14 man')], 30), unit_expr(['42', '+', '14', '=', BOX, 'man'], 60)], 14), disp='56 manat')
 t.num('Bir karandaş 9 qəpikdir. 4 karandaş neçə qəpikdir?', [36], vstack([hstack([priced('✏️', '9 qəp', 80) for _ in range(4)], 14), unit_expr(['4', '·', '9', '=', BOX, 'qəp'], 60)], 14), disp='36 qəpik')
-t.num('Papaq 9 manat, şərf 15 manatdır. Hamısı neçə manatdır?', [24], vstack([hstack([priced('🧢', '9 man'), priced('🧣', '15 man')], 30), unit_expr(['9', '+', '15', '=', BOX, 'man'], 60)], 14), disp='24 manat')
+t.num('Papaq 8 manat, şərf 17 manatdır. Hamısı neçə manatdır?', [25], vstack([hstack([priced('🧢', '8 man'), priced('🧣', '17 man')], 30), unit_expr(['8', '+', '17', '=', BOX, 'man'], 60)], 14), disp='25 manat')
 t.num('Bir keks 2 manatdır. 5 keks neçə manatdır?', [10], vstack([hstack([priced('🧁', '2 man', 70) for _ in range(5)], 10), unit_expr(['5', '·', '2', '=', BOX, 'man'], 60)], 14), disp='10 manat')
 t.num('Elxanın 50 manatı var idi. O, 32 manatlıq top aldı. Onun neçə manatı qaldı?', [18], vstack([priced('⚽', '32 man'), unit_expr(['50', '−', '32', '=', BOX, 'man'], 60)], 14), disp='18 manat')
 t.num('Kitab 18 manat, dəftər 3 manatdır. Lalə 25 manat verdi. Əvvəl məbləği, sonra qalığı tapın.', [21, 4],
@@ -503,7 +503,7 @@ t = T(86, 'Kütlə',
 t.num('Tərəzi bərabərdir. Qarpız neçə kiloqramdır?', [5], hstack([scale([em('🍉', 100)], [weight(2), weight(3)], 0, 520), box(), txt('kq', 44, BLUE)], 14), disp='5 kq')
 t.num('Tərəzi bərabərdir. Kələm neçə kiloqramdır?', [4], hstack([scale([em('🥬', 90)], [weight(2), weight(2)], 0, 520), box(), txt('kq', 44, BLUE)], 14), disp='4 kq')
 t.num('Tərəzi bərabərdir. Karandaş neçə qramdır?', [15], vstack([scale([em('✏️', 80)], [gram(5), gram(5), gram(5)], 0, 520), unit_expr(['3', '·', '5', '=', BOX, 'q'], 56)], 12), disp='15 q')
-t.num('Tərəzi bərabərdir. Pozan neçə qramdır?', [19], hstack([scale([em('🧽', 80)], [gram(5), gram(5), gram(5), gram(2), gram(2)], 0, 560), box(), txt('q', 44, BLUE)], 14), disp='19 q')
+t.num('Tərəzi bərabərdir. Süngər neçə qramdır?', [19], hstack([scale([em('🧽', 80)], [gram(5), gram(5), gram(5), gram(2), gram(2)], 0, 560), box(), txt('q', 44, BLUE)], 14), disp='19 q')
 t.choice('Ağır olanı dairəyə alın.', [em('🍉', 100), em('🍓', 100)], 0, stem=scale([em('🍉', 90)], [em('🍓', 50)], -1, 480), disp='qarpız')
 t.num('Hesablayın.', [39], unit_expr(['25', 'kq', '+', '14', 'kq', '=', BOX, 'kq'], 60), disp='39 kq')
 t.num('Hesablayın.', [32], unit_expr(['50', 'kq', '−', '18', 'kq', '=', BOX, 'kq'], 60), disp='32 kq')

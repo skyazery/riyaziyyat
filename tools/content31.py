@@ -68,19 +68,19 @@ t.num('Lalənin kitabları 192, 160, 96 və 184 səhifədir. Ən qalın kitab ne
 t = T(95, 'Yuvarlaqlaşdırma',
       'Ədədi onluqlara qədər yuvarlaqlaşdıranda təkliklərin yerinə 0 yazırıq. Təklik 5-dən kiçikdirsə, onluqlar dəyişmir: 123 ≈ 120. Təklik 5 və ya 5-dən böyükdürsə, onluqlar 1 artır: 268 ≈ 270.',
       vstack([eqbox(['123', '≈', '120'], 60), eqbox(['268', '≈', '270'], 60)], 14))
-for n_ in (77, 123, 268, 512, 345):
+for n_ in (77, 134, 286, 512, 345):
     t.num('Ədədi onluqlara qədər yuvarlaqlaşdırın.', [int(round(n_ / 10.0 + 1e-9)) * 10 if n_ % 10 != 5 else (n_ // 10 + 1) * 10], eqbox([str(n_), '≈', BOX], 76))
 t.num('Ədəd oxuna baxın. 77-yə ən yaxın onluq hansıdır?', [80], vstack([numline(70, 80, 64, marks=(77,), size=26), hstack([arrow(), box()], 12)], 12))
 t.num('Ədədi yüzlüklərə qədər yuvarlaqlaşdırın.', [600], eqbox(['608', '≈', BOX], 76))
 t.num('Ədədi yüzlüklərə qədər yuvarlaqlaşdırın.', [300], eqbox(['271', '≈', BOX], 76))
-t.choice('Şkafda 56 kitab var. Onluqlara qədər yuvarlaqlaşdıranda neçədir? Dairəyə alın.', ['60', '50', '56'], 0, stem=em('📚', 110))
+t.choice('Şkafda 56 kitab var. Onluqlara qədər yuvarlaqlaşdıranda neçədir? Dairəyə alın.', ['60', '50', '56'], 0, stem=hstack([em('📚', 110), txt('56', 80, INK)], 16))
 t.choice('Hansı ədədi onluqlara qədər yuvarlaqlaşdıranda 90 alınır? Dairəyə alın.', ['86', '96', '83'], 0)
 
 # ============================================================ 96
 t = T(96, 'Üçrəqəmli ədədlərin toplanması',
       'Üçrəqəmli ədədləri toplayanda əvvəlcə təkliklər, sonra onluqlar, axırda yüzlüklər toplanır: 324 + 213 = 537.',
       hstack([vcolx(324, 213, '+', 60, show=True), expr2(['324', '+', '213', '=', '537'], 52)], 30))
-colsum(t, [(324, 213), (446, 350), (512, 276), (231, 604)], '+')
+colsum(t, [(341, 225), (446, 350), (512, 276), (231, 604)], '+')
 rows(t, 'Cəmi tapın.', [(452, 136), (703, 192)], '+')
 t.num('Mərtəbələri ayrı-ayrı toplayın.', [524, 534, 537], stacked([['324', '+', '200', '=', BOX], ['524', '+', '10', '=', BOX], ['534', '+', '3', '=', BOX]], 52), disp='524, 534, 537')
 t.num('Bir rəfdə 234, o biri rəfdə 152 karandaş var. Cəmi neçə karandaş var?', [386], word(['✏️', '📦'], ['234', '+', '152', '=', BOX]))
@@ -91,7 +91,7 @@ t.num('Məktəbdə 312 qız və 245 oğlan var. Məktəbdə neçə şagird var?'
 t = T(97, 'Üçrəqəmli ədədlərin toplanması (yeni onluğun yaranması)',
       'Təkliklərin cəmi 10-dan çox olanda yeni onluq yaranır: 5 + 7 = 12 təklik = 1 onluq 2 təklik. 245 + 127 = 372.',
       hstack([vcolx(245, 127, '+', 60, show=True), expr2(['245', '+', '127', '=', '372'], 52)], 30))
-colsum(t, [(245, 127), (318, 6), (436, 248), (527, 165)], '+')
+colsum(t, [(256, 138), (318, 6), (436, 248), (527, 165)], '+')
 rows(t, 'Cəmi tapın.', [(235, 27), (649, 34)], '+')
 t.num('Mağazada 227 yumurta var idi. Daha 115 yumurta gətirdilər. Mağazada neçə yumurta oldu?', [342], word(['🥚', '🏪'], ['227', '+', '115', '=', BOX]))
 t.choice('Hansı cəmdə yeni onluq yaranır? Dairəyə alın.', ['356 + 127', '341 + 125', '230 + 452'], 0)
@@ -102,7 +102,7 @@ t.num('Şəhərə avtobusla 148, qatarla 236 turist gəldi. Cəmi neçə turist 
 t = T(98, 'Üçrəqəmli ədədlərin toplanması (yeni yüzlüyün yaranması)',
       'Onluqların cəmi 10-dan çox olanda yeni yüzlük yaranır: 5 onluq + 7 onluq = 12 onluq = 1 yüzlük 2 onluq. 253 + 172 = 425.',
       hstack([vcolx(253, 172, '+', 60, show=True), expr2(['253', '+', '172', '=', '425'], 52)], 30))
-colsum(t, [(253, 172), (461, 384), (372, 195), (184, 341)], '+')
+colsum(t, [(264, 181), (461, 384), (372, 195), (184, 341)], '+')
 rows(t, 'Cəmi tapın.', [(590, 130), (382, 56)], '+')
 t.num('Onluqları toplayın və yüzlüyə çevirin.', [13, 3], stacked([['8', 'onluq', '+', '5', 'onluq', '=', BOX, 'onluq'], ['13', 'onluq', '=', '1', 'yüzlük', '+', BOX, 'onluq']], 44), disp='13, 3')
 t.choice('Hansı cəmdə yeni yüzlük yaranır? Dairəyə alın.', ['362 + 154', '312 + 154', '362 + 114'], 0)
@@ -113,7 +113,7 @@ rows(t, 'Cəmi tapın.', [(291, 46)], '+')
 t = T(99, 'Üçrəqəmli ədədlərin toplanması (yeni onluq və yüzlüyün yaranması)',
       'Bəzən həm təkliklərdən yeni onluq, həm də onluqlardan yeni yüzlük yaranır: 258 + 167 = 425.',
       hstack([vcolx(258, 167, '+', 60, show=True), expr2(['258', '+', '167', '=', '425'], 52)], 30))
-colsum(t, [(258, 167), (379, 246), (486, 157), (195, 238)], '+')
+colsum(t, [(267, 158), (379, 246), (486, 157), (195, 238)], '+')
 rows(t, 'Cəmi tapın.', [(568, 275), (647, 86)], '+')
 t.num('Birinci gün 365, ikinci gün 278 bilet satıldı. Cəmi neçə bilet satıldı?', [643], word(['🎫'], ['365', '+', '278', '=', BOX]))
 t.choice('Hansı cəm 500-ə bərabərdir? Dairəyə alın.', ['247 + 253', '247 + 263', '237 + 253'], 0)
@@ -124,7 +124,7 @@ t.num('Bağda 186 alma və 157 armud ağacı var. Cəmi neçə ağac var?', [343
 t = T(100, 'Üç və daha çox ədədin toplanması',
       'Üç ədədi alt-alta toplayanda da əvvəlcə təklikləri, sonra onluqları, sonra yüzlükləri toplayırıq: 258 + 419 + 164 = 841.',
       hstack([vcoln([258, 419, 164], 54, show=True), expr2(['258', '+', '419', '+', '164', '=', '841'], 44)], 30))
-for ns in ([258, 419, 164], [283, 397, 172], [402, 13, 152]):
+for ns in ([267, 318, 145], [283, 397, 172], [402, 13, 152]):
     t.num('Alt-alta toplayın.', [sum(ns)], vcoln(ns, 60))
 for ns in ([125, 337, 138], [363, 82, 75]):
     t.num('Cəmi tapın.', [sum(ns)], expr2([str(ns[0]), '+', str(ns[1]), '+', str(ns[2]), '=', BOX], 60))
@@ -153,7 +153,7 @@ t.num('Elxan 438 + 327 misalını mərtəbələrə ayırmaqla həll etdi. Cəm n
 t = T(102, 'Üçrəqəmli ədədlərin çıxılması',
       'Üçrəqəmli ədədləri çıxanda əvvəlcə təkliklər, sonra onluqlar, axırda yüzlüklər çıxılır: 587 − 243 = 344.',
       hstack([vcolx(587, 243, '−', 60, show=True), expr2(['587', '−', '243', '=', '344'], 52)], 30))
-colsum(t, [(587, 243), (968, 425), (756, 302), (489, 176)], '−')
+colsum(t, [(596, 352), (968, 425), (756, 302), (489, 176)], '−')
 rows(t, 'Fərqi tapın.', [(875, 234), (698, 56)], '−')
 t.num('Mərtəbələri ayrı-ayrı çıxın.', [387, 347, 344], stacked([['587', '−', '200', '=', BOX], ['387', '−', '40', '=', BOX], ['347', '−', '3', '=', BOX]], 52), disp='387, 347, 344')
 t.num('Mağazada 675 kitab var idi. 230 kitab satıldı. Neçə kitab qaldı?', [445], word(['📚', '🏪'], ['675', '−', '230', '=', BOX]))
@@ -164,7 +164,7 @@ t.num('Məktəbdə 548 şagird var. Onlardan 315-i ekskursiyaya getdi. Neçə ş
 t = T(103, 'Üçrəqəmli ədədlərin çıxılması (onluğun ayrılması)',
       'Təkliklər çatmayanda azalandan 1 onluq ayırıb təkliklərə əlavə edirik: 352 − 128 = 224.',
       hstack([vcolx(352, 128, '−', 60, show=True), expr2(['352', '−', '128', '=', '224'], 52)], 30))
-colsum(t, [(352, 128), (641, 315), (784, 259), (470, 236)], '−')
+colsum(t, [(463, 139), (641, 315), (784, 259), (470, 236)], '−')
 rows(t, 'Fərqi tapın.', [(563, 47), (830, 18)], '−')
 t.num('Fermada 245 toyuq var idi. 18 toyuğu satdılar. Neçə toyuq qaldı?', [227], word(['🐔'], ['245', '−', '18', '=', BOX]))
 t.choice('Hansı fərqdə onluq ayırmaq lazımdır? Dairəyə alın.', ['462 − 138', '468 − 132', '469 − 125'], 0)
@@ -175,7 +175,7 @@ t.num('Lalə 325 səhifəlik kitabın 117 səhifəsini oxudu. Neçə səhifə qa
 t = T(104, 'Üçrəqəmli ədədlərin çıxılması (yüzlüyün ayrılması)',
       'Onluqlar çatmayanda azalandan 1 yüzlük ayırıb onluqlara əlavə edirik: 528 − 173 = 355.',
       hstack([vcolx(528, 173, '−', 60, show=True), expr2(['528', '−', '173', '=', '355'], 52)], 30))
-colsum(t, [(528, 173), (637, 252), (815, 341), (406, 251)], '−')
+colsum(t, [(539, 184), (637, 252), (815, 341), (406, 251)], '−')
 rows(t, 'Fərqi tapın.', [(728, 93), (914, 560)], '−')
 t.num('Kitabxanada 615 kitab var idi. Şagirdlər 270 kitab götürdü. Neçə kitab qaldı?', [345], word(['📚'], ['615', '−', '270', '=', BOX]))
 t.choice('Hansı fərqdə yüzlük ayırmaq lazımdır? Dairəyə alın.', ['548 − 172', '548 − 132', '598 − 172'], 0)
@@ -186,7 +186,7 @@ t.num('Avtobus 340 km yol getməlidir. O, 190 km getdi. Neçə kilometr qaldı?'
 t = T(105, 'Üçrəqəmli ədədlərin çıxılması (onluq və yüzlüyün ayrılması)',
       'Bəzən həm onluq, həm də yüzlük ayırmaq lazım olur: 511 − 188 = 323.',
       hstack([vcolx(511, 188, '−', 60, show=True), expr2(['511', '−', '188', '=', '323'], 52)], 30))
-colsum(t, [(511, 188), (723, 456), (902, 347), (640, 275)], '−')
+colsum(t, [(622, 177), (723, 456), (902, 347), (640, 275)], '−')
 rows(t, 'Fərqi tapın.', [(800, 365), (431, 79)], '−')
 t.num('Stadionda 600 yer var. 438 yerdə tamaşaçı oturub. Neçə yer boşdur?', [162], word(['🏟️'], ['600', '−', '438', '=', BOX]))
 t.choice('Hansı fərq 189-a bərabərdir? Dairəyə alın.', ['425 − 236', '425 − 246', '415 − 236'], 0)
@@ -210,7 +210,7 @@ t.num('Hər iki ədədin üzərinə 11 əlavə edin və fərqi tapın.', [283], 
 t = T(107, 'Təqribi toplama və çıxma',
       'Ədədləri yuvarlaqlaşdırıb cavabı təqribən tapmaq olar: 608 + 271 ≈ 600 + 300 = 900.',
       vstack([eqbox(['608', '+', '271', '≈', '600', '+', '300', '=', '900'], 48), eqbox(['608', '−', '271', '≈', '600', '−', '300', '=', '300'], 48)], 14))
-t.num('Ədədləri yüzlüklərə qədər yuvarlaqlaşdırın və təqribi cəmi tapın.', [600, 300, 900], eqbox(['608', '+', '271', '≈', BOX, '+', BOX, '=', BOX], 54), disp='600 + 300 = 900')
+t.num('Ədədləri yüzlüklərə qədər yuvarlaqlaşdırın və təqribi cəmi tapın.', [500, 300, 800], eqbox(['492', '+', '314', '≈', BOX, '+', BOX, '=', BOX], 54), disp='500 + 300 = 800')
 t.num('Ədədləri yüzlüklərə qədər yuvarlaqlaşdırın və təqribi cəmi tapın.', [400, 200, 600], eqbox(['375', '+', '225', '≈', BOX, '+', BOX, '=', BOX], 54), disp='400 + 200 = 600')
 t.num('Ədədləri onluqlara qədər yuvarlaqlaşdırın və təqribi fərqi tapın.', [640, 260, 380], eqbox(['641', '−', '258', '≈', BOX, '−', BOX, '=', BOX], 54), disp='640 − 260 = 380')
 t.num('Ədədləri onluqlara qədər yuvarlaqlaşdırın və təqribi fərqi tapın.', [700, 200, 500], eqbox(['703', '−', '198', '≈', BOX, '−', BOX, '=', BOX], 54), disp='700 − 200 = 500')
@@ -266,7 +266,7 @@ t.choice('Qisməti 7 olan ifadəni dairəyə alın.', ['21 : 3', '24 : 3', '16 :
 t = T(111, '6-ya və 7-yə bölmə',
       '6-ya və 7-yə bölmək üçün vurma cədvəlini xatırlayırıq: 6 · 7 = 42, ona görə də 42 : 6 = 7 və 42 : 7 = 6.',
       hstack([triple(42, 6, 7), vstack([expr2(['42', ':', '6', '=', '7'], 50), expr2(['42', ':', '7', '=', '6'], 50)], 10)], 30))
-for a, b in [(42, 6), (54, 6), (49, 7), (63, 7)]:
+for a, b in [(36, 6), (54, 6), (49, 7), (63, 7)]:
     t.num('Bölməni yerinə yetirin.', [a // b], E(str(a), ':', str(b), '=', BOX))
 t.num('Üçbucağa baxın və bölməni yerinə yetirin.', [8], hstack([triple(48, 6, None), E('48', ':', '6', '=', BOX)], 30))
 t.num('Üçbucağa baxın və bölməni yerinə yetirin.', [5], hstack([triple(35, 7, None), E('35', ':', '7', '=', BOX)], 30))
@@ -306,9 +306,9 @@ t = T(114, 'Əməllər ardıcıllığı',
       vstack([expr2(['12', '+', '8', ':', '4', '=', '12', '+', '2', '=', '14'], 46), expr2(['(', '10', '−', '2', ')', '·', '4', '=', '32'], 46)], 14))
 for toks, v in [(['25', '−', '5', '+', '12', '−', '10'], 22), (['12', ':', '4', '·', '2'], 6), (['13', '−', '5', '+', '7', '−', '10'], 5)]:
     t.num('Soldan sağa hesablayın.', [v], expr2(toks + ['=', BOX], 60))
-for toks, v in [(['12', '+', '8', ':', '4'], 14), (['73', '−', '5', '·', '7'], 38), (['3', '·', '9', '+', '12', ':', '6'], 29), (['17', '−', '28', ':', '4', '+', '6', '·', '3'], 28)]:
+for toks, v in [(['15', '+', '9', ':', '3'], 18), (['73', '−', '5', '·', '7'], 38), (['3', '·', '9', '+', '12', ':', '6'], 29), (['17', '−', '28', ':', '4', '+', '6', '·', '3'], 28)]:
     t.num('Əvvəlcə vurma və bölməni, sonra toplama və çıxmanı yerinə yetirin.', [v], expr2(toks + ['=', BOX], 54))
-t.num('Əvvəlcə mötərizədəki əməli yerinə yetirin.', [32], E('(', '10', '−', '2', ')', '·', '4', '=', BOX))
+t.num('Əvvəlcə mötərizədəki əməli yerinə yetirin.', [27], E('(', '12', '−', '3', ')', '·', '3', '=', BOX))
 t.choice('10 − 2 · 4 ifadəsinin qiyməti neçədir? Dairəyə alın.', ['2', '32'], 0, stem=expr2(['10', '−', '2', '·', '4', '=', '?'], 70))
 t.num('Soldan sağa hesablayın.', [18], E('54', ':', '9', '·', '3', '=', BOX))
 
@@ -316,12 +316,12 @@ t.num('Soldan sağa hesablayın.', [18], E('54', ':', '9', '·', '3', '=', BOX))
 t = T(115, 'Dəyişəni olan ifadələr',
       'Hərf olan ifadələr hərfi ifadələrdir, hərf isə dəyişəndir: 5 + a. a = 4 olanda 5 + a = 9 olur.',
       vtab([['a', '1', '4', '16'], ['5 + a', '6', '9', '21']]))
-t.num('Cədvəli tamamlayın: soldan sağa yazın.', [6, 9, 21], vtab([['a', '1', '4', '16'], ['5 + a', BOX, BOX, BOX]]), disp='6, 9, 21')
+t.num('Cədvəli tamamlayın: soldan sağa yazın.', [7, 10, 20], vtab([['a', '2', '5', '15'], ['5 + a', BOX, BOX, BOX]]), disp='7, 10, 20')
 t.num('Cədvəli tamamlayın: soldan sağa yazın.', [0, 2, 18], vtab([['d', '3', '5', '21'], ['d − 3', BOX, BOX, BOX]]), disp='0, 2, 18')
 t.num('Cədvəli tamamlayın: soldan sağa yazın.', [1, 3, 5], vtab([['b', '7', '21', '35'], ['b : 7', BOX, BOX, BOX]]), disp='1, 3, 5')
-t.num('c = 6 olanda ifadənin qiymətini tapın.', [54], eqbox(['9', '·', 'c', '=', BOX], 70))
-t.num('m = 40 olanda ifadənin qiymətini tapın.', [25], eqbox(['m', '−', '15', '=', BOX], 70))
-t.num('n = 8 olanda ifadənin qiymətini tapın.', [6], eqbox(['48', ':', 'n', '=', BOX], 70))
+t.num('c = 6 olanda ifadənin qiymətini tapın.', [54], vstack([txt('c = 6', 64, PURPLE), eqbox(['9', '·', 'c', '=', BOX], 70)], 12))
+t.num('m = 40 olanda ifadənin qiymətini tapın.', [25], vstack([txt('m = 40', 64, PURPLE), eqbox(['m', '−', '15', '=', BOX], 70)], 12))
+t.num('n = 8 olanda ifadənin qiymətini tapın.', [6], vstack([txt('n = 8', 64, PURPLE), eqbox(['48', ':', 'n', '=', BOX], 70)], 12))
 t.num('Robot daxil olan ədədə 4 əlavə edir. 8 daxil olsa, çıxışda hansı ədəd alınar?', [12], hstack([em('🤖', 110), vtab([['Giriş', '5', '10', '8'], ['Çıxış', '9', '14', BOX]])], 20))
 t.num('Robot daxil olan ədədi 3-ə vurur. 7 daxil olsa, çıxışda hansı ədəd alınar?', [21], hstack([em('🤖', 110), vtab([['Giriş', '2', '5', '7'], ['Çıxış', '6', '15', BOX]])], 20))
 t.choice('Bankada 5 kürəcik var idi. Bir neçə kürəcik də əlavə etdilər. Hansı ifadə uyğundur? Dairəyə alın.', ['5 + a', '5 − a', '5 · a'], 0, stem=em('🫙', 110))
@@ -333,7 +333,7 @@ t = T(116, 'Tənlik',
       hstack([scale([em('🌾', 80), weight(1)], [weight(3)], 0, 440), vstack([eqbox(['x', '+', '1', '=', '3'], 50), eqbox(['x', '=', '2'], 50)], 10)], 24))
 for toks, v in [(['x', '+', '4', '=', '6'], 2), (['y', '−', '5', '=', '2'], 7), (['10', '−', 'n', '=', '3'], 7), (['x', '+', '21', '=', '25'], 4)]:
     t.num('Tənliyi həll edin. Məchulu yazın.', [v], vstack([eqbox(toks, 70), eqbox([toks[0] if toks[0].isalpha() else toks[2], '=', BOX], 70)], 12))
-t.num('Tərəzi bərabərdir. Un kisəsi neçə kiloqramdır?', [2], vstack([scale([em('🌾', 90), weight(1)], [weight(3)], 0, 480), eqbox(['x', '+', '1', '=', '3', ',', 'x', '=', BOX], 56)], 12))
+t.num('Tərəzi bərabərdir. Un kisəsi neçə kiloqramdır?', [3], vstack([scale([em('🌾', 90), weight(2)], [weight(5)], 0, 480), eqbox(['x', '+', '2', '=', '5', ',', 'x', '=', BOX], 56)], 12))
 t.num('Hansı ədədlə 8-in cəmi 10-a bərabərdir? Tənliyi həll edin.', [2], eqbox(['x', '+', '8', '=', '10', ',', 'x', '=', BOX], 60))
 t.num('15-dən hansı ədədi çıxanda 5 alınır? Tənliyi həll edin.', [10], eqbox(['15', '−', 'x', '=', '5', ',', 'x', '=', BOX], 60))
 t.num('Hansı ədəddən 7 çıxanda 8 alınır? Tənliyi həll edin.', [15], eqbox(['x', '−', '7', '=', '8', ',', 'x', '=', BOX], 60))

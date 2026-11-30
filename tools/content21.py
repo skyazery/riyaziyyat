@@ -329,7 +329,7 @@ t.num('Qırmızı nöqtələri sayın. Kubun neçə təpəsi var?', [8], hstack(
 t.num('Xətləri sayın. Kubun neçə tili var?', [12], hstack([cube_marked(180, dots=False), arrow(), box()], 24))
 t.choice('Müstəvi fiquru dairəyə alın.', [solid('cube', 100, B3), shape('square', 100, B3), solid('sphere', 100, B3)], 1, disp='kvadrat')
 t.choice('Fəza fiqurunu dairəyə alın.', [shape('triangle', 100, O3), shape('circle', 100, O3), solid('cylinder', 100, O3)], 2, disp='silindr')
-t.num('Piramidanın neçə təpəsi var?', [5], hstack([pyramid(180), arrow(), box()], 24))
+t.num('Piramidanın neçə təpəsi var?', [5], hstack([pyramid(180, dots=True), arrow(), box()], 24))
 t.num('Piramidanın neçə üzü var? Altını da sayın.', [5], hstack([pyramid(180, (129, 199, 132)), arrow(), box()], 24))
 t.choice('Kürənin təpəsi varmı?', ['var', 'yoxdur'], 1, stem=solid('sphere', 140, G3))
 t.num('Neçə kub var? Sayın və yazın.', [3], hstack([frame(grid([solid('cube', 70, B3), solid('sphere', 70, G3), solid('cube', 70, R3), pyramid(70), solid('cylinder', 70, O3), solid('cube', 70, Y3)], 3, 20), 14), arrow(), box()], 20))
@@ -375,7 +375,7 @@ t.num('Samir 41 almanı səbətə yığdı, 9 alma yerdə qaldı. Samir neçə a
 # ============================================================ 68
 t = T(68, 'İkirəqəmli ədədlərin toplanması', 'Təklikləri toplayırıq: 9 + 3 = 12, yəni 1 onluq 2 təklik. Onluğu onluqlara əlavə edirik: 29 + 53 = 82.',
       vstack([two_rows(tens_ones(2, 9, 70), tens_ones(5, 3, 70)), expr2(['29', '+', '53', '=', '82'], 60)], 16))
-t.num('Çöpləri sayın və cəmi tapın.', [82], vstack([two_rows(tens_ones(2, 9, 70), tens_ones(5, 3, 70)), expr2(['29', '+', '53', '=', BOX], 64)], 16))
+t.num('Çöpləri sayın və cəmi tapın.', [64], vstack([two_rows(tens_ones(3, 8, 70), tens_ones(2, 6, 70)), expr2(['38', '+', '26', '=', BOX], 64)], 16))
 t.num('Təklikləri, sonra onluqları toplayın. Boş xanaları doldurun.', [12, 60, 72], stacked([['47', '+', '25', '=', '?'], ['7', '+', '5', '=', BOX], ['40', '+', '20', '=', BOX], ['60', '+', '12', '=', BOX]], 54), disp='12, 60, 72')
 for a, b in [(36, 48), (59, 23), (27, 45), (64, 19)]:
     t.num('Cəmi tapın.', [a + b], expr2([str(a), '+', str(b), '=', BOX], 80))

@@ -1,6 +1,6 @@
 """Kitab generatorları üçün ümumi hissə: Topic, köməkçi şəkillər. content31.py / content32.py istifadə edir.
 İstifadə:  from bookgen import *;  init(OUTDIR);  t = T(n, başlıq, izah, şəkil); t.num(...); ...;  save()"""
-import hashlib, json, os, sys
+import hashlib, json, math, os, sys
 from draw import *
 from draw2 import *
 
@@ -266,7 +266,7 @@ def vcolx(a, b, op='+', size=52, ans_digits=None, show=False):
     res = {'+': a + b, '−': a - b, '·': a * b}[op]
     nd = max(len(str(a)), len(str(b)), len(str(res)))
     w = cw * (nd + 1) + 34
-    im, d = vec(w + 24, int(size * 3.9))
+    im, d = vec(w + 24, int(size * 3.8) + 24)
     ff = font(size * S)
     for r, s in enumerate([str(a), str(b)]):
         for k, ch in enumerate(reversed(s)):
@@ -346,28 +346,72 @@ def lines_pair(kind, size=220):
     return done(im)
 
 
-def tri(pts, labels=(), size=220, color=(255, 236, 179), right=None):
-    """üçbucaq; pts 0..1 koordinatları, labels = tərəflərin yazıları (0-1, 1-2, 2-0), right = düz bucaq təpəsi"""
-    im, d = vec(size + 170, size + 80)
-    P = [((x * size + 85) * S, (y * size + 30) * S) for x, y in pts]
+def trim(im, pad=14):
+    """şəffaf kənarları kəsir, hər tərəfdə pad boşluq saxlayır"""
+    bb = im.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox()
+    if not bb:
+        return im
+    out = Image.new('RGBA', (bb[2] - bb[0] + 2 * pad, bb[3] - bb[1] + 2 * pad), (0, 0, 0, 0))
+    out.alpha_composite(im.crop(bb), (pad, pad))
+    return out
+
+
+def tri(pts, labels=(), size=220, color=(255, 236, 179), right=None, angs=(), fs=28, verts=()):
+    """üçbucaq; pts 0..1 koordinatları, labels = tərəflərin yazıları (0-1, 1-2, 2-0), right = düz bucaq təpəsi,
+    angs = təpələrdəki bucaqların yazıları (içəridə). Yazılar tərəfin ortasından çölə doğru, xəttə toxunmadan qoyulur."""
+    M = 140
+    im, d = vec(size * 1.3 + 2 * M, size + 2 * M)
+    P = [((x * size + M) * S, (y * size + M) * S) for x, y in pts]
     d.polygon(P, fill=color, outline=INK, width=5 * S)
+    gx = sum(p[0] for p in P) / 3
+    gy = sum(p[1] for p in P) / 3
     if right is not None:
         x, y = P[right]
         dx = 14 * S if P[(right + 1) % 3][0] > x or P[(right + 2) % 3][0] > x else -14 * S
         dy = -14 * S if P[(right + 1) % 3][1] < y or P[(right + 2) % 3][1] < y else 14 * S
         d.line([x + dx, y, x + dx, y + dy, x, y + dy], fill=INK, width=3 * S)
-    f = font(26 * S)
+    f = font(fs * S)
     for i, lab in enumerate(labels):
         if not lab:
             continue
         (x0, y0), (x1, y1) = P[i], P[(i + 1) % 3]
         cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
-        gx = sum(p[0] for p in P) / 3
-        gy = sum(p[1] for p in P) / 3
-        ox, oy = cx + (cx - gx) * 0.55, cy + (cy - gy) * 0.55
-        tw = d.textlength(lab, font=f)
-        d.text((ox - tw / 2, oy - 16 * S), lab, font=f, fill=BLUE)
-    return done(im)
+        L_ = math.hypot(x1 - x0, y1 - y0)
+        nx, ny = -(y1 - y0) / L_, (x1 - x0) / L_
+        if nx * (cx - gx) + ny * (cy - gy) < 0:
+            nx, ny = -nx, -ny
+        bb = d.textbbox((0, 0), lab, font=f, anchor='mm')
+        tw, th = bb[2] - bb[0], bb[3] - bb[1]
+        off = 12 * S + abs(nx) * tw / 2 + abs(ny) * th / 2
+        d.text((cx + nx * off, cy + ny * off), lab, font=f, fill=BLUE, anchor='mm')
+    for i, lab in enumerate(angs):
+        if not lab:
+            continue
+        x, y = P[i]
+        (ax, ay), (bx, by) = P[(i + 1) % 3], P[(i + 2) % 3]
+        ua = ((ax - x) / math.hypot(ax - x, ay - y), (ay - y) / math.hypot(ax - x, ay - y))
+        ub = ((bx - x) / math.hypot(bx - x, by - y), (by - y) / math.hypot(bx - x, by - y))
+        th = math.acos(max(-1, min(1, ua[0] * ub[0] + ua[1] * ub[1])))
+        vx, vy = ua[0] + ub[0], ua[1] + ub[1]
+        L_ = math.hypot(vx, vy)
+        fa = font((fs - 2) * S)
+        bb = d.textbbox((0, 0), lab, font=fa, anchor='mm')
+        rt = math.hypot(bb[2] - bb[0], bb[3] - bb[1]) / 2 + 4 * S
+        ra = 24 * S
+        k = max(rt / math.sin(th / 2), ra + rt + 8 * S)
+        if i != right:
+            a0 = math.degrees(math.atan2(ua[1], ua[0]))
+            a1 = math.degrees(math.atan2(ub[1], ub[0]))
+            if (a1 - a0) % 360 > 180:
+                a0, a1 = a1, a0
+            d.arc([x - ra, y - ra, x + ra, y + ra], a0, a1, fill=RED, width=3 * S)
+        d.text((x + vx / L_ * k, y + vy / L_ * k), lab, font=fa, fill=RED, anchor='mm')
+    for i, lab in enumerate(verts):
+        x, y = P[i]
+        vx, vy = x - gx, y - gy
+        L_ = math.hypot(vx, vy)
+        d.text((x + vx / L_ * 26 * S, y + vy / L_ * 26 * S), lab, font=font(fs * S), fill=INK, anchor='mm')
+    return trim(done(im))
 
 
 def sym(ch, size=130, axis=True):
@@ -381,15 +425,17 @@ def sym(ch, size=130, axis=True):
 
 
 def rect_sides(w, h, lw, lh, unit=26, color=(187, 222, 251)):
-    """düzbucaqlı (və ya kvadrat) – tərəflərin uzunluğu yazılıb"""
+    """düzbucaqlı (və ya kvadrat) – tərəflərin uzunluğu yazılıb (eni altda, uzunluğu sağda, xəttə toxunmadan)"""
     W, H = w * unit, h * unit
-    im, d = vec(W + 170, H + 90)
-    d.rectangle([60 * S, 30 * S, (60 + W) * S, (30 + H) * S], fill=color, outline=INK, width=5 * S)
-    f = font(26 * S)
-    tw = d.textlength(lw, font=f)
-    d.text(((60 + W / 2) * S - tw / 2, (36 + H) * S), lw, font=f, fill=BLUE)
-    d.text(((66 + W) * S, (30 + H / 2 - 14) * S), lh, font=f, fill=BLUE)
-    return done(im)
+    M = 150
+    im, d = vec(W + 2 * M, H + 2 * M)
+    d.rectangle([M * S, M * S, (M + W) * S, (M + H) * S], fill=color, outline=INK, width=5 * S)
+    f = font(30 * S)
+    if lw:
+        d.text(((M + W / 2) * S, (M + H + 12) * S), lw, font=f, fill=BLUE, anchor='mt')
+    if lh:
+        d.text(((M + W + 14) * S, (M + H / 2) * S), lh, font=f, fill=BLUE, anchor='lm')
+    return trim(done(im))
 
 
 def area_grid(cells, cols, rows, cell=36, color=(255, 183, 77)):

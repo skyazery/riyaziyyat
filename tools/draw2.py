@@ -72,7 +72,7 @@ def vcol(a, b, op='+', size=70):
     cw = int(f.getlength('0')) + 6
     w = cw * 3 + 30
     lines = [str(a), str(b)]
-    im, d = vec(w + 20, int(size * 3.9))
+    im, d = vec(w + 20, int(size * 3.8) + 24)
     ff = font(size * S)
     for r, s in enumerate(lines):
         for k, ch in enumerate(reversed(s)):
@@ -236,13 +236,13 @@ def house(size=260):
     return done(im)
 
 
-def pyramid(size=140, color=(255, 202, 40)):
-    """square pyramid, slight perspective"""
-    w, h = int(size * 1.2), size
+def pyramid(size=140, color=(255, 202, 40), dots=False):
+    """square pyramid, slight perspective; dots – red vertex dots (hidden back corner included)"""
+    w, h = int(size * 1.2) + 20, size + 20
     im, d = vec(w, h)
-    apex = (w * 0.5, 6)
-    fl, fr = (8, h * 0.82), (w * 0.68, h - 6)
-    br, bl = (w - 8, h * 0.6), (w * 0.36, h * 0.48)
+    apex = (w * 0.5, 12)
+    fl, fr = (12, h * 0.82), (w * 0.68, h - 12)
+    br, bl = (w - 12, h * 0.6), (w * 0.36, h * 0.5)
     sc = lambda p: (p[0] * S, p[1] * S)
     d.polygon([sc(apex), sc(fl), sc(fr)], fill=color, outline=INK, width=4 * S)
     shade = tuple(int(c * 0.8) for c in color)
@@ -251,7 +251,10 @@ def pyramid(size=140, color=(255, 202, 40)):
         x0, y0 = a_
         x1, y1 = b_
         for t in range(0, 20, 2):
-            d.line([sc((x0 + (x1 - x0) * t / 20, y0 + (y1 - y0) * t / 20)), sc((x0 + (x1 - x0) * (t + 1) / 20, y0 + (y1 - y0) * (t + 1) / 20))], fill=GREY, width=3 * S)
+            d.line([sc((x0 + (x1 - x0) * t / 20, y0 + (y1 - y0) * t / 20)), sc((x0 + (x1 - x0) * (t + 1) / 20, y0 + (y1 - y0) * (t + 1) / 20))], fill=(120, 130, 140), width=3 * S)
+    if dots:
+        for x, y in (apex, fl, fr, br, bl):
+            d.ellipse([(x - 7) * S, (y - 7) * S, (x + 7) * S, (y + 7) * S], fill=RED)
     return done(im)
 
 
@@ -297,3 +300,45 @@ def venn(left, right, both, outside=(), size=70, labels=('', '')):
     if labels[0] or labels[1]:
         out = [hstack([txt(labels[0], 34, RED), blank(160, 10), txt(labels[1], 34, BLUE)], 20), im]
     return vstack(out, 6)
+
+
+def tetra(size=170, color=(255, 202, 40)):
+    """üçbucaqlı piramida (tetraedr): arxa til qırıq xətlə"""
+    w, h = int(size * 1.15) + 20, size + 20
+    im, d = vec(w, h)
+    apex = (w * 0.48, 12)
+    a, b, c = (12, h * 0.8), (w * 0.62, h - 12), (w - 12, h * 0.62)
+    sc = lambda p: (p[0] * S, p[1] * S)
+    shade = tuple(int(v * 0.8) for v in color)
+    d.polygon([sc(apex), sc(a), sc(b)], fill=color, outline=INK, width=4 * S)
+    d.polygon([sc(apex), sc(b), sc(c)], fill=shade, outline=INK, width=4 * S)
+    x0, y0 = a
+    x1, y1 = c
+    for t in range(0, 20, 2):
+        d.line([sc((x0 + (x1 - x0) * t / 20, y0 + (y1 - y0) * t / 20)), sc((x0 + (x1 - x0) * (t + 1) / 20, y0 + (y1 - y0) * (t + 1) / 20))], fill=(120, 130, 140), width=3 * S)
+    return done(im)
+
+
+def triprism(size=170, color=(255, 167, 38)):
+    """üçbucaqlı prizma: ön və arxa üzlər üçbucaq; görünməyən tillər qırıq xətlə"""
+    dx, dy = size * 0.62, -size * 0.2
+    w, h = int(size * 0.75 + dx) + 30, int(size - dy) + 30
+    im, d = vec(w, h)
+    sc = lambda p: (p[0] * S, p[1] * S)
+    A, B, C = (14, h - 14), (14 + size * 0.75, h - 14), (14 + size * 0.38, h - 14 - size * 0.9)
+    A2, B2, C2 = [(x + dx, y + dy) for x, y in (A, B, C)]
+    area = lambda P: sum(P[k][0] * P[(k + 1) % len(P)][1] - P[(k + 1) % len(P)][0] * P[k][1] for k in range(len(P)))
+    ref = area([A, B, C])
+    faces = [([A2, C2, B2], color), ([A, A2, B2, B], color), ([B, B2, C2, C], tuple(int(v * 0.82) for v in color)), ([C, C2, A2, A], tuple(min(255, int(v * 1.08)) for v in color)), ([A, B, C], color)]
+    vis = [f for f in faces if area(f[0]) * ref > 0]
+    hid_edges = set()
+    vis_edges = set()
+    for P, _ in faces:
+        es = {tuple(sorted((P[k], P[(k + 1) % len(P)]))) for k in range(len(P))}
+        (vis_edges if any(P is v[0] for v in vis) else hid_edges).update(es)
+    for P, col in vis:
+        d.polygon([sc(p) for p in P], fill=col, outline=INK, width=4 * S)
+    for (x0, y0), (x1, y1) in hid_edges - vis_edges:
+        for t in range(0, 20, 2):
+            d.line([sc((x0 + (x1 - x0) * t / 20, y0 + (y1 - y0) * t / 20)), sc((x0 + (x1 - x0) * (t + 1) / 20, y0 + (y1 - y0) * (t + 1) / 20))], fill=(90, 100, 110), width=3 * S)
+    return done(im)

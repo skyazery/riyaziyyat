@@ -98,7 +98,9 @@ def pie(parts_, size=260):
         d.pieslice([10 * S, 10 * S, (size + 10) * S, (size + 10) * S], a0, a1, fill=col, outline=WHITE, width=5 * S)
         mid = math.radians((a0 + a1) / 2)
         if lab:
-            d.text(((c + size * 0.28 * math.cos(mid)) * S, (c + size * 0.28 * math.sin(mid)) * S), lab, font=font(30 * S), fill=INK, anchor='mm')
+            fs = min(30, size * 0.13) * (0.85 if frac_ < 0.2 else 1)
+            rr = size * (0.27 if frac_ >= 0.3 else 0.33)
+            d.text(((c + rr * math.cos(mid)) * S, (c + rr * math.sin(mid)) * S), lab, font=font(int(fs * S)), fill=INK, anchor='mm')
         a0 = a1
     return done(im)
 
@@ -148,9 +150,9 @@ def stack(hs, a=56, col=(255, 183, 77)):
 def box3d(a, b, c, unit=26, col=(144, 202, 249), labels=None):
     """düzbucaqlı paralelepiped; a uzunluq, b en (dərinlik), c hündürlük"""
     k = 0.5
-    W, H = a * unit + b * unit * k + 200, c * unit + b * unit * k + 70
+    W, H = a * unit + b * unit * k + 360, c * unit + b * unit * k + 140
     im, d = vec(int(W), int(H))
-    X, Y = 110, H - 40
+    X, Y = 170, H - 70
     fr_ = [(X, Y), (X + a * unit, Y), (X + a * unit, Y - c * unit), (X, Y - c * unit)]
     dx, dy = b * unit * k, -b * unit * k
     top_ = [fr_[3], fr_[2], (fr_[2][0] + dx, fr_[2][1] + dy), (fr_[3][0] + dx, fr_[3][1] + dy)]
@@ -162,7 +164,7 @@ def box3d(a, b, c, unit=26, col=(144, 202, 249), labels=None):
         d.text(((X + a * unit / 2) * S, (Y + 22) * S), la, font=font(28 * S), fill=INK, anchor='mm')
         d.text(((fr_[1][0] + dx / 2 + 26) * S, (Y + dy / 2 + 4) * S), lb, font=font(28 * S), fill=INK, anchor='lm')
         d.text(((X - 10) * S, (Y - c * unit / 2) * S), lc, font=font(28 * S), fill=INK, anchor='rm')
-    return done(im)
+    return trim(done(im))
 
 
 def U(val, unit_, size=60):
@@ -324,10 +326,15 @@ def ncalc(t, ins, toks, v, size=58, suf=None):
         ck(t, suf=suf)
 
 
-def story(emojis, toks=None, size=80):
-    """mətnli məsələ şəkli: emojilər + (istəsə) cavab sətri"""
+def story(emojis, toks=None, size=80, data=None):
+    """mətnli məsələ şəkli: emojilər + verilənlər (data – sətirlər) + (istəsə) cavab sətri"""
     row_ = hstack([em(e, size) for e in emojis], 14)
-    return row_ if not toks else vstack([row_, FX(*toks, size=50)], 22)
+    parts = [row_]
+    if data:
+        parts.append(frame(vstack([txt(l_, 40, INK) for l_ in data], 8), 14, (255, 183, 77), 4, 18, (255, 248, 225)))
+    if toks:
+        parts.append(FX(*toks, size=50))
+    return parts[0] if len(parts) == 1 else vstack(parts, 18)
 
 
 def sup(base, p):
@@ -341,8 +348,8 @@ def _arc_lbl(d, cx, cy, r, a0, a1, lab, color=RED, fs=30):
     d.arc([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], -a1, -a0, fill=color, width=4 * S)
     if lab:
         m = math.radians((a0 + a1) / 2)
-        rr = r + 30
-        d.text(((cx + rr * math.cos(m)) * S, (cy - rr * math.sin(m)) * S), lab, font=font(fs * S), fill=color, anchor='mm')
+        rr = r + 32
+        _pill(d, cx + rr * math.cos(m), cy - rr * math.sin(m), lab, color, fs)
 
 
 def ang(deg, lab=None, L=230, color=BLUE):
@@ -364,6 +371,46 @@ def ang(deg, lab=None, L=230, color=BLUE):
         _arc_lbl(d, cx, cy, 50, 0, deg, lab)
     d.ellipse([(cx - 6) * S, (cy - 6) * S, (cx + 6) * S, (cy + 6) * S], fill=INK)
     return done(im)
+
+
+def bis(deg, whole=None, lo=None, hi=None, m=None, letters=True, L=260):
+    """bucaq və onun içindən şüa (tənbölən): təpə solda, alt şüa üfüqi.
+    whole – bütün bucağın yazısı (böyük qövs), lo – alt hissə (0..m), hi – üst hissə (m..deg); letters – A, O, B, C hərfləri"""
+    m = deg / 2 if m is None else m
+    rad = math.radians
+    W = int(L + 150) if deg <= 90 else int(L * (1 - math.cos(rad(deg))) + 150)
+    cx = 70 if deg <= 90 else int(70 - L * math.cos(rad(deg)))
+    H = int(L * math.sin(rad(min(deg, 90))) + 110)
+    cy = H - 50
+    im, d = vec(W, H)
+    def ray(a, col=BLUE, w=6):
+        ex, ey = cx + L * math.cos(rad(a)), cy - L * math.sin(rad(a))
+        d.line([cx * S, cy * S, ex * S, ey * S], fill=col, width=w * S)
+        return ex, ey
+    B_ = ray(0)
+    A_ = ray(deg)
+    C_ = ray(m, PURPLE, 5)
+    if lo:
+        _arc_lbl(d, cx, cy, 52, 0, m, None, RED)
+    if hi:
+        _arc_lbl(d, cx, cy, 60, m, deg, None, (46, 125, 50))
+    def at(a, r, lab, col):
+        x, y = cx + r * math.cos(rad(a)), cy - r * math.sin(rad(a))
+        _pill(d, x, y, lab, col, 28)
+    if lo:
+        at(m / 2, 88 if m >= 30 else 120, lo, RED)
+    if hi:
+        at((m + deg) / 2, 96 if deg - m >= 30 else 128, hi, (46, 125, 50))
+    d.ellipse([(cx - 6) * S, (cy - 6) * S, (cx + 6) * S, (cy + 6) * S], fill=INK)
+    if letters:
+        f_ = font(30 * S)
+        d.text(((cx - 12) * S, (cy + 8) * S), 'O', font=f_, fill=INK, anchor='rt')
+        for (x, y), nm, a in ((B_, 'B', 0), (A_, 'A', deg), (C_, 'C', m)):
+            d.text(((x + 22 * math.cos(rad(a))) * S, (y - 22 * math.sin(rad(a))) * S), nm, font=f_, fill=INK, anchor='mm')
+    im = trim(done(im))
+    if whole:
+        im = vstack([im, txt('∠AOB = ' + whole, 40, BLUE)], 6)
+    return im
 
 
 def adj(deg, lab1, lab2, L=230):
@@ -397,35 +444,94 @@ def cross(deg, labs, L=200):
     return done(im)
 
 
-def poly_l(pts, labs=(), unit=40, color=(187, 222, 251), holes=(), fs=28, extra=()):
+def trim(im, pad=14):
+    """şəffaf kənarları kəsir, hər tərəfdə pad boşluq saxlayır"""
+    bb = im.getchannel('A').point(lambda v: 255 if v > 8 else 0).getbbox()
+    if not bb:
+        return im
+    out = Image.new('RGBA', (bb[2] - bb[0] + 2 * pad, bb[3] - bb[1] + 2 * pad), (0, 0, 0, 0))
+    out.alpha_composite(im.crop(bb), (pad, pad))
+    return out
+
+
+def _pill(d, x, y, s_, color=BLUE, fs=28, anchor='mm', border=None):
+    """ağ fonlu yazı: xətlərin üstünə düşsə də aydın oxunur (x, y – piksel, S-siz)"""
+    f_ = font(fs * S)
+    bb = d.textbbox((x * S, y * S), s_, font=f_, anchor=anchor)
+    p = 5 * S
+    d.rounded_rectangle([bb[0] - p, bb[1] - p, bb[2] + p, bb[3] + p], 8 * S, fill=WHITE, outline=border, width=(2 * S if border else 0))
+    d.text((x * S, y * S), s_, font=f_, fill=color, anchor=anchor)
+
+
+M_ = 150   # poly_l kənar boşluğu (yazılar kəsilməsin deyə, sonra trim olunur)
+
+
+def poly_l(pts, labs=(), unit=40, color=(187, 222, 251), holes=(), fs=28, extra=(), lab_color=BLUE):
     """çoxbucaqlı (vahidlərlə: x sağa, y aşağı); labs = [(x, y, yazı)]; holes = ağ çoxbucaqlılar; extra = [(nöqtələr, rəng)]"""
-    xs = [p[0] for p in pts]
-    ys = [p[1] for p in pts]
-    W, H = int(max(xs) * unit) + 160, int(max(ys) * unit) + 110
+    xs = [p[0] for p in pts] + [l[0] for l in labs]
+    ys = [p[1] for p in pts] + [l[1] for l in labs]
+    x0, y0 = min(0, min(xs)), min(0, min(ys))
+    W, H = int((max(xs) - x0) * unit) + 2 * M_, int((max(ys) - y0) * unit) + 2 * M_
     im, d = vec(W, H)
-    T_ = lambda p: ((80 + p[0] * unit) * S, (50 + p[1] * unit) * S)
+    T_ = lambda p: ((M_ + (p[0] - x0) * unit) * S, (M_ + (p[1] - y0) * unit) * S)
     d.polygon([T_(p) for p in pts], fill=color, outline=INK, width=5 * S)
     for pp, col in extra:
         d.polygon([T_(p) for p in pp], fill=col, outline=INK, width=4 * S)
     for h_ in holes:
         d.polygon([T_(p) for p in h_], fill=WHITE, outline=INK, width=4 * S)
     for x, y, s_ in labs:
-        d.text(T_((x, y)), s_, font=font(fs * S), fill=BLUE, anchor='mm')
-    return done(im)
+        px, py = T_((x, y))
+        _pill(d, px / S, py / S, s_, lab_color, fs)
+    return trim(done(im))
+
+
+def _geo(pts, unit, color):
+    """poly_l-in köməkçisi: kətan, çevirmə funksiyası (piksel, S-siz)"""
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    W, H = int(max(xs) * unit) + 2 * M_, int(max(ys) * unit) + 2 * M_
+    im, d = vec(W, H)
+    P = lambda p: (M_ + p[0] * unit, M_ + p[1] * unit)
+    d.polygon([(P(p)[0] * S, P(p)[1] * S) for p in pts], fill=color, outline=INK, width=5 * S)
+    return im, d, P
+
+
+def _dash(d, a, b, color=RED, w=4, on=10, off=7):
+    (x1, y1), (x2, y2) = a, b
+    L = math.hypot(x2 - x1, y2 - y1)
+    k = 0.0
+    while k < L:
+        e = min(L, k + on)
+        d.line([(x1 + (x2 - x1) * k / L) * S, (y1 + (y2 - y1) * k / L) * S, (x1 + (x2 - x1) * e / L) * S, (y1 + (y2 - y1) * e / L) * S], fill=color, width=w * S)
+        k = e + off
+
+
+def _rangle(d, foot, q=16, right=True, up=True, color=RED):
+    """düz bucaq işarəsi: foot – piksel nöqtə"""
+    x, y = foot
+    sx = q if right else -q
+    sy = -q if up else q
+    d.line([(x + sx) * S, y * S, (x + sx) * S, (y + sy) * S, x * S, (y + sy) * S], fill=color, width=3 * S)
 
 
 def rtri(a, b, la, lb, unit=34, color=(255, 236, 179)):
-    """düzbucaqlı üçbucaq: katetlər a (üfüqi), b (şaquli)"""
-    pts = [(0, 0), (0, b), (a, b)]
-    im = poly_l(pts, [(-50 / unit, b / 2, lb), (a / 2, b + 26 / unit, la)], unit, color)
-    return im
+    """düzbucaqlı üçbucaq: katetlər a (üfüqi), b (şaquli); düz bucaq sol-aşağıda"""
+    unit = max(unit, 34)
+    im, d, P = _geo([(0, 0), (0, b), (a, b)], unit, color)
+    _rangle(d, P((0, b)), 18, True, True, INK)
+    f_ = font(30 * S)
+    x, y = P((0, b / 2))
+    d.text(((x - 14) * S, y * S), lb, font=f_, fill=BLUE, anchor='rm')
+    x, y = P((a / 2, b))
+    d.text((x * S, (y + 14) * S), la, font=f_, fill=BLUE, anchor='mt')
+    return trim(done(im))
 
 
 def prism3(la, lb, lh, unit=1.0, color=(255, 224, 178)):
     """oturacağı düzbucaqlı üçbucaq olan prizma"""
-    W, H = 460, 330
+    W, H = 620, 400
     im, d = vec(W, H)
-    A, B, C = (90, 280), (300, 280), (90, 170)      # ön üçbucaq (düz bucaq A-da)
+    A, B, C = (170, 330), (380, 330), (170, 220)      # ön üçbucaq (düz bucaq A-da)
     dx, dy = 110, -110
     A2, B2, C2 = [(x + dx, y + dy) for x, y in (A, B, C)]
     P = lambda *q: [(x * S, y * S) for x, y in q]
@@ -433,14 +539,14 @@ def prism3(la, lb, lh, unit=1.0, color=(255, 224, 178)):
     d.polygon(P(B, B2, C2, C), fill=side, outline=INK, width=4 * S)
     d.polygon(P(C, C2, A2, A), fill=tuple(min(255, int(c * 1.05)) for c in color), outline=INK, width=4 * S)
     d.polygon(P(A, B, C), fill=color, outline=INK, width=5 * S)
-    d.line(P(A, A2), fill=GREY, width=3 * S)
-    d.line(P(A2, B2), fill=GREY, width=3 * S)
+    _dash(d, A, A2, GREY, 3, 9, 7)
+    _dash(d, A2, B2, GREY, 3, 9, 7)
     d.line([(A[0] + 16) * S, A[1] * S, (A[0] + 16) * S, (A[1] - 16) * S, A[0] * S, (A[1] - 16) * S], fill=INK, width=3 * S)
-    f_ = font(26 * S)
+    f_ = font(30 * S)
     d.text(((A[0] + B[0]) / 2 * S, (A[1] + 24) * S), la, font=f_, fill=BLUE, anchor='mm')
     d.text(((A[0] - 12) * S, (A[1] + C[1]) / 2 * S), lb, font=f_, fill=BLUE, anchor='rm')
     d.text(((B[0] + B2[0]) / 2 * S + 18 * S, (B[1] + B2[1]) / 2 * S + 10 * S), lh, font=f_, fill=BLUE, anchor='lm')
-    return done(im)
+    return trim(done(im))
 
 
 # ---------------------------------------------------------------- 6-cı sinif: tam ədədlər, nisbət, koordinatlar
@@ -505,12 +611,16 @@ def zline(a, b, marks=(), unit=None, w=860, size=28):
     return im
 
 
-def cgrid(n=5, pts=(), cell=34, poly_=None, color=(187, 222, 251)):
-    """dörd rüblü koordinat müstəvisi −n..n; pts = [(x, y, 'A')]"""
+def cgrid(n=5, pts=(), cell=34, poly_=None, color=(187, 222, 251), quads=False):
+    """dörd rüblü koordinat müstəvisi −n..n; pts = [(x, y, 'A')]; quads – rüblərin nömrələri (I–IV)"""
+    cell = max(cell, 34)
     W = 2 * n * cell + 56
-    im, d = vec(W, W)
-    O = W / 2
+    im, d = vec(W + 200, W + 200)
+    O = W / 2 + 100
     P = lambda x, y: ((O + x * cell) * S, (O - y * cell) * S)
+    if quads:
+        for qx, qy, nm in ((1, 1, 'I'), (-1, 1, 'II'), (-1, -1, 'III'), (1, -1, 'IV')):
+            d.text(P(qx * n / 2, qy * n / 2), nm, font=font(int(cell * 1.3) * S), fill=(144, 164, 174), anchor='mm')
     if poly_:
         d.polygon([P(x, y) for x, y in poly_], fill=color, outline=BLUE, width=4 * S)
     for k in range(-n, n + 1):
@@ -519,38 +629,55 @@ def cgrid(n=5, pts=(), cell=34, poly_=None, color=(187, 222, 251)):
     d.line([P(-n - 0.6, 0), P(n + 0.6, 0)], fill=INK, width=4 * S)
     d.line([P(0, -n - 0.6), P(0, n + 0.6)], fill=INK, width=4 * S)
     f_ = font(20 * S)
+    def num(x, y, s_, anchor):
+        bb = d.textbbox((x, y), s_, font=f_, anchor=anchor)
+        d.rectangle([bb[0] - 2 * S, bb[1] - 1 * S, bb[2] + 2 * S, bb[3] + 1 * S], fill=WHITE)
+        d.text((x, y), s_, font=f_, fill=(117, 117, 117), anchor=anchor)
     for k in range(-n, n + 1):
         if k:
-            d.text((P(k, 0)[0], P(k, 0)[1] + 16 * S), ms(k), font=f_, fill=GREY, anchor='mm')
-            d.text((P(0, k)[0] - 16 * S, P(0, k)[1]), ms(k), font=f_, fill=GREY, anchor='mm')
+            num(P(k, 0)[0], P(k, 0)[1] + 6 * S, ms(k), 'mt')
+            num(P(0, k)[0] - 6 * S, P(0, k)[1], ms(k), 'rm')
     d.text((P(n + 0.6, 0)[0], P(n + 0.6, 0)[1] - 18 * S), 'x', font=font(26 * S), fill=INK, anchor='mm')
     d.text((P(0, n + 0.6)[0] + 18 * S, P(0, n + 0.6)[1]), 'y', font=font(26 * S), fill=INK, anchor='mm')
-    d.text((P(0, 0)[0] - 14 * S, P(0, 0)[1] + 16 * S), '0', font=f_, fill=GREY, anchor='mm')
+    num(P(0, 0)[0] - 6 * S, P(0, 0)[1] + 6 * S, '0', 'rt')
     for x, y, lab in pts:
         cx, cy = P(x, y)
         r = 8 * S
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
         if lab:
-            d.text((cx + 18 * S, cy - 18 * S), lab, font=font(28 * S), fill=RED, anchor='mm')
-    return done(im)
+            fl = font(28 * S)
+            bb = d.textbbox((cx + 12 * S, cy - 10 * S), lab, font=fl, anchor='lb')
+            d.rounded_rectangle([bb[0] - 3 * S, bb[1] - 2 * S, bb[2] + 3 * S, bb[3] + 2 * S], 5 * S, fill=WHITE)
+            d.text((cx + 12 * S, cy - 10 * S), lab, font=fl, fill=RED, anchor='lb')
+    return trim(done(im))
 
 
 # ---------------------------------------------------------------- 6-2: Venn, paralel xətlər, üçbucaq elementləri, dairə, silindr
-def venn(a, ab, b, la='A', lb='B', out=None, W=520, H=300):
-    im, d = vec(W, H)
-    d.rounded_rectangle([4 * S, 4 * S, (W - 4) * S, (H - 4) * S], 18 * S, outline=GREY, width=3 * S)
+def venn(a, ab, b, la='A', lb='B', out=None, W=560, H=None):
+    """Eyler-Venn diaqramı: a – yalnız A, ab – ortaq, b – yalnız B, out – dairələrdən kənarda"""
     r = 105
-    c1, c2, cy = W / 2 - 62, W / 2 + 62, H / 2 + 14
-    for cx, col in ((c1, (255, 167, 38, 90)), (c2, (66, 165, 245, 90))):
-        d.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], fill=col, outline=INK, width=4 * S)
+    H = H or 2 * r + 130
+    c1, c2, cy = W / 2 - 66, W / 2 + 66, 54 + r
+    base, dd = vec(W, H)
+    dd.rounded_rectangle([4 * S, 4 * S, (W - 4) * S, (H - 4) * S], 18 * S, outline=GREY, width=3 * S, fill=WHITE)
+    base = done(base)
+    for cx, col in ((c1, (255, 167, 38, 110)), (c2, (66, 165, 245, 110))):
+        lay, d = vec(W, H)
+        d.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], fill=col)
+        base.alpha_composite(done(lay))
+    lay, d = vec(W, H)
+    for cx in (c1, c2):
+        d.ellipse([(cx - r) * S, (cy - r) * S, (cx + r) * S, (cy + r) * S], outline=INK, width=4 * S)
     f_ = font(34 * S)
-    for x, v in ((c1 - 55, a), (W / 2, ab), (c2 + 55, b)):
-        d.text((x * S, cy * S), str(v), font=f_, fill=INK, anchor='mm')
-    d.text(((c1 - 60) * S, 26 * S), la, font=font(26 * S), fill=(230, 81, 0), anchor='mm')
-    d.text(((c2 + 60) * S, 26 * S), lb, font=font(26 * S), fill=(21, 101, 192), anchor='mm')
+    for x, v in ((c1 - 52, a), (W / 2, ab), (c2 + 52, b)):
+        if v is not None and v != '':
+            d.text((x * S, cy * S), str(v), font=f_, fill=INK, anchor='mm')
+    d.text(((c1 - 40) * S, 28 * S), la, font=font(26 * S), fill=(230, 81, 0), anchor='mm')
+    d.text(((c2 + 40) * S, 28 * S), lb, font=font(26 * S), fill=(21, 101, 192), anchor='mm')
     if out is not None:
-        d.text(((W - 16) * S, (H - 26) * S), str(out), font=font(26 * S), fill=INK, anchor='rm')
-    return done(im)
+        d.text(((W - 18) * S, (H - 18) * S), str(out), font=font(26 * S), fill=INK, anchor='rb')
+    base.alpha_composite(done(lay))
+    return base
 
 
 def trans(deg, labs, L=230):
@@ -573,14 +700,14 @@ def trans(deg, labs, L=230):
         for i, (a0, a1) in enumerate(bounds):
             lab = labs.get(base + i + 1)
             if lab:
-                _arc_lbl(d, px, py, 30, a0, a1, lab, RED if lab != '?' else (46, 125, 50), 26)
+                _arc_lbl(d, px, py, 34, a0, a1, lab, RED if lab != '?' else (46, 125, 50), 30)
     return done(im)
 
 
-def tri_el(kind, size=230):
-    """üçbucaq ABC və A-dan çəkilmiş median / tənbölən / hündürlük"""
+def tri_el(kind, size=230, bm=None, bc=None, bam=None, cap=None):
+    """üçbucaq ABC və A-dan çəkilmiş median / tənbölən / hündürlük; bm, bc – parçaların yazıları, bam – BAM bucağının yazısı, cap – şəklin altında yazı"""
     A, B, C = (0.38, 0.05), (0.0, 0.95), (1.0, 0.95)
-    im, d = vec(size + 120, size + 90)
+    im, d = vec(size + 120, size + 170)
     P = lambda p: ((p[0] * size + 60) * S, (p[1] * size + 40) * S)
     d.polygon([P(A), P(B), P(C)], fill=(255, 243, 224), outline=INK, width=4 * S)
     if kind == 'median':
@@ -602,56 +729,103 @@ def tri_el(kind, size=230):
     f_ = font(26 * S)
     for p, nm, dx, dy in ((A, 'A', 0, -0.06), (B, 'B', -0.05, 0.03), (C, 'C', 0.05, 0.03), (M, 'M', 0, 0.08)):
         d.text(P((p[0] + dx, p[1] + dy)), nm, font=f_, fill=INK, anchor='mm')
-    return done(im)
-
-
-def tri_h(la, lh, unit=30, a=8, h=5, off=2.5):
-    """üçbucaq: oturacaq a, hündürlük h (qırıq xətt)"""
-    pts = [(0, h), (a, h), (off, 0)]
-    im = poly_l(pts, [(a / 2, h + 26 / unit, la), (off + 40 / unit, h / 2, lh)], unit, (255, 236, 179))
-    dd = ImageDraw.Draw(im)
-    x = 80 + off * unit
-    for y in range(int(50), int(50 + h * unit), 14):
-        dd.line([x, y, x, y + 7], fill=RED, width=3)
+    if bm:
+        _pill(d, ((B[0] + M[0]) / 2 * size + 60), (B[1] + 0.17) * size + 40, bm, BLUE, 26)
+    if bc:
+        y_ = (B[1] + 0.33) * size + 40
+        d.line([(B[0] * size + 60) * S, y_ * S, (C[0] * size + 60) * S, y_ * S], fill=BLUE, width=3 * S)
+        for xx in (B[0], C[0]):
+            d.line([(xx * size + 60) * S, (y_ - 8) * S, (xx * size + 60) * S, (y_ + 8) * S], fill=BLUE, width=3 * S)
+        _pill(d, ((B[0] + C[0]) / 2 * size + 60), y_, bc, BLUE, 26)
+    if bam:
+        a1 = math.atan2(B[1] - A[1], B[0] - A[0]); a2 = math.atan2(M[1] - A[1], M[0] - A[0])
+        mm = (a1 + a2) / 2
+        ax_, ay_ = A[0] * size + 60, A[1] * size + 40
+        for rr in (0.17, 0.2):
+            r_ = rr * size
+            d.arc([(ax_ - r_) * S, (ay_ - r_) * S, (ax_ + r_) * S, (ay_ + r_) * S], math.degrees(a2), math.degrees(a1), fill=RED, width=3 * S)
+        d.text((((A[0] + 0.52 * math.cos(mm)) * size + 60) * S, ((A[1] + 0.52 * math.sin(mm)) * size + 40) * S), bam, font=font(24 * S), fill=RED, anchor='mm')
+    im = trim(done(im))
+    if cap:
+        im = vstack([im, txt(cap, 34, INK)], 4)
     return im
 
 
-def para(la, lh, unit=30, a=8, h=4, sh=2):
-    pts = [(sh, 0), (a + sh, 0), (a, h), (0, h)]
-    im = poly_l(pts, [(a / 2, h + 26 / unit, la), (sh + 40 / unit, h / 2, lh)], unit, (200, 230, 201))
-    dd = ImageDraw.Draw(im)
-    x = 80 + sh * unit
-    for y in range(50, int(50 + h * unit), 14):
-        dd.line([x, y, x, y + 7], fill=RED, width=3)
-    return im
+def tri_h(la, lh, unit=40, a=8, h=5, off=2.5):
+    """üçbucaq: oturacaq a (göy yazı altda), hündürlük h (qırmızı qırıq xətt, düz bucaq işarəsi və qırmızı yazı)"""
+    im, d, P = _geo([(0, h), (a, h), (off, 0)], unit, (255, 236, 179))
+    top, foot = P((off, 0)), P((off, h))
+    _dash(d, top, foot)
+    _rangle(d, foot, 16, True, True)
+    if la:
+        x, y = P((a / 2, h))
+        d.text((x * S, (y + 14) * S), la, font=font(30 * S), fill=BLUE, anchor='mt')
+    if lh:
+        x, y = P((off, h * 0.58))
+        _pill(d, x + 14, y, lh, RED, 30, 'lm')
+    return trim(done(im))
 
 
-def rhomb(l1, l2, unit=26, d1=8, d2=6):
+def para(la, lh, unit=40, a=8, h=4, sh=2, ls=None, height=True):
+    """paraleloqram: oturacaq a (altda), sol yan tərəf ls (istəyə görə), hündürlük h (qırıq xətt)"""
+    im, d, P = _geo([(sh, 0), (a + sh, 0), (a, h), (0, h)], unit, (200, 230, 201))
+    f_ = font(30 * S)
+    if height:
+        top, foot = P((sh, 0)), P((sh, h))
+        _dash(d, top, foot)
+        _rangle(d, foot, 16, True, True)
+        if lh:
+            x, y = P((sh, h / 2))
+            _pill(d, x + 14, y, lh, RED, 30, 'lm')
+    if la:
+        x, y = P((a / 2, h))
+        d.text((x * S, (y + 14) * S), la, font=f_, fill=BLUE, anchor='mt')
+    if ls:
+        x, y = P((sh / 2, h / 2))
+        d.text(((x - 16) * S, y * S), ls, font=f_, fill=BLUE, anchor='rm')
+    return trim(done(im))
+
+
+def rhomb(l1, l2, unit=34, d1=8, d2=6, side=None, diag=True):
+    """romb: üfüqi diaqonal d1 (yazı l1), şaquli diaqonal d2 (yazı l2); side – yan tərəfin yazısı"""
     pts = [(d1 / 2, 0), (d1, d2 / 2), (d1 / 2, d2), (0, d2 / 2)]
-    im = poly_l(pts, [(d1 / 2 + 0.9, d2 / 2 - 0.5, l1), (d1 / 2 + 0.7, d2 * 0.78, l2)], unit, (248, 187, 208))
-    dd = ImageDraw.Draw(im)
-    T_ = lambda p: (80 + p[0] * unit, 50 + p[1] * unit)
-    dd.line([T_((0, d2 / 2)), T_((d1, d2 / 2))], fill=RED, width=3)
-    dd.line([T_((d1 / 2, 0)), T_((d1 / 2, d2))], fill=RED, width=3)
-    return im
+    im, d, P = _geo(pts, unit, (248, 187, 208))
+    if diag:
+        d.line([P((0, d2 / 2))[0] * S, P((0, d2 / 2))[1] * S, P((d1, d2 / 2))[0] * S, P((d1, d2 / 2))[1] * S], fill=RED, width=4 * S)
+        d.line([P((d1 / 2, 0))[0] * S, P((d1 / 2, 0))[1] * S, P((d1 / 2, d2))[0] * S, P((d1 / 2, d2))[1] * S], fill=PURPLE, width=4 * S)
+        if l1:
+            x, y = P((d1 * 0.7, d2 / 2))
+            _pill(d, x, y, l1, RED, 28, 'mm', RED)
+        if l2:
+            x, y = P((d1 / 2, d2 * 0.73))
+            _pill(d, x, y, l2, PURPLE, 28, 'mm', PURPLE)
+    if side:
+        x, y = P((d1 * 0.75, d2 * 0.25))
+        d.text(((x + 16) * S, (y - 10) * S), side, font=font(30 * S), fill=BLUE, anchor='lb')
+    return trim(done(im))
 
 
-def circ(lab, kind='r', R=110):
+def circ(lab, kind='r', R=None):
+    """çevrə: kind='r' – mərkəzdən radius, 'd' – diametr; yazı xəttin üstündə, çevrəyə toxunmur"""
+    tw = font(32).getlength(lab) if lab else 0
+    if R is None:
+        R = max(120, int(tw + 30)) if kind == 'r' else max(120, int(tw / 2 + 44))
     W = 2 * R + 60
     im, d = vec(W, W)
     c = W / 2
     d.ellipse([(c - R) * S, (c - R) * S, (c + R) * S, (c + R) * S], fill=(225, 245, 254), outline=INK, width=5 * S)
-    d.ellipse([(c - 5) * S, (c - 5) * S, (c + 5) * S, (c + 5) * S], fill=INK)
     x0 = c if kind == 'r' else c - R
     d.line([(x0 * S, c * S), ((c + R) * S, c * S)], fill=RED, width=4 * S)
-    d.text((((x0 + c + R) / 2) * S, (c - 22) * S), lab, font=font(28 * S), fill=RED, anchor='mm')
+    d.ellipse([(c - 6) * S, (c - 6) * S, (c + 6) * S, (c + 6) * S], fill=INK)
+    if lab:
+        d.text(((c + R / 2) * S if kind == 'r' else c * S, (c - 12) * S), lab, font=font(32 * S), fill=RED, anchor='mb')
     return done(im)
 
 
 def cyl(lr, lh, w=180, h=200, e=34):
-    W, H = w + 140, h + 2 * e + 40
+    W, H = w + 180, h + 2 * e + 90
     im, d = vec(W, H)
-    x0, y0 = 40, 20 + e
+    x0, y0 = 40, 60 + e
     col = (178, 223, 219)
     d.rectangle([x0 * S, y0 * S, (x0 + w) * S, (y0 + h) * S], fill=col)
     d.ellipse([x0 * S, (y0 + h - e) * S, (x0 + w) * S, (y0 + h + e) * S], fill=col, outline=INK, width=4 * S)
@@ -662,6 +836,6 @@ def cyl(lr, lh, w=180, h=200, e=34):
     d.ellipse([x0 * S, (y0 - e) * S, (x0 + w) * S, (y0 + e) * S], fill=(224, 242, 241), outline=INK, width=4 * S)
     cx = x0 + w / 2
     d.line([(cx * S, y0 * S), ((x0 + w) * S, y0 * S)], fill=RED, width=4 * S)
-    d.text(((cx + w / 4) * S, (y0 - 16) * S), lr, font=font(26 * S), fill=RED, anchor='mm')
-    d.text(((x0 + w + 12) * S, (y0 + h / 2) * S), lh, font=font(26 * S), fill=BLUE, anchor='lm')
+    d.text(((cx + w / 4) * S, (y0 - e - 8) * S), lr, font=font(28 * S), fill=RED, anchor='mb')
+    d.text(((x0 + w + 12) * S, (y0 + h / 2) * S), lh, font=font(28 * S), fill=BLUE, anchor='lm')
     return done(im)

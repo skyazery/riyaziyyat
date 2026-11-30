@@ -94,7 +94,7 @@ t.choice('Ən kiçik ədədə toxunun.', ['100 000', '99 999', '100 001'], 1)
 t = T(193, 'Natural ədədlərin yuvarlaqlaşdırılması',
       'Ədədi yuvarlaqlaşdırarkən həmin mərtəbədən sağdakı rəqəmə baxırıq. O rəqəm 0, 1, 2, 3, 4-dürsə, mərtəbədəki rəqəm dəyişmir; 5, 6, 7, 8, 9-dursa, bir vahid artır. Sağdakı rəqəmlər sıfırla əvəz olunur: 4 678 ≈ 4 700.',
       hstack([txt('4 6', 70, INK), txt('7', 70, RED), txt('8 ≈ 4 700', 70, INK)], 0))
-for n_, place, ans in [(4678, 'onluqlara', 4680), (4678, 'yüzlüklərə', 4700), (35499, 'minliklərə', 35000), (2456789, 'yüz minliklərə', 2500000), (7951, 'yüzlüklərə', 8000)]:
+for n_, place, ans in [(4678, 'onluqlara', 4680), (5362, 'yüzlüklərə', 5400), (35499, 'minliklərə', 35000), (2456789, 'yüz minliklərə', 2500000), (7951, 'yüzlüklərə', 8000)]:
     t.num('Ədədi %s qədər yuvarlaqlaşdırın.' % place, [ans], hstack([txt(f(n_), 70, INK), txt('≈', 70, BLUE), box(230, 90)], 14))
 t.choice('Hansı ədəd minliklərə qədər yuvarlaqlaşdırıldıqda 6 000 alınır? Toxunun.', ['5 499', '6 512', '5 620'], 2)
 t.num('Qatar 389 km yol getdi. Bu ədədi onluqlara qədər yuvarlaqlaşdırın.', [390], story(['🚆'], ['389', '≈', BOX]))
@@ -106,16 +106,16 @@ t.num('Ədəd onluqlara qədər yuvarlaqlaşdırılıb və 750 alınıb. Bu ola 
 t = T(194, 'Natural ədədlərin toplanması və çıxılması',
       'Çoxrəqəmli ədədləri toplayarkən və çıxarkən eyni mərtəbələri bir-birinin altında yazırıq və hesablamanı təkliklərdən başlayırıq. Toplananların yerini dəyişdikdə cəm dəyişmir.',
       vstack([txt('345 678 + 254 322 = 600 000', 52, INK), txt('254 322 + 345 678 = 600 000', 52, GREY)], 16))
-ncalc(t, 'Hesablayın.', [345678, '+', 254322], 600000, size=52)
+ncalc(t, 'Hesablayın.', [236457, '+', 163543], 400000, size=52)
 ncalc(t, 'Hesablayın.', [1000000, '−', 456789], 543211, size=52)
 ncalc(t, 'Hesablayın.', [70305, '−', 8497], 61808)
 t.num('Boş xanaya uyğun ədədi yazın.', [26544], FX(BOX, '+', 23456, '=', 50000))
 t.num('Boş xanaya uyğun ədədi yazın.', [54500], FX(84300, '−', BOX, '=', 29800))
 ncalc(t, 'Əlverişli üsulla hesablayın.', [2375, '+', 1999, '+', 625], 4999)
-t.num('Kitabxanada 12 450 kitab var idi. 3 780 kitab gətirildi, 2 150 kitab məktəblərə verildi. Kitabxanada neçə kitab oldu?', [14080], story(['📚', '📦', '🏫'], [BOX, 'kitab']))
+t.num('Kitabxanada 12 450 kitab var idi. 3 780 kitab gətirildi, 2 150 kitab məktəblərə verildi. Kitabxanada neçə kitab oldu?', [14080], story(['📚', '📦', '🏫'], [BOX, 'kitab'], data=['Var idi: 12 450', 'Gətirildi: 3 780', 'Verildi: 2 150']))
 t.choice('Hansı cəm 10 000-dən böyükdür? Toxunun.', ['4 567 + 5 432', '6 080 + 3 950', '7 999 + 2 000'], 1)
 t.num('Boş xanaya uyğun ədədi yazın.', [456], FX(456, '+', 389, '=', 389, '+', BOX))
-t.num('Avtomobil birinci gün 485 km, ikinci gün birinci gündən 127 km az yol getdi. İki gündə neçə km yol getdi?', [843], story(['🚗', '🛣️'], [BOX, 'km']))
+t.num('Avtomobil birinci gün 485 km, ikinci gün birinci gündən 127 km az yol getdi. İki gündə neçə km yol getdi?', [843], story(['🚗', '🛣️'], [BOX, 'km'], data=['1-ci gün: 485 km', '2-ci gün: 127 km az']))
 
 # ============================================================ 195
 t = T(195, 'Natural ədədin kvadratı və kubu',
@@ -137,20 +137,20 @@ t = T(196, 'Natural ədədlərin vurulması və bölünməsi',
 ncalc(t, 'Hesablayın.', [3045, '·', 6], 18270)
 ncalc(t, 'Hesablayın.', [248, '·', 35], 8680)
 ncalc(t, 'Əlverişli üsulla hesablayın.', [125, '·', 8, '·', 37], 37000)
-ncalc(t, 'Hesablayın.', [9072, ':', 9], 1008)
+ncalc(t, 'Hesablayın.', [5628, ':', 7], 804)
 ncalc(t, 'Hesablayın.', [14400, ':', 120], 120)
 ncalc(t, 'Hesablayın.', [6384, ':', 24], 266)
 t.num('Boş xanaya uyğun ədədi yazın.', [80], FX(BOX, '·', 15, '=', 1200))
 t.num('Qalıqlı bölməni yerinə yetirin. Əvvəl qisməti, sonra qalığı yazın.', [14, 2], FX(100, ':', 7, '=', BOX, '(qalıq', BOX, ')', size=54), disp='14 (qalıq 2)')
-t.num('Məktəb 24 sinfin hər birinə 32 dəftər aldı. Məktəb cəmi neçə dəftər aldı?', [768], story(['📓', '🏫'], [BOX, 'dəftər']))
-t.num('1 260 kitabı hər rəfə 45 kitab olmaqla düzdülər. Neçə rəf lazım oldu?', [28], story(['📚', '🗄️'], [BOX, 'rəf']))
+t.num('Məktəb 24 sinfin hər birinə 32 dəftər aldı. Məktəb cəmi neçə dəftər aldı?', [768], story(['📓', '🏫'], [BOX, 'dəftər'], data=['24 sinif', 'hər sinfə 32 dəftər']))
+t.num('1 260 kitabı hər rəfə 45 kitab olmaqla düzdülər. Neçə rəf lazım oldu?', [28], story(['📚', '🗄️'], [BOX, 'rəf'], data=['1 260 kitab', 'hər rəfə 45 kitab']))
 
 # ============================================================ 197
 t = T(197, 'Ədədi ifadələr',
       'Mötərizəsiz ifadədə əvvəl qüvvətə yüksəltmə, sonra vurma və bölmə, ən sonda toplama və çıxma yerinə yetirilir. Mötərizə varsa, əvvəl mötərizənin içindəki əməllər edilir: 48 − 6 · 7 = 6, (48 − 6) · 7 = 294.',
       vstack([txt('48 − 6 · 7 = 6', 60, INK), txt('(48 − 6) · 7 = 294', 60, INK)], 16))
-ncalc(t, 'İfadənin qiymətini tapın.', ['48 − 6 · 7'], 6, size=60)
-ncalc(t, 'İfadənin qiymətini tapın.', ['(48 − 6) · 7'], 294, size=60)
+ncalc(t, 'İfadənin qiymətini tapın.', ['56 − 8 · 6'], 8, size=60)
+ncalc(t, 'İfadənin qiymətini tapın.', ['(56 − 8) · 6'], 288, size=60)
 ncalc(t, 'İfadənin qiymətini tapın.', ['120 : (15 − 3) + 8'], 18, size=56)
 ncalc(t, 'İfadənin qiymətini tapın.', ['2³ + 4 · 5'], 28, size=60)
 ncalc(t, 'İfadənin qiymətini tapın.', ['100 − 64 : 8 · 3'], 76, size=56)
@@ -173,7 +173,7 @@ t.choice('Hansı ədəd 3-ə bölünür? Rəqəmlərin cəmini tapın və toxunu
 t.choice('Hansı ədəd 9-a bölünür? Toxunun.', ['3 609', '2 707', '4 505'], 0)
 t.num('6 ədədinin 10-dan böyük və 20-dən kiçik neçə bölünəni var?', [2], vstack([txt('6, 12, 18, ...', 60, INK), box(100, 90)], 20))
 t.num('Üçrəqəmli ədəd 9-a bölünür. Boş xanaya uyğun rəqəmi yazın.', [3], hstack([txt('1', 80, INK), box(80, 92), txt('5', 80, INK)], 6))
-t.num('32 konfeti uşaqlar arasında bərabər paylamaq olur. Uşaqların sayı 5-dən çox, 10-dan azdır. Neçə uşaq var?', [8], story(['🍬', '👧', '👦'], [BOX, 'uşaq']))
+t.num('32 konfeti uşaqlar arasında bərabər paylamaq olur. Uşaqların sayı 5-dən çox, 10-dan azdır. Neçə uşaq var?', [8], story(['🍬', '👧', '👦'], [BOX, 'uşaq'], data=['32 konfet', '5 < uşaqlar < 10']))
 
 # ============================================================ 200
 t = T(200, 'Kəsrlərin müqayisəsi və sıralanması',
@@ -183,19 +183,19 @@ t.sign('Kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('5/7'
 t.sign('Kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('3/4', '5/8'), ('2/3', '4/6')], ['>', '='])
 t.choice('Ən böyük kəsrə toxunun.', ['5/12', '1/2', '7/12'], 2)
 t.choice('Kəsrlərə kiçikdən böyüyə doğru sıra ilə toxunun.', ['3/4', '1/2', '5/8', '3/8'], [3, 1, 2, 0], mode='order', hint='Kəsrlərə kiçikdən böyüyə sıra ilə toxunun.')
-t.num('Kəsri 12 məxrəcinə gətirin. Boş xanaya surəti yazın.', [8], FX((2, 3), '=', (BOX, 12), size=64))
-t.num('Kəsri 12 məxrəcinə gətirin. Boş xanaya surəti yazın.', [9], FX((3, 4), '=', (BOX, 12), size=64))
+t.num('Kəsri 12 məxrəcinə gətirin. Boş xanaya surəti yazın.', [10], FX((5, 6), '=', (BOX, 12), size=64))
+t.num('Kəsri 12 məxrəcinə gətirin. Boş xanaya surəti yazın.', [3], FX((1, 4), '=', (BOX, 12), size=64))
 t.choice('1-dən böyük olan kəsrə toxunun.', ['7/8', '9/8', '8/9'], 1)
 t.sign('Qarışıq ədədləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('2 1/3', '1 5/6'), ('3 1/4', '3 1/2')], ['>', '<'])
 t.choice('Hansı kəsr 1/2 ilə 1 arasındadır? Toxunun.', ['2/5', '3/4', '1/3'], 1)
-t.choice('Aynur yolun 3/5 hissəsini, Elxan isə 7/10 hissəsini getdi. Kim çox yol getdi? Toxunun.', ['Aynur', 'Elxan'], 1, stem=story(['👧', '👦', '🛤️']))
+t.choice('Aynur yolun 3/5 hissəsini, Elxan isə 7/10 hissəsini getdi. Kim çox yol getdi? Toxunun.', ['Aynur', 'Elxan'], 1, stem=story(['👧', '👦', '🛤️'], data=['Aynur: 3/5', 'Elxan: 7/10']))
 
 # ============================================================ 201
 t = T(201, 'Məxrəcləri müxtəlif olan kəsrlərin toplanması və çıxılması',
       'Məxrəcləri müxtəlif olan kəsrləri toplamaq və ya çıxmaq üçün onları ortaq məxrəcə gətiririk, sonra surətləri toplayır və ya çıxırıq: 1/2 + 1/3 = 3/6 + 2/6 = 5/6.',
       FX((1, 2), '+', (1, 3), '=', (3, 6), '+', (2, 6), '=', (5, 6), size=50))
 ADD = 'Hesablayın. Cavabı ixtisar olunmuş kəsr şəklində yazın.'
-for a_, op, b_ in [((1, 2), '+', (1, 3)), ((3, 4), '−', (1, 6)), ((2, 5), '+', (3, 10)), ((5, 6), '−', (1, 4)), ((3, 8), '+', (1, 4)), ((7, 9), '−', (1, 3)), ((1, 6), '+', (1, 3))]:
+for a_, op, b_ in [((1, 2), '+', (1, 6)), ((3, 4), '−', (1, 6)), ((2, 5), '+', (3, 10)), ((5, 6), '−', (1, 4)), ((3, 8), '+', (1, 4)), ((7, 9), '−', (1, 3)), ((1, 6), '+', (1, 3))]:
     x = Fr(*a_) + Fr(*b_) if op == '+' else Fr(*a_) - Fr(*b_)
     fcalc(t, ADD, [a_, op, b_], x, size=60)
 t.num('1/4 və 1/6 kəsrlərinin ən kiçik ortaq məxrəcini yazın.', [12], hstack([fr(1, 4, 56), fr(1, 6, 56), txt('→', 60, GREY), box(110, 90)], 24))
@@ -207,12 +207,12 @@ t = T(202, 'Qarışıq ədədlərin toplanması',
       'Qarışıq ədədləri toplamaq üçün tam hissələri ayrıca, kəsr hissələri ayrıca toplayırıq. Kəsr hissə düzgün olmayan kəsr alınarsa, ondan tam hissə ayırırıq: 3 2/7 + 4 6/7 = 7 8/7 = 8 1/7.',
       FX((3, 2, 7), '+', (4, 6, 7), '=', (7, 8, 7), '=', (8, 1, 7), size=48))
 MIX = 'Hesablayın. Cavabı qarışıq ədəd və ya natural ədəd şəklində yazın.'
-for a_, b_ in [((2, 1, 5), (1, 3, 5)), ((3, 2, 7), (4, 6, 7)), ((1, 1, 2), (2, 1, 3)), ((2, 3, 4), (1, 5, 8)), (5, (2, 3, 8)), ((4, 2, 3), (1, 3)), ((1, 5, 6), (2, 1, 4)), ((3, 1, 6), (2, 1, 3))]:
+for a_, b_ in [((2, 1, 5), (1, 3, 5)), ((2, 4, 9), (3, 7, 9)), ((1, 1, 2), (2, 1, 3)), ((2, 3, 4), (1, 5, 8)), (5, (2, 3, 8)), ((4, 2, 3), (1, 3)), ((1, 5, 6), (2, 1, 4)), ((3, 1, 6), (2, 1, 3))]:
     va = Fr(a_) if isinstance(a_, int) else (Fr(a_[0], a_[1]) if len(a_) == 2 else a_[0] + Fr(a_[1], a_[2]))
     vb = Fr(b_) if isinstance(b_, int) else (Fr(b_[0], b_[1]) if len(b_) == 2 else b_[0] + Fr(b_[1], b_[2]))
     fcalc(t, MIX, [a_, '+', b_], va + vb, size=54)
 t.choice('Hansı cəm 4-ə bərabərdir? Toxunun.', ['1 1/2 + 2 1/2', '2 1/3 + 1 1/3', '3 1/4 + 1/2'], 0)
-fanswer(t, 'Anar birinci gün 2 1/2 km, ikinci gün 3 3/4 km qaçdı. İki gündə neçə km qaçdı?', Fr(25, 4), story(['🏃', '🛣️'], [BOX, (BOX, BOX), 'km']))
+fanswer(t, 'Anar birinci gün 2 1/2 km, ikinci gün 3 3/4 km qaçdı. İki gündə neçə km qaçdı?', Fr(25, 4), story(['🏃', '🛣️'], [BOX, (BOX, BOX), 'km'], data=['1-ci gün: 2 1/2 km', '2-ci gün: 3 3/4 km']))
 
 
 def mv(a_):
@@ -223,11 +223,11 @@ def mv(a_):
 t = T(203, 'Qarışıq ədədlərin çıxılması',
       'Qarışıq ədədləri çıxarkən tam hissələri ayrıca, kəsr hissələri ayrıca çıxırıq. Azalanın kəsr hissəsi kiçikdirsə, onun tam hissəsindən bir vahid ayırırıq: 4 1/4 = 3 5/4, 3 5/4 − 1 3/4 = 2 2/4 = 2 1/2.',
       vstack([FX((4, 1, 4), '=', (3, 5, 4), size=48), FX((3, 5, 4), '−', (1, 3, 4), '=', (2, 1, 2), size=48)], 14))
-for a_, b_ in [((5, 4, 7), (2, 1, 7)), (6, (2, 3, 5)), ((4, 1, 4), (1, 3, 4)), ((5, 1, 3), (2, 1, 2)), ((7, 5, 6), (3, 1, 4)), (3, (1, 8)), ((8, 2, 9), 5)]:
+for a_, b_ in [((5, 4, 7), (2, 1, 7)), (6, (2, 3, 5)), ((5, 1, 6), (2, 5, 6)), ((5, 1, 3), (2, 1, 2)), ((7, 5, 6), (3, 1, 4)), (3, (1, 8)), ((8, 2, 9), 5)]:
     fcalc(t, MIX, [a_, '−', b_], mv(a_) - mv(b_), size=54)
 t.num('Boş xanaya uyğun ədədi yazın.', [6], FX((4, 1, 5), '=', (3, BOX, 5), size=64))
-fanswer(t, 'Lentin uzunluğu 6 1/2 m idi. Ondan 2 3/4 m kəsdilər. Neçə metr lent qaldı?', Fr(15, 4), story(['🎀', '✂️'], [BOX, (BOX, BOX), 'm']))
-fanswer(t, 'Səbətdə 10 kq meyvə var idi. Əvvəl 3 1/2 kq, sonra 2 1/4 kq götürdülər. Səbətdə neçə kiloqram meyvə qaldı?', Fr(17, 4), story(['🧺', '🍐'], [BOX, (BOX, BOX), 'kq']))
+fanswer(t, 'Lentin uzunluğu 6 1/2 m idi. Ondan 2 3/4 m kəsdilər. Neçə metr lent qaldı?', Fr(15, 4), story(['🎀', '✂️'], [BOX, (BOX, BOX), 'm'], data=['Lent: 6 1/2 m', 'Kəsildi: 2 3/4 m']))
+fanswer(t, 'Səbətdə 10 kq meyvə var idi. Əvvəl 3 1/2 kq, sonra 2 1/4 kq götürdülər. Səbətdə neçə kiloqram meyvə qaldı?', Fr(17, 4), story(['🧺', '🍐'], [BOX, (BOX, BOX), 'kq'], data=['Var idi: 10 kq', 'Götürüldü: 3 1/2 kq', 'və 2 1/4 kq']))
 
 # ============================================================ 204
 t = T(204, 'Adi kəsrlərin vurulması',
@@ -245,10 +245,10 @@ fanswer(t, '1 m parça 6 manatdır. 3/4 m parça neçə manatdır?', Fr(9, 2), s
 t = T(205, 'Qarışıq ədədlərin vurulması',
       'Qarışıq ədədləri vurmaq üçün onları düzgün olmayan kəsr şəklində yazırıq, sonra kəsrləri vururuq: 1 1/3 · 1 1/2 = 4/3 · 3/2 = 2.',
       FX((1, 1, 3), '·', (1, 1, 2), '=', (4, 3), '·', (3, 2), '=', 2, size=48))
-for a_, b_ in [((1, 1, 2), (2, 3)), ((2, 1, 4), 4), ((1, 1, 3), (1, 1, 2)), ((2, 2, 5), (5, 6)), ((3, 1, 2), (2, 1, 7)), ((1, 2, 3), (3, 10)), ((2, 1, 2), (2, 1, 2))]:
+for a_, b_ in [((1, 1, 2), (2, 3)), ((2, 1, 4), 4), ((1, 1, 4), (1, 3, 5)), ((2, 2, 5), (5, 6)), ((3, 1, 2), (2, 1, 7)), ((1, 2, 3), (3, 10)), ((2, 1, 2), (2, 1, 2))]:
     fcalc(t, MUL, [a_, '·', b_], mv(a_) * mv(b_), size=54)
-fanswer(t, 'Bir qutu peçenyenin kütləsi 2 1/4 kq-dır. 6 belə qutunun kütləsi nə qədərdir?', Fr(27, 2), story(['📦', '🍪'], [BOX, (BOX, BOX), 'kq']))
-fanswer(t, 'Velosipedçi saatda 12 km sürətlə 1 3/4 saat getdi. O, neçə km yol getdi?', 21, story(['🚴', '⏱️'], [BOX, 'km']))
+fanswer(t, 'Bir qutu peçenyenin kütləsi 2 1/4 kq-dır. 6 belə qutunun kütləsi nə qədərdir?', Fr(27, 2), story(['📦', '🍪'], [BOX, (BOX, BOX), 'kq'], data=['1 qutu: 2 1/4 kq', '6 qutu: ?']))
+fanswer(t, 'Velosipedçi saatda 12 km sürətlə 1 3/4 saat getdi. O, neçə km yol getdi?', 21, story(['🚴', '⏱️'], [BOX, 'km'], data=['Sürət: 12 km/saat', 'Vaxt: 1 3/4 saat']))
 fcalc(t, MUL, [(4, 1, 2), '·', (2, 9)], 1, size=58)
 
 # ============================================================ 206
@@ -256,7 +256,7 @@ t = T(206, 'Adi kəsrlərin bölünməsi',
       'Kəsri kəsrə bölmək üçün bölünəni bölənin tərs kəsrinə vururuq: 2/5 : 4/7 = 2/5 · 7/4 = 7/10. 3/4 kəsrinin tərsi 4/3 kəsridir.',
       FX((2, 5), ':', (4, 7), '=', (2, 5), '·', (7, 4), '=', (7, 10), size=50))
 DIV = 'Hesablayın. Cavabı ixtisar olunmuş şəkildə yazın.'
-for a_, b_ in [((3, 4), (3, 8)), ((2, 5), (4, 7)), ((5, 6), 5), (6, (3, 4)), ((7, 9), (14, 27)), ((8, 15), (4, 5))]:
+for a_, b_ in [((3, 4), (3, 8)), ((3, 5), (9, 10)), ((5, 6), 5), (6, (3, 4)), ((7, 9), (14, 27)), ((8, 15), (4, 5))]:
     fcalc(t, DIV, [a_, ':', b_], mv(a_) / mv(b_), size=58)
 frac_num(t, 'Verilən kəsrin tərs kəsrini yazın.', (5, 3), FX((3, 5), '→', (BOX, BOX), size=64))
 t.choice('Hansı qismət 1-dən böyükdür? Toxunun.', ['1/2 : 3/4', '3/4 : 1/2', '2/3 : 5/6'], 1)
@@ -267,38 +267,38 @@ fanswer(t, '2/3 kq konfeti 4 uşağa bərabər payladılar. Hər uşağa neçə 
 t = T(207, 'Qarışıq ədədlərin bölünməsi',
       'Qarışıq ədədləri bölmək üçün onları düzgün olmayan kəsr şəklində yazırıq və bölünəni bölənin tərs kəsrinə vururuq: 4 1/2 : 1 1/2 = 9/2 : 3/2 = 9/2 · 2/3 = 3.',
       FX((4, 1, 2), ':', (1, 1, 2), '=', (9, 2), '·', (2, 3), '=', 3, size=48))
-for a_, b_ in [((2, 1, 2), 5), ((4, 1, 2), (1, 1, 2)), ((3, 1, 3), (5, 6)), ((1, 3, 4), (2, 1, 3)), (6, (1, 1, 5)), ((5, 1, 4), 3), ((2, 2, 3), (1, 7, 9))]:
+for a_, b_ in [((2, 1, 2), 5), ((3, 1, 2), (1, 1, 6)), ((3, 1, 3), (5, 6)), ((1, 3, 4), (2, 1, 3)), (6, (1, 1, 5)), ((5, 1, 4), 3), ((2, 2, 3), (1, 7, 9))]:
     fcalc(t, DIV, [a_, ':', b_], mv(a_) / mv(b_), size=54)
-t.num('7 1/2 m məftili 2 1/2 m-lik hissələrə böldülər. Neçə hissə alındı?', [3], story(['🧶', '✂️'], [BOX, 'hissə']))
-t.num('Avtomobil 150 km yolu 2 1/2 saata getdi. Onun sürəti saatda neçə km idi?', [60], story(['🚗', '⏱️'], [BOX, 'km/saat']))
+t.num('7 1/2 m məftili 2 1/2 m-lik hissələrə böldülər. Neçə hissə alındı?', [3], story(['🧶', '✂️'], [BOX, 'hissə'], data=['Məftil: 7 1/2 m', 'Hər hissə: 2 1/2 m']))
+t.num('Avtomobil 150 km yolu 2 1/2 saata getdi. Onun sürəti saatda neçə km idi?', [60], story(['🚗', '⏱️'], [BOX, 'km/saat'], data=['Yol: 150 km', 'Vaxt: 2 1/2 saat']))
 fcalc(t, DIV, [(3, 3, 5), ':', (9, 10)], 4, size=58)
 
 # ============================================================ 208
 t = T(208, 'Ədədin hissəsinin və hissəsinə görə ədədin tapılması',
       'Ədədin hissəsini tapmaq üçün ədədi həmin kəsrə vururuq: 60-ın 2/3 hissəsi 60 · 2/3 = 40. Hissəsinə görə ədədi tapmaq üçün verilən ədədi kəsrə bölürük: 1/4 hissəsi 12 olan ədəd 12 : 1/4 = 48.',
       vstack([FX(60, '·', (2, 3), '=', 40, size=50), FX(12, ':', (1, 4), '=', 48, size=50)], 16))
-t.num('60 ədədinin 2/3 hissəsini tapın.', [40], FX(60, '·', (2, 3), '=', BOX))
+t.num('72 ədədinin 5/6 hissəsini tapın.', [60], FX(72, '·', (5, 6), '=', BOX))
 t.num('45 ədədinin 3/5 hissəsini tapın.', [27], FX(45, '·', (3, 5), '=', BOX))
-t.num('1/4 hissəsi 12 olan ədədi tapın.', [48], FX(12, ':', (1, 4), '=', BOX))
+t.num('1/3 hissəsi 14 olan ədədi tapın.', [42], FX(14, ':', (1, 3), '=', BOX))
 t.num('2/5 hissəsi 18 olan ədədi tapın.', [45], FX(18, ':', (2, 5), '=', BOX))
-t.num('Sinifdə 28 şagird var. Onların 3/7 hissəsi qızdır. Sinifdə neçə qız var?', [12], story(['🧑‍🏫', '👧'], [BOX, 'qız']))
-t.num('Kitab 240 səhifədir. Onun 5/8 hissəsi oxunub. Neçə səhifə oxunmayıb?', [90], story(['📖'], [BOX, 'səhifə']))
-t.num('Elxan pulunun 3/4 hissəsi ilə 15 manata top aldı. Elxanın nə qədər pulu var idi?', [20], story(['⚽', '👦'], [BOX, 'manat']))
-t.num('Yolun 2/9 hissəsi 14 km-dir. Bütün yolun uzunluğunu tapın.', [63], story(['🛣️'], [BOX, 'km']))
+t.num('Sinifdə 28 şagird var. Onların 3/7 hissəsi qızdır. Sinifdə neçə qız var?', [12], story(['🧑‍🏫', '👧'], [BOX, 'qız'], data=['28 şagird', 'qızlar: 3/7 hissə']))
+t.num('Kitab 240 səhifədir. Onun 5/8 hissəsi oxunub. Neçə səhifə oxunmayıb?', [90], story(['📖'], [BOX, 'səhifə'], data=['240 səhifə', 'oxunub: 5/8 hissə']))
+t.num('Elxan pulunun 3/4 hissəsi ilə 15 manata top aldı. Elxanın nə qədər pulu var idi?', [20], story(['⚽', '👦'], [BOX, 'manat'], data=['pulun 3/4 hissəsi = 15 manat']))
+t.num('Yolun 2/9 hissəsi 14 km-dir. Bütün yolun uzunluğunu tapın.', [63], story(['🛣️'], [BOX, 'km'], data=['yolun 2/9 hissəsi = 14 km']))
 t.choice('Hansı daha böyükdür? Toxunun.', ['20-nin 3/4 hissəsi', '24-ün 2/3 hissəsi', '30-un 1/2 hissəsi'], 1)
-t.num('Bağda 36 ağac var. Onların 5/12 hissəsi alma ağacıdır. Bağda neçə alma ağacı var?', [15], story(['🌳', '🍎'], [BOX, 'ağac']))
+t.num('Bağda 36 ağac var. Onların 5/12 hissəsi alma ağacıdır. Bağda neçə alma ağacı var?', [15], story(['🌳', '🍎'], [BOX, 'ağac'], data=['36 ağac', 'alma ağacları: 5/12 hissə']))
 
 # ============================================================ 210
 t = T(210, 'Onluq kəsrlərin müqayisəsi və sıralanması',
       'Onluq kəsrləri müqayisə etmək üçün əvvəl tam hissələri, sonra ondabirləri, yüzdəbirləri və s. müqayisə edirik. Onluq kəsrin sağına sıfır yazdıqda kəsr dəyişmir: 0,8 = 0,80.',
       vstack([txt('3,47 < 3,5', 64, INK), txt('0,8 = 0,80', 64, INK)], 16))
-t.sign('Onluq kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('3,47', '3,5'), ('0,80', '0,8')], ['<', '='])
+t.sign('Onluq kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('5,62', '5,6'), ('0,70', '0,7')], ['>', '='])
 t.sign('Onluq kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('12,305', '12,35'), ('7,09', '7,1')], ['<', '<'])
 t.choice('Ən böyük ədədə toxunun.', ['0,7', '0,69', '0,701'], 2)
 t.choice('Ədədlərə kiçikdən böyüyə doğru sıra ilə toxunun.', ['2,15', '2,5', '2,051', '2,105'], [2, 3, 0, 1], mode='order', hint='Ədədlərə kiçikdən böyüyə sıra ilə toxunun.')
 t.num('Bərabərsizliyin doğru olması üçün boş xanaya yazıla bilən ən kiçik rəqəmi yazın.', [8], hstack([txt('4,', 70, INK), box(76, 86), txt('7 > 4,86', 70, INK)], 6))
 t.choice('Hansı ədəd 3,4 ilə 3,5 arasındadır? Toxunun.', ['3,45', '3,54', '3,05'], 0)
-t.choice('Elxanın boyu 1,35 m, Anarın boyu 1,4 m-dir. Kim daha hündürdür? Toxunun.', ['Elxan', 'Anar'], 1, stem=story(['👦', '📏', '👦']))
+t.choice('Elxanın boyu 1,35 m, Anarın boyu 1,4 m-dir. Kim daha hündürdür? Toxunun.', ['Elxan', 'Anar'], 1, stem=story(['👦', '📏', '👦'], data=['Elxan: 1,35 m', 'Anar: 1,4 m']))
 t.sign('Onluq kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('0,099', '0,1'), ('6,6', '6,060')], ['<', '>'])
 t.choice('Ədədlərə böyükdən kiçiyə doğru sıra ilə toxunun.', ['0,5', '0,55', '0,505', '0,055'], [1, 2, 0, 3], mode='order', hint='Ədədlərə böyükdən kiçiyə sıra ilə toxunun.')
 t.choice('Ən kiçik ədədə toxunun.', ['9,99', '10,01', '9,909'], 2)
@@ -307,7 +307,7 @@ t.choice('Ən kiçik ədədə toxunun.', ['9,99', '10,01', '9,909'], 2)
 t = T(211, 'Onluq kəsrlərin yuvarlaqlaşdırılması',
       'Onluq kəsri yuvarlaqlaşdırarkən həmin mərtəbədən sağdakı rəqəmə baxırıq: 5-dən kiçikdirsə, mərtəbə dəyişmir, 5 və ya ondan böyükdürsə, bir vahid artır. Sağdakı rəqəmlər atılır: 3,47 ≈ 3,5.',
       hstack([txt('3,4', 70, INK), txt('7', 70, RED), txt(' ≈ 3,5', 70, INK)], 0))
-for x_, place, ans in [('3,47', 'ondabirlərə', '3,5'), ('12,349', 'yüzdəbirlərə', '12,35'), ('8,6', 'tam hissəyə', '9'), ('0,754', 'ondabirlərə', '0,8'), ('4,0951', 'mindəbirlərə', '4,095'), ('19,52', 'tam hissəyə', '20'), ('0,0461', 'yüzdəbirlərə', '0,05'), ('7,28', 'ondabirlərə', '7,3')]:
+for x_, place, ans in [('5,63', 'ondabirlərə', '5,6'), ('12,349', 'yüzdəbirlərə', '12,35'), ('8,6', 'tam hissəyə', '9'), ('0,754', 'ondabirlərə', '0,8'), ('4,0951', 'mindəbirlərə', '4,095'), ('19,52', 'tam hissəyə', '20'), ('0,0461', 'yüzdəbirlərə', '0,05'), ('7,28', 'ondabirlərə', '7,3')]:
     danswer(t, 'Ədədi %s qədər yuvarlaqlaşdırın.' % place, Dm(ans.replace(',', '.')), DEC(x_, '≈', dbox(Dm(ans.replace(',', '.'))), size=64))
 t.choice('Hansı ədəd ondabirlərə qədər yuvarlaqlaşdırıldıqda 2,4 alınır? Toxunun.', ['2,45', '2,36', '2,34'], 1)
 t.num('Qaçışçı 100 metri 12,68 saniyəyə qaçdı. Bu vaxtı tam saniyələrə qədər yuvarlaqlaşdırın.', [13], story(['🏃', '⏱️'], ['12,68', '≈', BOX]))
@@ -317,10 +317,10 @@ t = T(212, 'Adi kəsrin onluq kəsrə və onluq kəsrin adi kəsrə çevrilməsi
       'Adi kəsri onluq kəsrə çevirmək üçün onu məxrəci 10, 100, 1000 olan kəsr şəklində yazırıq və ya surəti məxrəcə bölürük: 3/4 = 75/100 = 0,75. Onluq kəsri adi kəsr şəklində yazıb ixtisar edirik: 0,6 = 6/10 = 3/5.',
       vstack([FX((3, 4), '=', (75, 100), '=', '0,75', size=50), FX('0,6', '=', (6, 10), '=', (3, 5), size=50)], 14))
 DEC1 = 'Adi kəsri onluq kəsr şəklində yazın.'
-for a_, d_ in [((3, 4), '0.75'), ((2, 5), '0.4'), ((7, 20), '0.35'), ((1, 8), '0.125')]:
+for a_, d_ in [((9, 20), '0.45'), ((2, 5), '0.4'), ((7, 20), '0.35'), ((1, 8), '0.125')]:
     danswer(t, DEC1, Dm(d_), hstack([fr(*a_, 60), txt('=', 64, BLUE), DEC('BOX2')], 16))
 ADI = 'Onluq kəsri adi kəsr şəklində yazın və ixtisar edin.'
-for x_, v in [('0,6', Fr(3, 5)), ('0,25', Fr(1, 4)), ('2,5', Fr(5, 2))]:
+for x_, v in [('0,8', Fr(4, 5)), ('0,25', Fr(1, 4)), ('2,5', Fr(5, 2))]:
     fanswer(t, ADI, v, FX(x_, '=', *ansbox(v), size=62))
 danswer(t, 'Qarışıq ədədi onluq kəsr şəklində yazın.', Dm('1.12'), hstack([mixed(1, 3, 25, 58), txt('=', 64, BLUE), DEC('BOX2')], 16))
 t.choice('Hansı kəsr onluq kəsrə çevrildikdə 0,5 alınır? Toxunun.', ['5/100', '4/8', '5/9'], 1)
@@ -331,12 +331,12 @@ t = T(213, 'Onluq kəsrlərin toplanması və çıxılması',
       'Onluq kəsrləri toplamaq və çıxmaq üçün onları vergül vergülün altında olmaqla yazırıq, natural ədədlər kimi toplayır və ya çıxırıq, cavabda vergülü həmin yerdə qoyuruq: 3,45 + 2,70 = 6,15.',
       vstack([txt('  3,45', 60, INK), txt('+ 2,70', 60, INK), txt('  6,15', 60, BLUE)], 6, 'right'))
 CAL = 'Hesablayın.'
-for a_, op, b_ in [('3.45', '+', '2.7'), ('12.6', '−', '4.85'), ('0.375', '+', '1.625'), ('10', '−', '3.47'), ('7.08', '+', '12.9')]:
+for a_, op, b_ in [('4.36', '+', '1.8'), ('12.6', '−', '4.85'), ('0.375', '+', '1.625'), ('10', '−', '3.47'), ('7.08', '+', '12.9')]:
     v = Dm(a_) + Dm(b_) if op == '+' else Dm(a_) - Dm(b_)
     dcalc(t, CAL, [dfmt(Dm(a_)), op, dfmt(Dm(b_))], v, size=60)
 danswer(t, 'Boş xanaya uyğun ədədi yazın.', Dm('2.65'), DEC('BOX2', '+', '2,35', '=', '5', size=60))
-danswer(t, 'Ana 2,5 kq alma və 1,75 kq armud aldı. Ana cəmi neçə kiloqram meyvə aldı?', Dm('4.25'), vstack([story(['🍎', '🍐']), DEC('BOX2', 'kq', size=50)], 20))
-danswer(t, 'Lentin uzunluğu 5,2 m idi. Ondan 1,85 m kəsdilər. Neçə metr lent qaldı?', Dm('3.35'), vstack([story(['🎀', '✂️']), DEC('BOX2', 'm', size=50)], 20))
+danswer(t, 'Ana 2,5 kq alma və 1,75 kq armud aldı. Ana cəmi neçə kiloqram meyvə aldı?', Dm('4.25'), vstack([story(['🍎', '🍐'], data=['alma: 2,5 kq', 'armud: 1,75 kq']), DEC('BOX2', 'kq', size=50)], 20))
+danswer(t, 'Lentin uzunluğu 5,2 m idi. Ondan 1,85 m kəsdilər. Neçə metr lent qaldı?', Dm('3.35'), vstack([story(['🎀', '✂️'], data=['Lent: 5,2 m', 'Kəsildi: 1,85 m']), DEC('BOX2', 'm', size=50)], 20))
 dcalc(t, CAL, ['8,4', '−', '2,75', '+', '1,35'], Dm('7'), size=56)
 t.choice('Hansı cəm 1-ə bərabərdir? Toxunun.', ['0,5 + 0,05', '0,25 + 0,75', '0,9 + 0,01'], 1)
 
@@ -344,21 +344,21 @@ t.choice('Hansı cəm 1-ə bərabərdir? Toxunun.', ['0,5 + 0,05', '0,25 + 0,75'
 t = T(214, 'Onluq kəsrlərin 10, 100, 1000-ə vurulması və bölünməsi',
       'Onluq kəsri 10, 100, 1000-ə vurduqda vergülü sıfırların sayı qədər sağa, böldükdə isə sola keçiririk: 3,45 · 10 = 34,5; 7,5 : 100 = 0,075.',
       vstack([txt('3,45 · 10 = 34,5', 60, INK), txt('7,5 : 100 = 0,075', 60, INK)], 16))
-for a_, op, b_ in [('3.45', '·', 10), ('0.072', '·', 100), ('5.6', '·', 1000), ('48.3', ':', 10), ('7.5', ':', 100), ('0.9', ':', 1000)]:
+for a_, op, b_ in [('2.86', '·', 10), ('0.072', '·', 100), ('5.6', '·', 1000), ('48.3', ':', 10), ('6.4', ':', 100), ('0.9', ':', 1000)]:
     v = Dm(a_) * b_ if op == '·' else Dm(a_) / b_
     dcalc(t, CAL, [dfmt(Dm(a_)), op, f(b_)], v, size=60)
 t.num('Boş xanaya uyğun ədədi yazın.', [100], DEC('2,4', '·', BOX, '=', '240', size=62))
 danswer(t, 'Boş xanaya uyğun ədədi yazın.', Dm('5.6'), DEC('BOX2', ':', '10', '=', '0,56', size=62))
-t.num('Bir dəftər 0,45 manatdır. 100 dəftər neçə manatdır?', [45], story(['📓', '💰'], [BOX, 'manat']))
+t.num('Bir dəftər 0,45 manatdır. 100 dəftər neçə manatdır?', [45], story(['📓', '💰'], [BOX, 'manat'], data=['1 dəftər: 0,45 manat', '100 dəftər: ?']))
 t.num('Uzunluğu metrlə ifadə edin.', [3700], hstack([txt('3,7 km', 64, INK), txt('=', 64, BLUE), box(200, 86), txt('m', 56, GREY)], 14))
 
 # ============================================================ 215
 t = T(215, 'Onluq kəsrin natural ədədə vurulması',
       'Onluq kəsri natural ədədə vurmaq üçün vergülə fikir vermədən vururuq, sonra hasildə sağdan kəsrdəki qədər rəqəmi vergüllə ayırırıq: 0,35 · 6 = 2,10 = 2,1.',
       txt('0,35 · 6 = 2,10 = 2,1', 60, INK))
-for a_, b_ in [('2.4', 3), ('0.35', 6), ('1.25', 8), ('4.07', 5), ('0.125', 12), ('3.6', 15)]:
+for a_, b_ in [('2.4', 3), ('0.45', 6), ('1.25', 8), ('4.07', 5), ('0.125', 12), ('3.6', 15)]:
     dcalc(t, CAL, [dfmt(Dm(a_)), '·', str(b_)], Dm(a_) * b_, size=62)
-danswer(t, '1 kq alma 1,8 manatdır. 4 kq alma neçə manatdır?', Dm('7.2'), vstack([story(['🍎', '⚖️']), DEC('BOX2', 'manat', size=50)], 20))
+danswer(t, '1 kq alma 1,8 manatdır. 4 kq alma neçə manatdır?', Dm('7.2'), vstack([story(['🍎', '⚖️'], data=['1 kq: 1,8 manat', '4 kq: ?']), DEC('BOX2', 'manat', size=50)], 20))
 danswer(t, 'Kvadratın tərəfi 2,5 sm-dir. Onun perimetrini tapın.', Dm('10'), vstack([rect_sides(4, 4, '2,5 sm', '', 30), FX('P', '=', BOX, 'sm', size=50)], 16))
 dcalc(t, CAL, ['6', '·', '0,7'], Dm('4.2'), size=62)
 t.choice('Hansı hasil 1-dən böyükdür? Toxunun.', ['0,12 · 8', '0,3 · 4', '0,24 · 4'], 1)
@@ -367,31 +367,31 @@ t.choice('Hansı hasil 1-dən böyükdür? Toxunun.', ['0,12 · 8', '0,3 · 4', 
 t = T(216, 'Onluq kəsrlərin vurulması',
       'Onluq kəsrləri vurmaq üçün vergülə fikir vermədən vururuq, sonra hasildə sağdan hər iki vuruqda vergüldən sonra nə qədər rəqəm varsa, o qədər rəqəmi vergüllə ayırırıq: 1,5 · 0,4 = 0,60 = 0,6.',
       txt('1,5 · 0,4 = 0,60 = 0,6', 60, INK))
-for a_, b_ in [('0.3', '0.2'), ('1.5', '0.4'), ('2.5', '1.2'), ('0.05', '0.7'), ('3.2', '2.5'), ('1.1', '1.1')]:
+for a_, b_ in [('0.3', '0.2'), ('1.5', '0.6'), ('2.5', '1.2'), ('0.05', '0.7'), ('3.2', '2.5'), ('1.1', '1.1')]:
     dcalc(t, CAL, [dfmt(Dm(a_)), '·', dfmt(Dm(b_))], Dm(a_) * Dm(b_), size=62)
 dcalc(t, CAL, ['0,6²'], Dm('0.36'), size=66)
 danswer(t, 'Düzbucaqlının ölçüləri 4,5 m və 2,4 m-dir. Onun sahəsini tapın.', Dm('10.8'), vstack([rect_sides(6, 4, '4,5 m', '2,4 m', 30), DEC('S', '=', 'BOX2', 'm²', size=50)], 16))
-danswer(t, '1 litr süd 1,2 manatdır. 2,5 litr süd neçə manatdır?', Dm('3'), story(['🥛', '💰'], [BOX, 'manat']))
+danswer(t, '1 litr süd 1,2 manatdır. 2,5 litr süd neçə manatdır?', Dm('3'), story(['🥛', '💰'], [BOX, 'manat'], data=['1 l: 1,2 manat', '2,5 l: ?']))
 t.choice('Hansı hasil 0,12-yə bərabərdir? Toxunun.', ['0,4 · 0,3', '4 · 0,3', '0,4 · 3'], 0)
 
 # ============================================================ 217
 t = T(217, 'Onluq kəsrin natural ədədə bölünməsi',
       'Onluq kəsri natural ədədə bölmək üçün natural ədədlər kimi bölürük və tam hissənin bölünməsi qurtaran kimi qismətdə vergül qoyuruq: 8,4 : 4 = 2,1. Lazım olsa, bölünənin sağına sıfır yazırıq: 3 : 8 = 0,375.',
       vstack([txt('8,4 : 4 = 2,1', 60, INK), txt('3 : 8 = 0,375', 60, INK)], 16))
-for a_, b_ in [('8.4', 4), ('7.5', 3), ('0.96', 8), ('4.5', 6), ('3', 8), ('12.6', 14), ('0.35', 5)]:
+for a_, b_ in [('9.6', 4), ('7.5', 3), ('0.96', 8), ('4.5', 6), ('5', 8), ('12.6', 14), ('0.35', 5)]:
     dcalc(t, CAL, [dfmt(Dm(a_)), ':', str(b_)], Dm(a_) / b_, size=62)
-danswer(t, '5 kq kartof 9,5 manatdır. 1 kq kartof neçə manatdır?', Dm('1.9'), vstack([story(['🥔', '⚖️']), DEC('BOX2', 'manat', size=50)], 20))
-danswer(t, '7,2 m lenti 6 bərabər hissəyə böldülər. Hər hissənin uzunluğu nə qədərdir?', Dm('1.2'), vstack([story(['🎀', '✂️']), DEC('BOX2', 'm', size=50)], 20))
+danswer(t, '5 kq kartof 9,5 manatdır. 1 kq kartof neçə manatdır?', Dm('1.9'), vstack([story(['🥔', '⚖️'], data=['5 kq: 9,5 manat', '1 kq: ?']), DEC('BOX2', 'manat', size=50)], 20))
+danswer(t, '7,2 m lenti 6 bərabər hissəyə böldülər. Hər hissənin uzunluğu nə qədərdir?', Dm('1.2'), vstack([story(['🎀', '✂️'], data=['Lent: 7,2 m', '6 bərabər hissə']), DEC('BOX2', 'm', size=50)], 20))
 dcalc(t, 'İfadənin qiymətini tapın.', ['(2,4 + 3,3 + 3,6) : 3'], Dm('3.1'), size=52)
 
 # ============================================================ 218
 t = T(218, 'Ədədin onluq kəsrə bölünməsi',
       'Ədədi onluq kəsrə bölmək üçün bölünəndə və böləndə vergülü bölənin vergüldən sonrakı rəqəmlərinin sayı qədər sağa keçiririk və natural ədədə bölürük: 4,8 : 0,6 = 48 : 6 = 8.',
       txt('4,8 : 0,6 = 48 : 6 = 8', 60, INK))
-for a_, b_ in [('6', '0.2'), ('4.8', '0.6'), ('0.56', '0.7'), ('1.44', '1.2'), ('3', '0.25'), ('0.09', '0.03'), ('10.5', '1.5')]:
+for a_, b_ in [('6', '0.2'), ('5.6', '0.8'), ('0.56', '0.7'), ('1.44', '1.2'), ('3', '0.25'), ('0.09', '0.03'), ('10.5', '1.5')]:
     dcalc(t, CAL, [dfmt(Dm(a_)), ':', dfmt(Dm(b_))], Dm(a_) / Dm(b_), size=62)
-t.num('4,5 litr südü 0,25 litrlik stəkanlara tökdülər. Neçə stəkan doldu?', [18], story(['🥛', '🥤'], [BOX, 'stəkan']))
-danswer(t, '1,2 kq alma 2,16 manatdır. 1 kq alma neçə manatdır?', Dm('1.8'), vstack([story(['🍎', '💰']), DEC('BOX2', 'manat', size=50)], 20))
+t.num('4,5 litr südü 0,25 litrlik stəkanlara tökdülər. Neçə stəkan doldu?', [18], story(['🥛', '🥤'], [BOX, 'stəkan'], data=['Süd: 4,5 l', '1 stəkan: 0,25 l']))
+danswer(t, '1,2 kq alma 2,16 manatdır. 1 kq alma neçə manatdır?', Dm('1.8'), vstack([story(['🍎', '💰'], data=['1,2 kq: 2,16 manat', '1 kq: ?']), DEC('BOX2', 'manat', size=50)], 20))
 t.num('Boş xanaya uyğun ədədi yazın.', [7], DEC(BOX, '·', '0,4', '=', '2,8', size=62))
 
 # ============================================================ 219
@@ -399,14 +399,14 @@ t = T(219, 'Adi və onluq kəsrlər üzərində əməllər',
       'Adi və onluq kəsrlər bir ifadədə olarsa, onları eyni şəklə gətiririk: ya hamısını onluq kəsr, ya da hamısını adi kəsr şəklində yazırıq: 1/2 + 0,3 = 0,5 + 0,3 = 0,8.',
       FX((1, 2), '+', '0,3', '=', '0,5', '+', '0,3', '=', '0,8', size=52))
 ON = 'Hesablayın. Cavabı onluq kəsr və ya natural ədəd şəklində yazın.'
-danswer(t, ON, Dm('0.8'), FX((1, 2), '+', '0,3', '=', BOX, ',', BOX, size=60))
+danswer(t, ON, Dm('0.9'), FX((1, 2), '+', '0,4', '=', BOX, ',', BOX, size=60))
 danswer(t, ON, Dm('0.5'), FX((3, 4), '−', '0,25', '=', BOX, ',', BOX, size=60))
 danswer(t, ON, Dm('0.5'), FX('0,6', '·', (5, 6), '=', BOX, ',', BOX, size=60))
 danswer(t, ON, Dm('10'), FX('2,5', ':', (1, 4), '=', BOX, size=60))
 danswer(t, ON, Dm('3.5'), FX((1, 1, 5), '+', '2,3', '=', BOX, ',', BOX, size=60))
 danswer(t, ON, Dm('7'), FX('(0,4', '+', (3, 5), ')', '·', 7, '=', BOX, size=56))
 danswer(t, ON, Dm('1'), FX('0,75', '·', (4, 3), '=', BOX, size=60))
-danswer(t, 'Ana 1/2 kq yağ və 0,75 kq pendir aldı. Ana cəmi neçə kiloqram məhsul aldı? Onluq kəsr şəklində yazın.', Dm('1.25'), vstack([story(['🧈', '🧀']), DEC('BOX2', 'kq', size=50)], 20))
+danswer(t, 'Ana 1/2 kq yağ və 0,75 kq pendir aldı. Ana cəmi neçə kiloqram məhsul aldı? Onluq kəsr şəklində yazın.', Dm('1.25'), vstack([story(['🧈', '🧀'], data=['yağ: 1/2 kq', 'pendir: 0,75 kq']), DEC('BOX2', 'kq', size=50)], 20))
 danswer(t, ON, Dm('3'), FX('(3,6', '−', (1, 1, 2), ')', ':', '0,7', '=', BOX, size=52))
 t.choice('Hansı kəsr 0,2-yə bərabərdir? Toxunun.', ['1/5', '2/100', '1/2'], 0)
 
@@ -414,10 +414,10 @@ t.choice('Hansı kəsr 0,2-yə bərabərdir? Toxunun.', ['1/5', '2/100', '1/2'],
 t = T(221, 'Ədədin faizi',
       'Ədədin faizini tapmaq üçün faizi onluq kəsr şəklində yazıb ədədi ona vururuq: 200-ün 15%-i 200 · 0,15 = 30. Ədədi 100-ə bölüb faizin sayına vurmaq da olar: 200 : 100 · 15 = 30.',
       vstack([txt('200 · 0,15 = 30', 60, INK), txt('200 : 100 · 15 = 30', 52, GREY)], 16))
-for n_, p_ in [(200, 15), (80, 25), (60, 10), (350, 4), (45, 20), (1200, 75)]:
+for n_, p_ in [(300, 15), (80, 25), (60, 10), (350, 4), (45, 20), (1200, 75)]:
     t.num('%s ədədinin %d%%-ni tapın.' % (f(n_), p_), [n_ * p_ // 100], hstack([txt('%d%%' % p_, 64, INK), txt('·', 64, BLUE), txt(f(n_), 64, INK), txt('=', 64, BLUE), box(150, 86)], 14))
-t.num('Sinifdə 25 şagird var. Onların 40%-i oğlandır. Sinifdə neçə oğlan var?', [10], story(['🧑‍🏫', '👦'], [BOX, 'oğlan']))
-t.num('Velosipedin qiyməti 80 manatdır. Ona 15% endirim edildi. Endirim neçə manatdır?', [12], story(['🚲', '🏷️'], [BOX, 'manat']))
+t.num('Sinifdə 25 şagird var. Onların 40%-i oğlandır. Sinifdə neçə oğlan var?', [10], story(['🧑‍🏫', '👦'], [BOX, 'oğlan'], data=['25 şagird', 'oğlanlar: 40%']))
+t.num('Velosipedin qiyməti 80 manatdır. Ona 15% endirim edildi. Endirim neçə manatdır?', [12], story(['🚲', '🏷️'], [BOX, 'manat'], data=['Qiymət: 80 manat', 'Endirim: 15%']))
 t.choice('Hansı daha böyükdür? Toxunun.', ['50-nin 50%-i', '80-in 25%-i', '200-ün 10%-i'], 0)
 danswer(t, '9 ədədinin 50%-ni tapın.', Dm('4.5'), DEC('50%', '·', '9', '=', 'BOX2', size=64))
 
@@ -427,20 +427,20 @@ t = T(222, 'Faizinə görə ədədin tapılması',
       vstack([txt('12 : 0,25 = 48', 60, INK), txt('12 : 25 · 100 = 48', 52, GREY)], 16))
 for p_, v in [(10, 7), (25, 12), (20, 9), (50, 34), (75, 30), (4, 2)]:
     t.num('%d%%-i %d olan ədədi tapın.' % (p_, v), [v * 100 // p_], vstack([txt('%d%% → %d' % (p_, v), 64, INK), FX('100%', '→', BOX, size=64)], 16))
-t.num('Kitabın 30%-i 60 səhifədir. Kitab neçə səhifədir?', [200], story(['📖'], [BOX, 'səhifə']))
-t.num('Elxan pulunun 40%-ni xərclədi. Bu, 8 manatdır. Elxanın nə qədər pulu var idi?', [20], story(['👦', '💵'], [BOX, 'manat']))
-t.num('Yolun 15%-i 45 km-dir. Bütün yolun uzunluğunu tapın.', [300], story(['🛣️'], [BOX, 'km']))
+t.num('Kitabın 30%-i 60 səhifədir. Kitab neçə səhifədir?', [200], story(['📖'], [BOX, 'səhifə'], data=['kitabın 30%-i = 60 səhifə']))
+t.num('Elxan pulunun 40%-ni xərclədi. Bu, 8 manatdır. Elxanın nə qədər pulu var idi?', [20], story(['👦', '💵'], [BOX, 'manat'], data=['pulun 40%-i = 8 manat']))
+t.num('Yolun 15%-i 45 km-dir. Bütün yolun uzunluğunu tapın.', [300], story(['🛣️'], [BOX, 'km'], data=['yolun 15%-i = 45 km']))
 t.choice('Hansı ədədin 10%-i 5-dir? Toxunun.', ['15', '50', '500'], 1)
 
 # ============================================================ 223
 t = T(223, 'Kəmiyyətin faizlə artırılması və azaldılması',
       'Ədədi 10% artırmaq üçün onun 110%-ni tapırıq: 80 · 1,1 = 88. Ədədi 25% azaltmaq üçün onun 75%-ni tapırıq: 200 · 0,75 = 150.',
       vstack([txt('80 + 10% = 88', 60, INK), txt('200 − 25% = 150', 60, INK)], 16))
-for n_, op, p_ in [(80, '+', 10), (200, '−', 25), (50, '+', 20), (120, '−', 30), (1000, '+', 5)]:
+for n_, op, p_ in [(90, '+', 10), (160, '−', 25), (50, '+', 20), (120, '−', 30), (1000, '+', 5)]:
     v = n_ * (100 + p_) // 100 if op == '+' else n_ * (100 - p_) // 100
     t.num('%s ədədini %d%% %s.' % (f(n_), p_, 'artırın' if op == '+' else 'azaldın'), [v], hstack([txt(f(n_), 64, INK), txt(op + ' %d%%' % p_, 64, BLUE), txt('=', 64, BLUE), box(170, 86)], 14))
-t.num('Köynəyin qiyməti 40 manat idi. Qiyməti 15% endirildi. Köynəyin yeni qiyməti nə qədərdir?', [34], story(['👕', '🏷️'], [BOX, 'manat']))
-t.num('Bağda 60 ağac var idi. Ağacların sayı 20% artdı. Bağda neçə ağac oldu?', [72], story(['🌳'], [BOX, 'ağac']))
+t.num('Köynəyin qiyməti 40 manat idi. Qiyməti 15% endirildi. Köynəyin yeni qiyməti nə qədərdir?', [34], story(['👕', '🏷️'], [BOX, 'manat'], data=['Qiymət: 40 manat', 'Endirim: 15%']))
+t.num('Bağda 60 ağac var idi. Ağacların sayı 20% artdı. Bağda neçə ağac oldu?', [72], story(['🌳'], [BOX, 'ağac'], data=['60 ağac', 'artım: 20%']))
 pct_num(t, 'Qiymət 100 manatdan 120 manata qalxdı. Qiymət neçə faiz artdı?', 20, vstack([story(['📈'], ['100', '→', '120']), hstack([box(110, 80), txt('%', 60, INK)], 8)], 18))
 pct_num(t, 'Qiymət 80 manatdan 60 manata endi. Qiymət neçə faiz azaldı?', 25, vstack([story(['📉'], ['80', '→', '60']), hstack([box(110, 80), txt('%', 60, INK)], 8)], 18))
 t.choice('Hansı endirim daha çoxdur? Toxunun.', ['60 manatın 10%-i', '40 manatın 20%-i', '100 manatın 5%-i'], 1)
