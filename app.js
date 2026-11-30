@@ -34,6 +34,7 @@ function home(){
   let doneN=0;for(let n=BOOK.first;n<=BOOK.last;n++)if(isDone(n))doneN++;
   app.append(brand(totalStars(),[doneN,BOOK.last-BOOK.first+1]));
   if(SAGIRD&&SAGIRD.name)app.append(h('div',{class:'card hello'},'👋 Salam, '+SAGIRD.name+'!'));
+  if(ADMIN)app.append(adminTopics());
   app.append(levelCard());
   const s=lvStart(),nx=nextNew();
   SECTIONS.forEach(([name,a,b],si)=>{
@@ -53,6 +54,20 @@ function home(){
   OTHERS.forEach(o=>app.append(otherCard(o)));
   app.append(h('footer',{},BOOK.footer));
   requestAnimationFrame(fitTitles);
+}
+/* ---------- admin: bütün mövzular (1–289) kiçik düymələrlə ----------
+   Yalnız admin rejimində görünür. Bu kitabın mövzuları elə bu səhifədə açılır (#tN),
+   başqa kitabın mövzusu o kitabın səhifəsində açılır. Admin rejimi bütün səhifələrdə yadda qalır. */
+const ALL_BOOKS=[['1-1',1,28],['1-2',29,49],['2-1',50,69],['2-2',70,91],['3-1',92,116],['3-2',117,142],['4-1',143,170],['4-2',171,190],['5-1',191,223],['5-2',224,243],['6-1',244,266],['6-2',267,289]];
+function bookHref(id){const root=BOOK.id==='1-1'?'':'../';return id===BOOK.id?'':root+(id==='1-1'?'':id+'/')}
+function adminTopics(){
+  const d=h('details',{class:'card admintopics',open:true},h('summary',{},'🔑 Bütün mövzular (1–289)'));
+  ALL_BOOKS.forEach(([id,a,b])=>{
+    const g=h('div',{class:'atgrid'});
+    for(let n=a;n<=b;n++){const here=id===BOOK.id,t=here?TP(n):null;
+      g.append(h('a',{class:'atn'+(here&&isDone(n)?' done':''),href:bookHref(id)+'#t'+n,title:t?t.title:id+' · Mövzu '+n,'aria-label':'Mövzu '+n+(t?': '+t.title:'')},String(n)))}
+    d.append(h('div',{class:'atbook bk-'+id+(id===BOOK.id?' cur':'')},h('a',{class:'atlab',href:bookHref(id)||'#'},id),g))});
+  return d;
 }
 /* kartdakı uzun söz kartdan çıxmasın: sığana qədər şrifti kiçildirik (sözü bölmürük) */
 function fitTitles(){document.querySelectorAll('.tcard b').forEach(b=>{b.style.fontSize='';let f=parseFloat(getComputedStyle(b).fontSize);while(b.scrollWidth>b.clientWidth+1&&f>12){f-=1;b.style.fontSize=f+'px'}})}

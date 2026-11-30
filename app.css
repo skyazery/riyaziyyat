@@ -164,3 +164,14 @@ footer{font-size:12.5px;color:var(--muted);text-align:center;padding:10px}
   .fb.cele b{color:var(--good)}
   .fb.cele .plus{background:var(--card)}
 }
+
+/* admin: bütün mövzular – kiçik nömrə düymələri (yalnız müəllim üçün) */
+.admintopics{display:flex;flex-direction:column;gap:10px;padding:14px 16px}
+.admintopics summary{font-weight:900;font-size:17px;cursor:pointer;color:var(--ink)}
+.atbook{display:flex;flex-direction:column;gap:6px;padding-top:8px;border-top:1px solid var(--edge)}
+.atlab{align-self:flex-start;font-weight:900;font-size:14px;color:#fff;background:var(--bkink);border-radius:999px;padding:2px 10px;text-decoration:none}
+.atgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(36px,1fr));gap:5px}
+.atn{display:flex;align-items:center;justify-content:center;height:32px;border-radius:9px;border:2px solid color-mix(in srgb,var(--bkink) 45%,var(--edge));color:var(--bkink);background:var(--card);font-weight:800;font-size:13px;text-decoration:none;font-variant-numeric:tabular-nums}
+.atn:hover,.atn:focus-visible{background:color-mix(in srgb,var(--bkink) 12%,var(--card))}
+.atbook.cur .atn{border-color:var(--bkink)}
+.atn.done{background:var(--bkink);color:#fff;border-color:var(--bkink)}
