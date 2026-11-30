@@ -13,78 +13,131 @@
 <link rel="stylesheet" href="base.css">
 <script src="sagird.js"></script>
 <style>
-.wrap{padding-bottom:48px}
-.intro{display:flex;gap:14px;align-items:flex-start}
-.intro .fox{width:64px;height:64px;font-size:36px;flex:none}
-.intro h1{font-size:clamp(24px,6.5vw,32px);font-weight:900;margin-bottom:6px}
+/* Qeydiyyat: bir sütun, 3 addım (şagird → valideyn → razılıq). Saytın rəngləri və Nunito şrifti. */
+.wrap{gap:16px;padding-bottom:56px}
 [hidden]{display:none!important}
-.stack{display:flex;flex-direction:column;gap:16px}
-.stack h2{font-size:19px;font-weight:900}
-.field input,.field select{font:inherit;font-size:19px;font-weight:800;padding:12px 14px;border-radius:16px;border:2px solid var(--edge);background:var(--card);color:var(--ink);width:100%;box-sizing:border-box;min-height:54px}
-.field select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:34px}
-.field .hint{font-size:13.5px;color:var(--muted);font-weight:700}
-.row3{display:grid;grid-template-columns:minmax(92px,1fr) 1.6fr minmax(100px,1.2fr);gap:8px}
-.row3 select{padding-left:12px;padding-right:30px}
+
+/* başlıq */
+.hero{position:relative;overflow:hidden;border:0;color:#fff;padding:20px 20px 22px;
+  background:linear-gradient(140deg,#5145E6 0%,#6E5BFF 55%,#8F7BFF 100%);box-shadow:0 6px 0 #3A30B8,var(--shadow);display:flex;flex-direction:column;gap:14px}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:200px;height:200px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero .top{display:flex;align-items:center;gap:10px;position:relative;z-index:1}
+.hero .logo{width:40px;height:40px;font-size:22px;border-radius:12px;box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.hero .top b{font-size:16px;font-weight:900;display:block;line-height:1.1}
+.hero .top span{font-size:12.5px;font-weight:800;opacity:.85}
+.hero h1{font-size:clamp(23px,6.4vw,30px);font-weight:900;line-height:1.15;position:relative;z-index:1}
+.hero p{font-size:15.5px;font-weight:700;opacity:.92;position:relative;z-index:1;max-width:46ch}
+.hero .chips{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.hero .chips span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:800}
+
+/* addım kartları */
+.step{display:flex;flex-direction:column;gap:18px}
+.step-h{display:flex;align-items:center;gap:12px}
+.step-h .n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--primary-soft);color:var(--primary);display:grid;place-items:center;font-weight:900;font-size:17px}
+.step-h h2{font-size:20px;font-weight:900}
+.step-h small{display:block;font-size:13.5px;font-weight:700;color:var(--muted);margin-top:2px}
+
+/* xanalar */
+.field{display:flex;flex-direction:column;gap:7px}
+.field>label,.field>.lab{font-size:15px;font-weight:800;color:var(--ink)}
+.field input,.field select{font:inherit;font-size:18px;font-weight:800;padding:12px 14px;border-radius:14px;border:2px solid var(--edge);background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box;min-height:54px;transition:border-color .15s,box-shadow .15s,background-color .15s}
+.field input::placeholder{color:var(--muted);opacity:.6;font-weight:700}
+.field input:focus,.field select:focus{outline:none;border-color:var(--primary);background:var(--card);box-shadow:0 0 0 4px color-mix(in srgb,var(--primary) 18%,transparent)}
+.field select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 20px) 52%,calc(100% - 14px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:34px}
+.field .hint{font-size:13.5px;color:var(--muted);font-weight:700;display:flex;gap:6px;align-items:flex-start}
+.two{display:grid;grid-template-columns:1fr;gap:18px}
+@media (min-width:520px){.two{grid-template-columns:1fr 1fr;gap:14px}}
+.row3{display:grid;grid-template-columns:1fr 1.35fr 1.1fr;gap:8px}
+.row3 select{padding-left:12px;padding-right:26px;font-size:16.5px;background-position:calc(100% - 17px) 52%,calc(100% - 11px) 52%}
 .phone{display:flex;align-items:stretch;gap:8px}
-.phone span{display:grid;place-items:center;padding:0 14px;border-radius:16px;background:var(--bg2);border:2px solid var(--edge);font-weight:900;font-size:19px}
+.phone>span{display:flex;align-items:center;gap:6px;padding:0 12px;border-radius:14px;background:var(--bg2);border:2px solid var(--edge);font-weight:900;font-size:17px;white-space:nowrap}
+
+/* sinif */
 .grades{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+@media (min-width:520px){.grades{grid-template-columns:repeat(6,1fr)}}
 .grades input{position:absolute;opacity:0;pointer-events:none}
-.grades label{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 6px;border-radius:18px;border:2px solid var(--edge);background:var(--card);cursor:pointer;font-weight:900;text-align:center}
-.grades label b{font-size:28px;line-height:1}
-.grades label small{font-size:13px;color:var(--muted);font-weight:800}
-.grades input:checked+label{border-color:var(--primary);background:var(--primary-soft);box-shadow:0 0 0 2px var(--primary) inset}
+.grades label{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border-radius:16px;border:2px solid var(--edge);background:var(--bg);cursor:pointer;font-weight:900;text-align:center;transition:background-color .15s,border-color .15s,transform .1s}
+.grades label b{font-size:26px;line-height:1}
+.grades label small{font-size:12.5px;color:var(--muted);font-weight:800}
+.grades input:checked+label{border-color:var(--primary);background:var(--primary);color:var(--primary-ink);box-shadow:0 4px 0 color-mix(in srgb,var(--primary) 70%,#000)}
+.grades input:checked+label small{color:var(--primary-ink);opacity:.85}
 .grades input:focus-visible+label{outline:3px solid var(--primary);outline-offset:2px}
-.info{background:var(--bg2);border:1px solid var(--edge);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;font-size:15.5px}
-.info p{margin:0}
-.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:18px;border:2px solid var(--edge);background:var(--card);cursor:pointer;font-size:15.5px;font-weight:700}
-.chk input{width:24px;height:24px;flex:none;margin:1px 0 0;accent-color:var(--primary)}
-.chk .tg{display:inline-block;font-size:12px;font-weight:900;border-radius:999px;padding:2px 8px;margin-right:6px;vertical-align:1px}
+
+/* məlumat */
+.info{list-style:none;margin:0;padding:4px 0;display:flex;flex-direction:column;gap:0;background:var(--bg2);border:1px solid var(--edge);border-radius:18px}
+.info li{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;font-size:15px;font-weight:700;line-height:1.45}
+.info li+li{border-top:1px solid var(--edge-soft)}
+.info .ic{flex:none;width:30px;height:30px;border-radius:10px;background:var(--card);display:grid;place-items:center;font-size:16px}
+.info b.tel{user-select:all;-webkit-user-select:all;font-variant-numeric:tabular-nums}
+
+/* razılıq */
+.chks{gap:10px}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;border:2px solid var(--edge);background:var(--bg);cursor:pointer;font-size:15px;font-weight:700;line-height:1.45;transition:background-color .15s,border-color .15s}
+.chk input[type=checkbox]{appearance:none;-webkit-appearance:none;flex:none;width:26px;height:26px;min-height:0;padding:0;box-shadow:none;margin:0;border-radius:8px;border:2px solid var(--edge);background:var(--card);display:grid;place-items:center;cursor:pointer;transition:background-color .15s,border-color .15s}
+.chk input::after{content:"";width:7px;height:13px;border:solid var(--primary-ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px);opacity:0}
+.chk input[type=checkbox]:checked{background:var(--primary);border-color:var(--primary)}
+.chk input:checked::after{opacity:1}
+.chk input[type=checkbox]:focus-visible{outline:3px solid var(--primary);outline-offset:2px}
+.chk:has(input:checked){border-color:var(--primary);background:var(--primary-soft)}
+.chk .tg{display:inline-block;font-size:11.5px;font-weight:900;border-radius:999px;padding:2px 8px;margin:0 6px 4px 0;vertical-align:1px;letter-spacing:.02em}
 .chk .tg.m{background:var(--warn-soft);color:var(--warn)}
 .chk .tg.o{background:var(--good-soft);color:var(--good)}
+
+/* səhvlər */
 .err{color:var(--bad);font-size:14px;font-weight:800;display:none}
 .bad .err{display:block}
-.bad input,.bad select,.bad .phone span{border-color:var(--bad)}
-.bad.chks .chk{border-color:var(--bad)}
-.bad.chks .chk:last-of-type{border-color:var(--edge)}
+.bad input,.bad select,.bad .phone>span{border-color:var(--bad)}
+.bad.chks .chk:not(:last-of-type):not(:has(input:checked)){border-color:var(--bad)}
 .bad .grades label{border-color:var(--bad)}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .msg{border-radius:16px;padding:12px 14px;font-weight:800;display:none}
 .msg.show{display:block}
 .msg.e{background:color-mix(in srgb,var(--bad) 12%,var(--card));color:var(--bad)}
-.done{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:30px 18px}
+
+/* göndər */
+.send{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.send .big{font-size:21px;padding:18px}
+.send .big:disabled{opacity:.7}
+.send p{text-align:center;font-size:13.5px;font-weight:700;color:var(--muted)}
+
+/* təşəkkür */
+.done{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:34px 20px}
+.done .badge{position:relative}
 .done .fox{width:96px;height:96px;font-size:52px}
+.done .badge i{position:absolute;right:-8px;bottom:-8px;width:38px;height:38px;border-radius:50%;background:var(--good);color:#fff;display:grid;place-items:center;font-style:normal;font-weight:900;font-size:20px;border:3px solid var(--card)}
 .done h1{font-size:28px;font-weight:900}
-@media (max-width:380px){.row3{grid-template-columns:1fr 1fr}.row3 .y{grid-column:1/-1}}
+.done p{max-width:36ch;font-weight:700;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+@media (max-width:360px){.row3{grid-template-columns:1fr 1fr}.row3 .y{grid-column:1/-1}}
 </style>
 </head>
 <body>
 <div class="wrap" id="app">
 
-<div class="card hdr"><div class="logo">🦊</div><div class="brand"><b>Riyaziyyat Dostu</b><span>1–6-cı sinif · şəkilli və səsli riyaziyyat</span></div></div>
+<form id="f" class="wrap-in" novalidate style="display:flex;flex-direction:column;gap:16px">
+  <header class="card hero">
+    <div class="top"><div class="logo" aria-hidden="true">🦊</div><div><b>Riyaziyyat Dostu</b><span>1–6-cı sinif · şəkilli və səsli riyaziyyat</span></div></div>
+    <h1>Şəxsi məlumatların istifadəsinə razılıq forması</h1>
+    <p>Riyaziyyat Dostu proqramına qeydiyyat üçün aşağıdakı məlumatları doldurun.</p>
+    <div class="chips"><span>3 addım</span><span>⏱ təxminən 2 dəqiqə</span></div>
+  </header>
 
-<form id="f" class="stack" novalidate>
-  <div class="card intro">
-    <div class="fox" aria-hidden="true">🦊</div>
-    <div>
-      <h1>Şəxsi məlumatların istifadəsinə razılıq forması</h1>
-      <p>Riyaziyyat Dostu proqramına qeydiyyat üçün aşağıdakı məlumatları doldurun.</p>
-    </div>
-  </div>
-
-  <div class="card stack">
-    <h2>Şagird</h2>
-    <div class="field" data-f="ad">
-      <label for="ad">Şagirdin adı</label>
-      <input id="ad" name="ad" autocomplete="off" maxlength="40" required>
-      <p class="err">Zəhmət olmasa, bu xananı doldurun.</p>
-    </div>
-    <div class="field" data-f="soyad">
-      <label for="soyad">Şagirdin soyadı</label>
-      <input id="soyad" name="soyad" autocomplete="off" maxlength="40" required>
-      <p class="err">Zəhmət olmasa, bu xananı doldurun.</p>
+  <section class="card step" aria-labelledby="h1s">
+    <div class="step-h"><span class="n" aria-hidden="true">1</span><div><h2 id="h1s">Şagird</h2></div></div>
+    <div class="two">
+      <div class="field" data-f="ad">
+        <label for="ad">Şagirdin adı</label>
+        <input id="ad" name="ad" autocomplete="off" maxlength="40" required>
+        <p class="err">Zəhmət olmasa, bu xananı doldurun.</p>
+      </div>
+      <div class="field" data-f="soyad">
+        <label for="soyad">Şagirdin soyadı</label>
+        <input id="soyad" name="soyad" autocomplete="off" maxlength="40" required>
+        <p class="err">Zəhmət olmasa, bu xananı doldurun.</p>
+      </div>
     </div>
     <div class="field" data-f="dogum">
-      <label id="dl">Şagirdin doğum tarixi</label>
+      <span class="lab" id="dl">Şagirdin doğum tarixi</span>
       <div class="row3" role="group" aria-labelledby="dl">
         <select id="dg" aria-label="Gün"><option value="">Gün</option></select>
         <select id="da" aria-label="Ay"><option value="">Ay</option></select>
@@ -93,7 +146,7 @@
       <p class="err">Doğum tarixini seçin.</p>
     </div>
     <div class="field" data-f="sinif">
-      <label id="sl">Sinfi</label>
+      <span class="lab" id="sl">Sinfi</span>
       <div class="grades" role="radiogroup" aria-labelledby="sl">
         <input type="radio" name="sinif" id="s1" value="1"><label for="s1"><b>1</b><small>1-ci sinif</small></label>
         <input type="radio" name="sinif" id="s2" value="2"><label for="s2"><b>2</b><small>2-ci sinif</small></label>
@@ -104,10 +157,10 @@
       </div>
       <p class="err">Sinfi seçin.</p>
     </div>
-  </div>
+  </section>
 
-  <div class="card stack">
-    <h2>Valideyn</h2>
+  <section class="card step" aria-labelledby="h2s">
+    <div class="step-h"><span class="n" aria-hidden="true">2</span><div><h2 id="h2s">Valideyn</h2></div></div>
     <div class="field" data-f="valideyn">
       <label for="valideyn">Valideynin adı və soyadı</label>
       <input id="valideyn" name="valideyn" autocomplete="name" maxlength="80" required>
@@ -115,20 +168,20 @@
     </div>
     <div class="field" data-f="telefon">
       <label for="telefon">Valideynin telefon nömrəsi (WhatsApp)</label>
-      <div class="phone"><span>+995</span><input id="telefon" name="telefon" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="555 12 34 56" maxlength="14" required></div>
-      <p class="hint">Bu nömrəyə WhatsApp vasitəsilə şəxsi link və hesabat göndəriləcək.</p>
+      <div class="phone"><span><span aria-hidden="true">🇬🇪</span>+995</span><input id="telefon" name="telefon" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="555 12 34 56" maxlength="14" required></div>
+      <p class="hint"><span aria-hidden="true">💬</span><span>Bu nömrəyə WhatsApp vasitəsilə şəxsi link və hesabat göndəriləcək.</span></p>
       <p class="err">Nömrəni 9 rəqəmlə yazın (məsələn, 555 12 34 56).</p>
     </div>
-  </div>
+  </section>
 
-  <div class="card stack">
-    <h2>Məlumatların istifadəsi haqqında</h2>
-    <div class="info">
-      <p>Bu məlumatlar yalnız şagirdin təhsilini izləmək, gündəlik tapşırıqları göndərmək və nəticələr barədə valideynə hesabat vermək üçün istifadə olunur.</p>
-      <p>Məlumatlar üçüncü şəxslərə verilmir. Xidmət bitdikdən sonra 6 ay saxlanılır və sonra silinir.</p>
-      <p>İstədiyiniz vaxt məlumatların silinməsini tələb edə və ya razılığınızı geri götürə bilərsiniz – bunun üçün WhatsApp-a yazmağınız kifayətdir.</p>
-      <p id="elaqe" hidden>Əlaqə: <b id="nomre"></b></p>
-    </div>
+  <section class="card step" aria-labelledby="h3s">
+    <div class="step-h"><span class="n" aria-hidden="true">3</span><div><h2 id="h3s">Məlumatların istifadəsi haqqında</h2></div></div>
+    <ul class="info">
+      <li><span class="ic" aria-hidden="true">🎯</span><span>Bu məlumatlar yalnız şagirdin təhsilini izləmək, gündəlik tapşırıqları göndərmək və nəticələr barədə valideynə hesabat vermək üçün istifadə olunur.</span></li>
+      <li><span class="ic" aria-hidden="true">🔒</span><span>Məlumatlar üçüncü şəxslərə verilmir. Xidmət bitdikdən sonra 6 ay saxlanılır və sonra silinir.</span></li>
+      <li><span class="ic" aria-hidden="true">✋</span><span>İstədiyiniz vaxt məlumatların silinməsini tələb edə və ya razılığınızı geri götürə bilərsiniz – bunun üçün WhatsApp-a yazmağınız kifayətdir.</span></li>
+      <li id="elaqe" hidden><span class="ic" aria-hidden="true">📞</span><span>Əlaqə: <b class="tel" id="nomre"></b></span></li>
+    </ul>
     <div class="field chks" data-f="razi">
       <label class="chk"><input type="checkbox" id="c0"><span><span class="tg m">Mütləq</span>Mən bu şagirdin valideyniyəm və ya qanuni nümayəndəsiyəm.</span></label>
       <label class="chk"><input type="checkbox" id="c1"><span><span class="tg m">Mütləq</span>Yuxarıdakı məlumatların şagirdin təhsilinin izlənməsi, tapşırıqların göndərilməsi və hesabat üçün istifadə olunmasına razıyam.</span></label>
@@ -136,15 +189,17 @@
       <label class="chk"><input type="checkbox" id="c3"><span><span class="tg o">İstəyə görə</span>Övladımın adı göstərilmədən, onun nəticələrindəki irəliləyişin reklam məqsədilə istifadə olunmasına razıyam.</span></label>
       <p class="err">Davam etmək üçün «Mütləq» olan üç xananı qeyd edin.</p>
     </div>
-  </div>
+  </section>
 
   <div class="hp" aria-hidden="true"><label>Sayt <input id="hp" tabindex="-1" autocomplete="off"></label></div>
   <p class="msg e" id="msg" role="alert"></p>
-  <button class="big" id="go" type="submit">Göndər</button>
+  <div class="send">
+    <button class="big" id="go" type="submit">Göndərin</button>
+  </div>
 </form>
 
 <div class="card done" id="ok" hidden>
-  <div class="fox" aria-hidden="true">🦊</div>
+  <div class="badge" aria-hidden="true"><div class="fox">🦊</div><i>✓</i></div>
   <h1>Təşəkkür edirik!</h1>
   <p>Qeydiyyatınız qəbul olundu. Tezliklə WhatsApp vasitəsilə sizinlə əlaqə saxlayacağıq.</p>
 </div>
@@ -218,7 +273,7 @@
     } catch (err) {
       $('msg').textContent = 'Göndərmək alınmadı. İnterneti yoxlayıb yenidən cəhd edin. Problem davam edərsə, bizə WhatsApp-a yazın.';
       $('msg').classList.add('show');
-      busy = false; $('go').disabled = false; $('go').textContent = 'Göndər';
+      busy = false; $('go').disabled = false; $('go').textContent = 'Göndərin';
     }
   });
 })();
