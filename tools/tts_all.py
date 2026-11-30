@@ -8,7 +8,7 @@ Run: python3 tools/tts_all.py [--praise]   (ffmpeg: PATH-da və ya imageio-ffmpe
 import asyncio, base64, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 import edge_tts
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from speak import speakable, km_word  # 4-cü sinif: riyazi işarələr sözlə oxunur
+from speak import speakable, vahid_word  # 4-cü sinif: riyazi işarələr sözlə oxunur
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOKS = ['.', '1-2', '2-1', '2-2', '3-1', '3-2', '4-1', '4-2', '5-1', '5-2', '6-1', '6-2']
@@ -84,7 +84,7 @@ async def main():
         for k, v in voice.items():
             out = os.path.join(ad, k + '.mp3')
             if not os.path.exists(out):
-                jobs.append(synth(sem, speakable(v) if b[:1] in '456' else km_word(v), out, k in concepts))
+                jobs.append(synth(sem, speakable(v) if b[:1] in '456' else vahid_word(v), out, k in concepts))
         plan.append((b, dd, ad, voice))
     if '--praise' in sys.argv:  # tərif səslərini yenidən yarat
         for k, v in PRAISE.items():
@@ -101,16 +101,17 @@ async def main():
         for i, item in enumerate(data['items']):
             a = item.get('audio') or ''
             if a.startswith('data:'):
-                if item.get('aid') == aid(item['ins']):
+                said = speakable(item['ins']) if b[:1] in '456' else vahid_word(item['ins'])
+                if item.get('aid') in (aid(said), aid(item['ins']) if said == item['ins'] else None):
                     continue  # səs bu mətnə uyğundur – yenidən yaratmağa ehtiyac yoxdur
                 out = os.path.join(tmp, 'test_%s_%d.mp3' % (b.replace('.', 'b11'), i))
-                jobs.append(synth(sem, speakable(item['ins']) if b[:1] in '456' else km_word(item['ins']), out))
+                jobs.append(synth(sem, speakable(item['ins']) if b[:1] in '456' else vahid_word(item['ins']), out))
                 tests.append((f, i, out))
             elif a:
                 k = aid(item['ins'])
                 out = os.path.join(ROOT, b, 'audio', k + '.mp3')
                 if not os.path.exists(out):
-                    jobs.append(synth(sem, speakable(item['ins']) if b[:1] in '456' else km_word(item['ins']), out))
+                    jobs.append(synth(sem, speakable(item['ins']) if b[:1] in '456' else vahid_word(item['ins']), out))
                 tests.append((f, i, k))
     print('işlər:', len(jobs))
     res = await asyncio.gather(*jobs)
@@ -129,7 +130,9 @@ async def main():
         for i, v in lst:
             if v.endswith('.mp3'):
                 data['items'][i]['audio'] = 'data:audio/mpeg;base64,' + base64.b64encode(open(v, 'rb').read()).decode()
-                data['items'][i]['aid'] = aid(data['items'][i]['ins'])  # hansı mətnin səsi olduğunu yadda saxla
+                ins = data['items'][i]['ins']
+                said = speakable(ins) if os.path.basename(os.path.dirname(f))[:1] in '456' else vahid_word(ins)
+                data['items'][i]['aid'] = aid(said)  # hansı (oxunan) mətnin səsi olduğunu yadda saxla
             else:
                 data['items'][i]['audio'] = v
                 test_ids.setdefault(os.path.dirname(f), set()).add(v)

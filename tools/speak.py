@@ -53,10 +53,24 @@ def front(suf):
     return suf.translate(str.maketrans('aıou', 'əiöü'))
 
 
-def km_word(s):
-    """«km» hərflə (ke-em) yox, «kilometr» kimi oxunsun: 340 km → 340 kilometr, km-dir → kilometrdir"""
+VAHID = {'mm': 'millimetr', 'sm': 'santimetr', 'dm': 'desimetr', 'm': 'metr', 'km': 'kilometr',
+         'kq': 'kiloqram', 'q': 'qram', 't': 'ton', 'l': 'litr', 'ml': 'millilitr', 'man': 'manat', 'qəp': 'qəpik'}
+
+
+def vahid_word(s):
+    """Ölçü vahidləri hərflə (es-em, ka-qe) yox, sözlə oxunsun: 5 sm → 5 santimetr, 3 kq-dır → 3 kiloqramdır.
+    Bir hərfli vahidlər (m, q, t, l) yalnız ədəddən sonra dəyişir – «S = v · t», «m = 40», «(q 1)» toxunulmur."""
+    w = lambda u, suf: VAHID[u] + (suf or '')
+    s = re.sub(r'\s*\((?:mm|sm|dm|m|km|kq|q|t|l|ml)\)', '', s)                     # «santimetrlə (sm)» → «santimetrlə»
     s = re.sub(r'\bkm/saat(\w*)', lambda m: 'kilometr saatda' + m.group(1), s)
-    return re.sub(r'\bkm\b(?:-(\w+))?', lambda m: 'kilometr' + (m.group(1) or ''), s)
+    s = re.sub(r'\b(kv\.|kub) (mm|sm|dm|m|km)\b(?:-(\w+))?',
+               lambda m: ('kvadrat ' if m.group(1) == 'kv.' else 'kub ') + w(m.group(2), m.group(3)), s)
+    s = re.sub(r'(?<=[\d)]) (mm|sm|dm|km|kq|ml|qəp|man|m|q|t|l)\b(?:-(\w+))?(?![²³/])',
+               lambda m: ' ' + w(m.group(1), m.group(2)), s)
+    return re.sub(r'\b(mm|sm|dm|km|kq|ml)\b(?:-(\w+))?(?![²³/])', lambda m: w(m.group(1), m.group(2)), s)
+
+
+km_word = vahid_word  # köhnə ad
 
 
 def speakable(t):
@@ -77,7 +91,7 @@ def speakable(t):
     s = re.sub(r'neçə km/saat(\w*)', lambda m: 'saatda neçə kilometr' + front(m.group(1)), s)
     s = re.sub(r'(\d+(?:,\d+)?)%(?:-(\w+))?', lambda m: m.group(1) + ' faiz' + front(re.sub(r'^[nsy](?=[aəıiouöüe])', '', m.group(2) or '')), s)  # 15%-i → 15 faizi
     s = re.sub(r'(\([^)]*\)|[\dx]+) km/saat(\w*)', lambda m: 'saatda %s kilometr' % m.group(1) + front(m.group(2)), s)
-    s = km_word(s)
+    s = vahid_word(s)
     s = re.sub(r'kv\. sm', 'kvadrat santimetr', s)
     s = re.sub(r'kv\. m\b', 'kvadrat metr', s)
     s = re.sub(r'\((\d+); (\d+)\)', r'\1 və \2', s)
@@ -97,5 +111,5 @@ def speakable(t):
 
 if __name__ == '__main__':
     for x in ['2/3 = 4/6, 9/12 = 3/4.', 'Lalə tortun 2/6 hissəsini yedi.', '1 2/7 = 1 + 2/7', '2,5 > 1,9; 3,45 < 3,48', 'Dəftər 0,80 manatdır.', '1,20 manat',
-              'Avtomobilin sürəti 60 km/saatdır.', 'neçə km/saatdır?', 'Bu ədəd 363 300 km-dir.', 'Avtobus 340 km yol getməlidir.', 'Velosipedçi 3 saat x km/saat, sonra 2 saat (x + 2) km/saat sürətlə getdi.', '1 km 780 m', '20 km²', '90°-dir, 60°-lik', 'A (3; 2) nöqtəsi', 'Dərs 08:30-da', 'Saat 3:00-da', '48 kv. sm', '(17 − 35 : 5) · 4 + 15 = 55', 'Dairələrə >, < və ya = yazın.']:
+              'Avtomobilin sürəti 60 km/saatdır.', 'neçə km/saatdır?', 'Bu ədəd 363 300 km-dir.', 'Avtobus 340 km yol getməlidir.', 'Velosipedçi 3 saat x km/saat, sonra 2 saat (x + 2) km/saat sürətlə getdi.', '1 km 780 m', '20 km²', 'Uzunluğu santimetrlə (sm) və metrlə (m) ölçürük. 100 sm = 1 m.', '1 kq 200 q = 1200 q', '3 kq-dır, 5 sm-dir, 6 m-lik', '2 man 60 qəp + 1 man 70 qəp', '1 t = 1000 kq', 'S = v · t, m = 40, 19 : 3 = 6 (q 1)', '4 kv. sm-dir, 60 kub sm, 1 kub dm', '2 l = 2 000 ml', '90°-dir, 60°-lik', 'A (3; 2) nöqtəsi', 'Dərs 08:30-da', 'Saat 3:00-da', '48 kv. sm', '(17 − 35 : 5) · 4 + 15 = 55', 'Dairələrə >, < və ya = yazın.']:
         print(x, '→', speakable(x))
