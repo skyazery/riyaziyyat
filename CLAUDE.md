@@ -18,7 +18,8 @@ and the full workflow. This file only adds what the skill does not cover.
 | Student data | Owner's Google Sheet (tabs: Şagirdlər, Qeydiyyat, Gündəlik, Hesabatlar, Ayarlar, per-book result/level tabs) | Read/write through the Google Sheets connector |
 | Web app URL | `API_URL` in `sagird.js` | Must not change |
 
-Sheet URL: _not recorded yet — ask the owner and write it here._
+Sheet URL: kept only on the owner's Mac in `CLAUDE.local.md` (gitignored). This repo is public, so
+never commit the sheet link or id.
 
 ## Working rules
 
