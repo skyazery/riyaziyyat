@@ -311,13 +311,13 @@ function lessonView(L){
     if(i>=L.scenes.length){mark(L.scenes.length);btnPause.hidden=true;LP.done=true;talking(false);return}
     cur=i;mark(i);const sc=L.scenes[i];
     if(!sc.keep)stage.replaceChildren();
-    const start=dur=>{sc.layers.forEach(l=>{LP.timers.push(setTimeout(()=>{const im=addLayer(l);if(l.out!=null)LP.timers.push(setTimeout(()=>{im.classList.add('gone');setTimeout(()=>im.remove(),400)},(l.out-l.at)*dur))},l.at*dur))})};
+    const start=dur=>{if(!LP)return;sc.layers.forEach(l=>{LP.timers.push(setTimeout(()=>{const im=addLayer(l);if(l.out!=null)LP.timers.push(setTimeout(()=>{im.classList.add('gone');setTimeout(()=>im.remove(),400)},(l.out-l.at)*dur))},l.at*dur))})};
     const u=audioUrl(sc.audio);
     if(!u){start(3000);LP.timers.push(setTimeout(()=>scene(i+1),3400));return}
     const a=new Audio(u);LP.audio=a;let begun=false;
-    const go2=()=>{if(begun)return;begun=true;start((isFinite(a.duration)&&a.duration>0?a.duration:3)*1000)};
+    const go2=()=>{if(begun||!LP||LP.audio!==a)return;begun=true;start((isFinite(a.duration)&&a.duration>0?a.duration:3)*1000)};
     a.onloadedmetadata=go2;a.onplay=()=>{talking(true);setTimeout(go2,150)};
-    a.onended=()=>{talking(false);LP.timers.push(setTimeout(()=>scene(i+1),450))};
+    a.onended=()=>{talking(false);if(LP&&LP.audio===a)LP.timers.push(setTimeout(()=>scene(i+1),450))};
     const pr=a.play();if(pr&&pr.catch)pr.catch(()=>{big.hidden=false;lessonStop()});
   }
   function run(){stop();lessonStop();LP={timers:[],stopped:false};big.hidden=true;btnPause.hidden=false;btnPause.textContent='⏸ Dayandırın';paused=false;stage.replaceChildren();scene(0)}
