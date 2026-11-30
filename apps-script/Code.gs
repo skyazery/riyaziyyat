@@ -448,6 +448,7 @@ function setupDaily_(ss) {
     dg.getRange(1, 1, 1, DAILY_HEADERS.length).setValues([DAILY_HEADERS]).setFontWeight('bold').setBackground('#E8F1FF');
     dg.setFrozenRows(1);
     dg.getRange('A:B').setNumberFormat('@');
+    dg.getRange('E:E').setNumberFormat('@'); // 책 칸 ('1-1'이 날짜로 바뀌지 않게)
   }
   return dg;
 }
@@ -467,7 +468,7 @@ function dailyRows_(code) {
 }
 
 function dailyRow_(r, i) {
-  return { row: i + 2, code: String(r[2]), d: fmtDay_(r[0]), t: String(r[1]), b: String(r[4]), n: Number(r[5]), name: String(r[6]),
+  return { row: i + 2, code: String(r[2]), d: fmtDay_(r[0]), t: String(r[1]), b: bookOf_(r[4]), n: Number(r[5]), name: String(r[6]),
     kind: String(r[9]), isNew: String(r[9]).indexOf('Yeni') === 0, start: String(r[9]).indexOf('Başladı') === 0,
     stars: Number(r[7]) || 0, total: Number(r[8]) || 0, second: Number(r[10]) || 0, shown: Number(r[11]) || 0,
     wrong: String(r[12] || ''), min: Number(r[14]) || 0, done: String(r[15] || '') };
@@ -492,12 +493,12 @@ function dailyInfoFrom_(rows) {
    · 선생님이 탭에서 줄을 지우거나 칸을 고치면 캐시를 버리고 다시 읽습니다 (줄 수 비교 + onEdit).
    · 기존 줄을 고쳐 쓰기 전에는 그 줄이 맞는지 한 번 더 확인합니다 (정렬해도 안전).
    · 탭의 데이터 자체는 예전과 똑같이 저장됩니다. */
-const DC_META = 'dg:meta', DC_TTL = 21600;
+const DC_META = 'dg:meta2', DC_TTL = 21600; // meta2: 책 칸 수정 뒤 예전 캐시를 버리려고 이름을 바꿈
 function dcache_() { try { return CacheService.getScriptCache(); } catch (e) { return null; } }
 // 캐시에 넣는 짧은 형태: [줄 번호, 날짜, 책, 주제, 종류(0 복습 · 1 새 주제 · 2 시작만)]
 function liteOf_(r, row) {
   const k = String(r[9]);
-  return [row, fmtDay_(r[0]), String(r[4]), Number(r[5]), k.indexOf('Yeni') === 0 ? 1 : k.indexOf('Başladı') === 0 ? 2 : 0];
+  return [row, fmtDay_(r[0]), bookOf_(r[4]), Number(r[5]), k.indexOf('Yeni') === 0 ? 1 : k.indexOf('Başladı') === 0 ? 2 : 0];
 }
 function liteObj_(a) { return { row: a[0], d: a[1], b: a[2], n: a[3], isNew: a[4] === 1, start: a[4] === 2 }; }
 
@@ -558,6 +559,19 @@ function fmtDay_(v) {
   return String(v || '').trim();
 }
 
+/* Gündəlik 탭의 「Kitab (책)」 칸 읽기.
+   예전에는 이 칸이 글자 형식이 아니어서, 시트가 '1-1'을 1월 1일, '3-2'를 3월 2일 같은 날짜로 바꿔 저장했습니다.
+   (화면에는 '1-1'로 보이지만 프로그램이 읽으면 날짜가 나와서, 복습이 새 주제로 잡히고 「Başladı」 줄이 남았습니다.)
+   날짜로 저장된 예전 기록도 다시 '1-1' 같은 책 이름으로 돌려 읽습니다. 새 기록은 글자로 저장됩니다. */
+let SHEET_TZ_ = null;
+function bookOf_(v) {
+  if (v instanceof Date) {
+    SHEET_TZ_ = SHEET_TZ_ || SpreadsheetApp.getActive().getSpreadsheetTimeZone() || TZ_LOCAL;
+    return Utilities.formatDate(v, SHEET_TZ_, 'M-d');
+  }
+  return String(v || '').trim();
+}
+
 function int_(v, lo, hi) { const n = parseInt(v, 10); return isNaN(n) ? lo : Math.max(lo, Math.min(hi, n)); }
 
 function dayOf_(body, now) {
@@ -606,7 +620,7 @@ function saveTopic_(body, bk) {
     // 고쳐 쓸 줄이 아직 그 「시작만」 줄인지 확인 (선생님이 탭을 정렬했거나 줄을 지웠을 수 있음)
     if (open) {
       const r = dg.getRange(open.row, 1, 1, 10).getValues()[0];
-      if (!(String(r[2]) === code && fmtDay_(r[0]) === day && String(r[4]) === bk.name && Number(r[5]) === n && String(r[9]).indexOf('Başladı') === 0)) {
+      if (!(String(r[2]) === code && fmtDay_(r[0]) === day && bookOf_(r[4]) === bk.name && Number(r[5]) === n && String(r[9]).indexOf('Başladı') === 0)) {
         dailyCacheClear_();
         L = dailyLite_(code, dg, true);
         pickOpen();
@@ -614,7 +628,7 @@ function saveTopic_(body, bk) {
     }
     const write = (kind, st, tot, ex) => {
       const row = open ? open.row : dg.getLastRow() + 1;
-      dg.getRange(row, 1, 1, 2).setNumberFormat('@');
+      dg.getRange(row, 1, 1, 5).setNumberFormat('@'); // 날짜·시각·코드·이름·책: 글자 그대로 ('1-1'이 날짜로 바뀌지 않게)
       dg.getRange(row, 1, 1, DAILY_HEADERS.length).setValues([[
         day, Utilities.formatDate(now, TZ_LOCAL, 'HH:mm'), code, found.name,
         bk.name, n, topicName_(bk, n), st, tot, kind].concat(ex)]);
