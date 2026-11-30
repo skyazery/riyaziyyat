@@ -52,7 +52,11 @@ function home(){
   app.append(h('p',{class:'sec-title'},'🏆 Sonda'),testCard());
   OTHERS.forEach(o=>app.append(otherCard(o)));
   app.append(h('footer',{},BOOK.footer));
+  requestAnimationFrame(fitTitles);
 }
+/* kartdakı uzun söz kartdan çıxmasın: sığana qədər şrifti kiçildirik (sözü bölmürük) */
+function fitTitles(){document.querySelectorAll('.tcard b').forEach(b=>{b.style.fontSize='';let f=parseFloat(getComputedStyle(b).fontSize);while(b.scrollWidth>b.clientWidth+1&&f>12){f-=1;b.style.fontSize=f+'px'}})}
+addEventListener('resize',()=>{if(document.querySelector('.tcard b'))fitTitles()});
 function testCard(){
   if(BOOK.noTest)return h('div',{class:'testcard lock'},h('span',{class:'ic'},'🛠️'),h('div',{},h('b',{},'Yoxlama testi'),h('span',{},'Bu kitabın testi hazırlanır, tezliklə açılacaq.'))); // test.html hələ yoxdur
   if(ADMIN)return h('a',{class:'testcard',href:'test.html'},h('span',{class:'ic'},'🔑'),h('div',{},h('b',{},'Yoxlama testi (admin baxışı)'),h('span',{},'Nəticə cədvələ göndərilmir')));

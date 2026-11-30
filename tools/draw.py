@@ -690,7 +690,8 @@ def bars(items, maxv=10, unit=34, barw=70, color=BLUE, colors=None):
     for v in range(maxv + 1):
         y = 10 + (maxv - v) * unit
         d.line([left * S, y * S, (W - 10) * S, y * S], fill=LIGHT if v else INK, width=(2 if v else 4) * S)
-        if v % (1 if maxv <= 10 else 2) == 0:
+        step = next(k for k in (1, 2, 5, 10, 20, 50) if k * unit >= 30 and (k <= 1 or maxv % k == 0 or k >= 5))
+        if v % step == 0:
             tw = d.textlength(str(v), font=f)
             d.text(((left - 12) * S - tw, (y - 14) * S), str(v), font=f, fill=INK)
     d.line([left * S, 10 * S, left * S, (10 + maxv * unit) * S], fill=INK, width=4 * S)

@@ -234,7 +234,7 @@ def trih(show_h=True):
 
 
 L = Lesson(B, 281)
-L.scene('Oturacaq 10 sm, hündürlük 6 sm.', [(L.layer([(trih(), 400, 300)]), 0.05, 'fade'), (L.layer([(T('a = 10 sm', 32, BLUE), 400, 455), (T('h = 6 sm', 32, PURPLE), 425, 270)]), 'Oturacaq', 'pop')])
+L.scene('Oturacaq 10 sm, hündürlük 6 sm.', [(L.layer([(trih(), 400, 300)]), 0.05, 'fade'), (L.layer([(T('a = 10 sm', 32, BLUE), 400, 455), (__import__('draw').frame(T('h = 6 sm', 32, PURPLE), 6, PURPLE, 3, 12, (255, 255, 255, 255)), 420, 345)]), 'Oturacaq', 'pop')])
 L.scene('Üçbucağın sahəsi oturacaqla hündürlüyün hasilinin yarısıdır: S bərabərdir a vur h böl 2.', [(L.layer([line('S = a · h : 2', 60, 50, INK)]), 'S bərabərdir', 'pop')], keep=True)
 L.scene('10 vur 6 böl 2 bərabərdir 30 sm².', [(L.layer([line('10 · 6 : 2 = 30 sm²', 530, 50, GREEN)]), '10 vur', 'pop')], keep=True)
 fin(L); L.save()

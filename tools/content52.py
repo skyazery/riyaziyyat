@@ -23,10 +23,10 @@ t = T(224, 'Dəyişəni olan ifadələr',
       'Hərflə işarə olunmuş və müxtəlif qiymətlər ala bilən kəmiyyətə dəyişən deyilir. Dəyişənin yerinə ədəd yazıb ifadənin qiymətini tapırıq: a = 5 olduqda 3a + 4 = 3 · 5 + 4 = 19. 3a yazılışı 3 · a deməkdir.',
       vstack([txt('a = 5', 60, PURPLE), txt('3a + 4 = 3 · 5 + 4 = 19', 56, INK)], 16))
 VAL = 'Dəyişənin verilən qiymətində ifadənin qiymətini tapın.'
-for cond, expr_, v in [('a = 5', '3a + 4', 19), ('x = 12', '60 − 2x', 36), ('a = 3, b = 4', '2a + 5b', 26), ('y = 7', 'y² + 1', 50), ('n = 4', '(n + 6) · 3', 30), ('m = 10', 'm : 2 + m', 15)]:
+for cond, expr_, v in [('a = 6', '3a + 4', 22), ('x = 12', '60 − 2x', 36), ('a = 3, b = 4', '2a + 5b', 26), ('y = 7', 'y² + 1', 50), ('n = 4', '(n + 6) · 3', 30), ('m = 10', 'm : 2 + m', 15)]:
     t.num(VAL, [v], vstack([txt(cond, 52, PURPLE), FX(expr_, '=', BOX, size=60)], 16))
-t.choice('Bir dəftər x manatdır. 5 dəftər neçə manatdır? Uyğun ifadəyə toxunun.', ['x + 5', '5x', 'x : 5'], 1, stem=story(['📓']))
-t.choice('Elxan a yaşındadır. Anar ondan 3 yaş böyükdür. Anarın yaşını göstərən ifadəyə toxunun.', ['a − 3', '3a', 'a + 3'], 2, stem=story(['👦', '👦']))
+t.choice('Bir dəftər x manatdır. 5 dəftər neçə manatdır? Uyğun ifadəyə toxunun.', ['x + 5', '5x', 'x : 5'], 1, stem=story(['📓'], data=['1 dəftər: x manat', '5 dəftər: ?']))
+t.choice('Elxan a yaşındadır. Anar ondan 3 yaş böyükdür. Anarın yaşını göstərən ifadəyə toxunun.', ['a − 3', '3a', 'a + 3'], 2, stem=story(['👦', '👦'], data=['Elxan: a yaş', 'Anar: 3 yaş böyük']))
 t.choice('Kvadratın tərəfi a-dır. Onun perimetrini göstərən ifadəyə toxunun.', ['a²', '4a', 'a + 4'], 1, stem=rect_sides(4, 4, 'a', 'a', 30))
 danswer(t, VAL, Dm('10'), vstack([txt('a = 2,5', 52, PURPLE), FX('4a', '=', BOX, size=60)], 16))
 
@@ -35,7 +35,7 @@ t = T(225, 'Birdəyişənli ifadələrin sadələşdirilməsi',
       'Eyni hərf hissəsi olan toplananlar oxşar toplananlardır. Onları toplayanda əmsalları toplayırıq: 3x + 5x = 8x. Mötərizəni açmaq üçün mötərizə qarşısındakı ədədi hər toplanana vururuq: 4(x + 3) = 4x + 12.',
       vstack([txt('3x + 5x = 8x', 60, INK), txt('4(x + 3) = 4x + 12', 60, INK)], 16))
 SAD = 'İfadəni sadələşdirin. Boş xanaya uyğun ədədi yazın.'
-for toks, v in [(['3x + 5x', '=', BOX, 'x'], 8), (['9a − 4a', '=', BOX, 'a'], 5), (['2y + 7 + 3y', '=', BOX, 'y + 7'], 5), (['4(x + 3)', '=', '4x +', BOX], 12),
+for toks, v in [(['2x + 7x', '=', BOX, 'x'], 9), (['9a − 4a', '=', BOX, 'a'], 5), (['2y + 7 + 3y', '=', BOX, 'y + 7'], 5), (['3(x + 4)', '=', '3x +', BOX], 12),
                 (['5(2a − 1)', '=', BOX, 'a − 5'], 10), (['6m + m − 2m', '=', BOX, 'm'], 5), (['12b − 5b + b', '=', BOX, 'b'], 8)]:
     t.num(SAD, [v], FX(*toks, size=58))
 t.num('İfadəni sadələşdirin. Əvvəl x-in əmsalını, sonra ədədi yazın.', [4, 10], FX('3x + 2 + x + 8', '=', BOX, 'x +', BOX, size=52), disp='4x + 10')
@@ -46,7 +46,7 @@ t.num('Əvvəl sadələşdirin, sonra x = 6 olduqda ifadənin qiymətini tapın.
 t = T(226, 'Bərabərlik və tənlik',
       'Dəyişəni olan bərabərliyə tənlik deyilir. Tənliyi doğru bərabərliyə çevirən ədəd onun köküdür. 3x + 5 = 26 tənliyində: 3x = 26 − 5 = 21, x = 21 : 3 = 7. Yoxlama: 3 · 7 + 5 = 26.',
       vstack([txt('3x + 5 = 26', 60, INK), txt('3x = 21', 56, GREY), txt('x = 7', 60, PURPLE)], 12))
-for toks, v in [('x + 15 = 42', 27), ('x − 18 = 35', 53), ('7x = 63', 9), ('x : 4 = 12', 48), ('3x + 5 = 26', 7), ('2x − 7 = 13', 10), ('5x + 3x = 64', 8), ('100 − x = 64', 36), ('2(x + 3) = 22', 8)]:
+for toks, v in [('x + 15 = 42', 27), ('x − 18 = 35', 53), ('7x = 63', 9), ('x : 4 = 12', 48), ('4x + 3 = 31', 7), ('2x − 7 = 13', 10), ('5x + 3x = 64', 8), ('100 − x = 64', 36), ('2(x + 3) = 22', 8)]:
     t.num(EQ, [v], vstack([txt(toks, 64, INK), FX('x', '=', BOX, size=60)], 16))
 t.choice('Hansı ədəd 4x − 3 = 17 tənliyinin köküdür? Toxunun.', ['4', '5', '6'], 1)
 
@@ -56,9 +56,9 @@ t = T(227, 'Tənlik qurmaqla məsələ həlli',
       vstack([txt('3x + 12 = 45', 60, INK), txt('x = 11', 60, PURPLE)], 14))
 t.num('Bir ədədin 3 mislinə 12 əlavə etdikdə 45 alındı. Bu ədədi tapın.', [11], FX('3x + 12 = 45', '→', 'x =', BOX, size=52))
 t.num('Anar Elxandan 4 yaş böyükdür. Onların yaşlarının cəmi 26-dır. Elxan neçə yaşındadır?', [11], story(['👦', '👦'], ['x + (x + 4) = 26', '→', BOX], size=70))
-t.num('Düzbucaqlının uzunluğu enindən 3 sm çoxdur. Perimetri 26 sm-dir. Düzbucaqlının enini tapın.', [5], vstack([rect_sides(6, 3, 'x + 3', 'x', 30), FX('x', '=', BOX, 'sm', size=50)], 14))
+t.num('Düzbucaqlının uzunluğu enindən 3 sm çoxdur. Perimetri 26 sm-dir. Düzbucaqlının enini tapın.', [5], vstack([rect_sides(6, 3, 'x + 3', 'x', 30), txt('P = 26 sm', 44, INK), FX('x', '=', BOX, 'sm', size=50)], 14))
 t.num('3 eyni dəftər və 5 manatlıq bir kitab birlikdə 11 manatdır. Bir dəftər neçə manatdır?', [2], story(['📓', '📓', '📓', '📕'], ['3x + 5 = 11', '→', BOX, 'manat'], size=70))
-t.choice('Səbətdə x alma var idi. 7 alma götürdülər, 18 alma qaldı. Uyğun tənliyə toxunun.', ['x + 7 = 18', 'x − 7 = 18', '7x = 18'], 1, stem=story(['🧺', '🍎']))
+t.choice('Səbətdə x alma var idi. 7 alma götürdülər, 18 alma qaldı. Uyğun tənliyə toxunun.', ['x + 7 = 18', 'x − 7 = 18', '7x = 18'], 1, stem=story(['🧺', '🍎'], data=['Var idi: x alma', 'Götürüldü: 7', 'Qaldı: 18']))
 t.num('İki ədədin cəmi 50-dir. Onlardan biri digərindən 4 dəfə böyükdür. Kiçik ədədi tapın.', [10], FX('x + 4x = 50', '→', 'x =', BOX, size=52))
 t.num('Üç ardıcıl natural ədədin cəmi 45-dir. Onlardan ən kiçiyini tapın.', [14], vstack([txt('x + (x + 1) + (x + 2) = 45', 44, INK), FX('x', '=', BOX, size=56)], 14))
 t.num('Aynurun konfetləri Lalənin konfetlərindən 2 dəfə çoxdur. Birlikdə 24 konfetləri var. Lalənin neçə konfeti var?', [8], story(['👧', '👧', '🍬'], ['x + 2x = 24', '→', BOX], size=70))
@@ -69,8 +69,8 @@ t.num('Bir ədədi 5-ə vurub hasildən 3 çıxdıqda 32 alınır. Bu ədədi ta
 t = T(228, 'Bərabərsizliklər',
       'Dəyişəni olan bərabərsizliyi doğru edən ədədlər onun həlləridir. x > 5 bərabərsizliyinin həlləri 5-dən böyük ədədlərdir. ≤ işarəsi «kiçik və ya bərabər», ≥ işarəsi «böyük və ya bərabər» deməkdir.',
       vstack([txt('x > 5:  6, 7, 8, ...', 56, INK), txt('x ≤ 4:  ..., 2, 3, 4', 56, INK)], 14))
-t.choice('x > 5 bərabərsizliyinin həllərinin hamısına toxunun.', ['3', '5', '6', '8', '10'], [2, 3, 4], mode='multi')
-t.choice('x ≤ 4 bərabərsizliyinin həllərinin hamısına toxunun.', ['2', '4', '5', '0', '7'], [0, 1, 3], mode='multi')
+t.choice('x > 6 bərabərsizliyinin həllərinin hamısına toxunun.', ['3', '6', '7', '9', '11'], [2, 3, 4], mode='multi', stem=txt('x > 6', 70, PURPLE))
+t.choice('x ≤ 3 bərabərsizliyinin həllərinin hamısına toxunun.', ['1', '3', '5', '0', '7'], [0, 1, 3], mode='multi', stem=txt('x ≤ 3', 70, PURPLE))
 t.num('x < 7 bərabərsizliyinin neçə natural həlli var?', [6], vstack([txt('x < 7', 70, INK), box(100, 88)], 16))
 t.num('x > 12 bərabərsizliyinin ən kiçik natural həllini yazın.', [13], vstack([txt('x > 12', 70, INK), box(110, 88)], 16))
 t.num('3 < x < 9 bərabərsizliyini ödəyən neçə natural ədəd var?', [5], vstack([txt('3 < x < 9', 70, INK), box(100, 88)], 16))
@@ -88,7 +88,7 @@ t.num('y = 10x düsturuna görə x = 4 olduqda y-in qiymətini tapın.', [40], v
 t.num('y = 3x + 2 düsturuna görə x = 5 olduqda y-in qiymətini tapın.', [17], vstack([txt('y = 3x + 2', 60, PURPLE), FX('x = 5', '→', 'y =', BOX, size=56)], 14))
 t.num('Cədvəl y = 2x + 1 düsturu ilə doldurulub. Boş xanaya uyğun ədədi yazın.', [7], vstack([txt('y = 2x + 1', 56, PURPLE), table([[txt('x', 38), txt('1', 38), txt('2', 38), txt('3', 38)], [txt('y', 38), txt('3', 38), txt('5', 38), box(70, 64)]], 80)], 16))
 t.choice('Kvadratın perimetri onun tərəfindən asılıdır. Uyğun düstura toxunun.', ['P = a + 4', 'P = 4a', 'P = a²'], 1)
-t.num('S = v · t düsturuna görə v = 60 km/saat, t = 3 saat olduqda yolu tapın.', [180], vstack([txt('S = v · t', 60, PURPLE), FX('S', '=', BOX, 'km', size=56)], 14))
+t.num('S = v · t düsturuna görə v = 60 km/saat, t = 3 saat olduqda yolu tapın.', [180], vstack([txt('S = v · t', 60, PURPLE), txt('v = 60 km/saat,  t = 3 saat', 40, INK), FX('S', '=', BOX, 'km', size=56)], 14))
 t.choice('y = 5x düsturunda asılı dəyişən hansıdır? Toxunun.', ['x', 'y'], 1, stem=txt('y = 5x', 70, PURPLE))
 t.num('y = 20 − x düsturuna görə x = 8 olduqda y-in qiymətini tapın.', [12], vstack([txt('y = 20 − x', 60, PURPLE), FX('x = 8', '→', 'y =', BOX, size=56)], 14))
 t.num('Bir bilet 5 manatdır. x biletin qiyməti y = 5x düsturu ilə tapılır. 7 bilet neçə manatdır?', [35], story(['🎫'], ['y = 5 · 7 =', BOX, 'manat'], size=70))
@@ -98,17 +98,17 @@ t.choice('Cədvələ uyğun düstura toxunun.', ['y = x + 2', 'y = 3x', 'y = x +
 # ============================================================ 230
 t = T(230, 'Konqruyent bucaqlar. Bucağın tənböləni',
       'Dərəcə ölçüləri bərabər olan bucaqlar konqruyent bucaqlardır. Bucağın təpəsindən çıxıb onu iki bərabər bucağa bölən şüa bucağın tənbölənidir: 80°-li bucağın tənböləni onu 40°-li iki bucağa bölür.',
-      ang(80, '80°'))
-deg(t, 'Tənbölən 80°-li bucağı iki bərabər hissəyə bölür. Hər hissə neçə dərəcədir?', 40, hstack([ang(80, '80°'), txt('→', 60, GREY), FX(BOX, '+', BOX, size=50)], 20))
-deg(t, 'Tənbölənin ayırdığı bucaq 35°-dir. Bütün bucaq neçə dərəcədir?', 70, ang(70, '?'))
+      bis(80, '80°', '40°', '40°'))
+deg(t, 'Tənbölən 80°-li bucağı iki bərabər hissəyə bölür. Hər hissə neçə dərəcədir?', 40, bis(80, '80°', '?', '?'))
+deg(t, 'Tənbölənin ayırdığı bucaq 35°-dir. Bütün bucaq neçə dərəcədir?', 70, bis(70, '?', '35°'))
 t.choice('Konqruyent bucaqların hər ikisinə toxunun.', [ang(45, '45°', 150), ang(60, '60°', 150), ang(45, '45°', 150), ang(30, '30°', 150)], [0, 2], mode='multi')
-deg(t, 'AOB bucağı 120°-dir. OC şüası onun tənbölənidir. AOC bucağı neçə dərəcədir?', 60, ang(120, '120°'))
+deg(t, 'AOB bucağı 120°-dir. OC şüası onun tənbölənidir. AOC bucağı neçə dərəcədir?', 60, bis(120, '120°', None, '?'))
 t.choice('Düz bucaq neçə dərəcədir? Toxunun.', ['90°', '180°', '45°'], 0, stem=ang(90, None))
 deg(t, 'Açıq bucağın tənbölənindən alınan hər bucaq neçə dərəcədir?', 90, adj(90, '?', '?'))
 t.choice('130°-li bucaq hansı növ bucaqdır? Toxunun.', ['iti', 'düz', 'kor'], 2, stem=ang(130, '130°'))
 t.choice('40°-li bucaq hansı növ bucaqdır? Toxunun.', ['iti', 'düz', 'kor'], 0, stem=ang(40, '40°'))
-deg(t, 'AOB bucağı AOC bucağından 2 dəfə böyükdür. AOC bucağı 25°-dir. AOB bucağı neçə dərəcədir?', 50, ang(50, '?'))
-deg(t, 'Tənbölən bucağı 45°-li iki bucağa böldü. Bütün bucaq neçə dərəcədir?', 90, ang(90, '?'))
+deg(t, 'AOB bucağı AOC bucağından 2 dəfə böyükdür. AOC bucağı 25°-dir. AOB bucağı neçə dərəcədir?', 50, bis(50, '?', None, '25°'))
+deg(t, 'Tənbölən bucağı 45°-li iki bucağa böldü. Bütün bucaq neçə dərəcədir?', 90, bis(90, '?', '45°', '45°'))
 
 # ============================================================ 231
 t = T(231, 'Qonşu və qarşılıqlı bucaqlar',
@@ -148,9 +148,9 @@ t.num(SA, [46], poly_l([(0, 0), (10, 0), (13, 4), (0, 4)], [(5, -0.6, '10'), (-0
 t.num(SA, [26], poly_l([(0, 0), (6, 0), (6, 3), (4, 3), (4, 5), (0, 5)], [(3, -0.6, '6'), (-0.7, 2.5, '5'), (5, 3.6, '2'), (6.7, 1.5, '3')], 36)); ck(t, suf='sm²')
 t.num('Rənglənmiş hissənin sahəsini tapın. Ölçülər santimetrlədir.', [24], poly_l([(0, 0), (8, 0), (8, 4), (0, 4)], [(4, -0.6, '8'), (-0.7, 2, '4'), (2, 4.6, '4')], 32, extra=[([(0, 0), (4, 4), (0, 4)], WHITE)])); ck(t, suf='sm²')
 t.num(SA, [23], poly_l([(0, 0), (5, 0), (5, 1), (9, 1), (9, 3), (0, 3)], [(2.5, -0.6, '5'), (-0.7, 1.5, '3'), (7, 0.4, '4'), (9.7, 2, '2')], 34)); ck(t, suf='sm²')
-t.num('Evin şəklinin sahəsini tapın. Ölçülər santimetrlədir.', [33], poly_l([(0, 3), (3, 0), (6, 3), (6, 7), (0, 7)], [(3, 7.6, '6'), (-0.7, 5, '4'), (1.1, 1.2, '3'), (3.4, 1.8, '3')], 30, extra=[([(0, 3), (3, 0), (3, 3)], (255, 205, 210)), ([(3, 0), (6, 3), (3, 3)], (255, 205, 210))])); ck(t, suf='sm²')
-t.num('Uzunluğu 20 m, eni 15 m olan bağda ölçüləri 5 m və 4 m olan ev var. Bağın qalan hissəsinin sahəsi neçə m²-dir?', [280], poly_l([(0, 0), (10, 0), (10, 7.5), (0, 7.5)], [(5, -0.6, '20 m'), (-1.2, 3.75, '15 m'), (2.5, 3, '5 × 4')], 28, (200, 230, 201), holes=[[(1.25, 2), (3.75, 2), (3.75, 4), (1.25, 4)]])); ck(t, suf='m²')
-t.num('Tərəfi 10 sm olan kvadratın ortasından tərəfi 4 sm olan kvadrat kəsildi. Qalan hissənin sahəsini tapın.', [84], poly_l([(0, 0), (10, 0), (10, 10), (0, 10)], [(5, -0.6, '10'), (5, 5, '4')], 22, holes=[[(3, 3), (7, 3), (7, 7), (3, 7)]])); ck(t, suf='sm²')
+t.num('Evin şəklinin sahəsini tapın. Ölçülər santimetrlədir.', [33], poly_l([(0, 3), (3, 0), (6, 3), (6, 7), (0, 7)], [(3, 7.6, '6'), (-0.7, 5, '4'), (3.55, 1.9, '3')], 30, extra=[([(0, 3), (3, 0), (3, 3)], (255, 205, 210)), ([(3, 0), (6, 3), (3, 3)], (255, 205, 210))])); ck(t, suf='sm²')
+t.num('Uzunluğu 20 m, eni 15 m olan bağda ölçüləri 5 m və 4 m olan ev var. Bağın qalan hissəsinin sahəsi neçə m²-dir?', [280], poly_l([(0, 0), (10, 0), (10, 7.5), (0, 7.5)], [(5, -0.7, '20 m'), (-1.6, 3.75, '15 m'), (2.5, 4.75, '5 m × 4 m')], 28, (200, 230, 201), holes=[[(1.25, 2), (3.75, 2), (3.75, 4), (1.25, 4)]])); ck(t, suf='m²')
+t.num('Tərəfi 10 sm olan kvadratın ortasından tərəfi 4 sm olan kvadrat kəsildi. Qalan hissənin sahəsini tapın.', [84], poly_l([(0, 0), (10, 0), (10, 10), (0, 10)], [(5, -0.7, '10'), (5, 2.35, '4')], 22, holes=[[(3, 3), (7, 3), (7, 7), (3, 7)]])); ck(t, suf='sm²')
 t.num(SA, [32], poly_l([(0, 0), (5, 0), (11, 4), (0, 4)], [(2.5, -0.6, '5'), (-0.7, 2, '4'), (8, 4.6, '6')], 28, extra=[([(5, 0), (11, 4), (5, 4)], (255, 224, 178))])); ck(t, suf='sm²')
 t.choice('Fiqurun sahəsini tapmaq üçün hansı yol düzgündür? Toxunun.', ['8 · 6 − 3 · 3', '8 · 6 + 3 · 3', '8 + 6 + 3 + 3'], 0,
          stem=poly_l([(0, 0), (8, 0), (8, 3), (5, 3), (5, 6), (0, 6)], [(4, -0.6, '8'), (-0.7, 3, '6'), (6.5, 3.6, '3'), (8.7, 1.5, '3')], 26))
@@ -182,7 +182,7 @@ t.choice('Tərəfləri 5 sm, 5 sm və 5 sm olan üçbucaq hansı üçbucaqdır? 
 t.choice('Tərəfləri 4 sm, 4 sm və 6 sm olan üçbucaq hansı üçbucaqdır? Toxunun.', KIND, 1, stem=tri([(0.5, 0.2), (1, 0.92), (0, 0.92)], ('4 sm', '6 sm', '4 sm'), 170))
 t.choice('Tərəfləri 3 sm, 4 sm və 5 sm olan üçbucaq hansı üçbucaqdır? Toxunun.', KIND, 2, stem=tri([(0, 0.1), (0, 0.9), (0.75, 0.9)], ('3 sm', '4 sm', '5 sm'), 170, right=1))
 t.num('Bərabəryanlı üçbucağın yan tərəfi 7 sm, oturacağı 4 sm-dir. Perimetrini tapın.', [18], vstack([tri([(0.5, 0), (0.8, 0.95), (0.2, 0.95)], ('7 sm', '4 sm', '7 sm'), 170), FX('P', '=', BOX, 'sm', size=50)], 10))
-t.num('Bərabərtərəfli üçbucağın perimetri 27 sm-dir. Onun tərəfini tapın.', [9], vstack([tri([(0.5, 0.05), (1, 0.92), (0, 0.92)], ('?', '?', '?'), 160), FX('a', '=', BOX, 'sm', size=50)], 10))
+t.num('Bərabərtərəfli üçbucağın perimetri 27 sm-dir. Onun tərəfini tapın.', [9], vstack([tri([(0.5, 0.05), (1, 0.92), (0, 0.92)], ('?', '?', '?'), 160), txt('P = 27 sm', 46, INK), FX('a', '=', BOX, 'sm', size=50)], 10))
 t.choice('Hansı üç parçadan üçbucaq qurmaq olar? Toxunun.', ['2, 3 və 7 sm', '4, 5 və 6 sm', '1, 2 və 3 sm'], 1)
 t.num('Düzbucaqlı üçbucaqda neçə düz bucaq var?', [1], vstack([tri([(0.1, 0.05), (0.1, 0.9), (0.95, 0.9)], size=150, right=1), box(100, 86)], 12))
 t.num('Üçbucağın tərəfləri 6 sm, 8 sm və 10 sm-dir. Onun perimetrini tapın.', [24], vstack([tri([(0, 0.05), (0, 0.9), (0.8, 0.9)], ('6 sm', '8 sm', '10 sm'), 160, right=1), FX('P', '=', BOX, 'sm', size=50)], 10))
@@ -197,10 +197,10 @@ for a_ in (3, 5):
 for a_, b_, c_ in [(4, 3, 2), (5, 4, 3), (6, 2, 1)]:
     t.num(SS, [2 * (a_ * b_ + b_ * c_ + a_ * c_)], vstack([box3d(a_, b_, c_, 34, labels=('%d sm' % a_, '%d sm' % b_, '%d sm' % c_)), FX('S', '=', BOX, 'sm²', size=48)], 10))
 t.num('Kubun neçə üzü var?', [6], vstack([box3d(3, 3, 3, 34), box(100, 86)], 10))
-t.num('Kubun bir üzünün sahəsi 16 sm²-dir. Onun səthinin sahəsini tapın.', [96], vstack([box3d(3, 3, 3, 34), FX('S', '=', BOX, 'sm²', size=48)], 10))
-t.num('Kubun səthinin sahəsi 24 sm²-dir. Onun tilini tapın.', [2], vstack([box3d(3, 3, 3, 34, labels=('?', '', '')), FX('a', '=', BOX, 'sm', size=48)], 10))
+t.num('Kubun bir üzünün sahəsi 16 sm²-dir. Onun səthinin sahəsini tapın.', [96], vstack([box3d(3, 3, 3, 34), txt('Bir üz: 16 sm²', 42, INK), FX('S', '=', BOX, 'sm²', size=48)], 10))
+t.num('Kubun səthinin sahəsi 24 sm²-dir. Onun tilini tapın.', [2], vstack([box3d(3, 3, 3, 34, labels=('?', '', '')), txt('S = 24 sm²', 42, INK), FX('a', '=', BOX, 'sm', size=48)], 10))
 t.num('Kuboidin neçə tili var?', [12], vstack([box3d(5, 3, 2, 34), box(100, 86)], 10))
-t.num('Ölçüləri 10 dm, 6 dm və 4 dm olan qutunu kağızla örtmək lazımdır. Neçə dm² kağız lazımdır?', [248], vstack([story(['🎁']), FX(BOX, 'dm²', size=50)], 10))
+t.num('Ölçüləri 10 dm, 6 dm və 4 dm olan qutunu kağızla örtmək lazımdır. Neçə dm² kağız lazımdır?', [248], vstack([box3d(5, 3, 2, 34, col=(255, 204, 128), labels=('10 dm', '6 dm', '4 dm')), FX('S', '=', BOX, 'dm²', size=50)], 10))
 
 # ============================================================ 237
 t = T(237, 'Üçbucaqlı prizmanın səthinin sahəsi',
@@ -227,8 +227,8 @@ t.num('Prizmanın həcmini tapın. Oturacaq düzbucaqlı üçbucaqdır.', [60], 
 t.num('Prizmanın həcmini tapın. Oturacaq düzbucaqlı üçbucaqdır.', [120], vstack([prism3('8 sm', '6 sm', '5 sm'), FX('V', '=', BOX, 'sm³', size=48)], 10))
 t.num('Prizmanın oturacağının sahəsi 15 sm², hündürlüyü 6 sm-dir. Həcmini tapın.', [90], FX('V', '=', '15 · 6', '=', BOX, 'sm³', size=50))
 t.num('Kuboidin həcmi 120 sm³, uzunluğu 6 sm, eni 5 sm-dir. Hündürlüyünü tapın.', [4], vstack([box3d(6, 5, 4, 30, labels=('6 sm', '5 sm', '?')), FX('c', '=', BOX, 'sm', size=48)], 10))
-t.num('Akvariumun ölçüləri 50 sm, 30 sm və 40 sm-dir. Onun həcmi neçə sm³-dir?', [60000], vstack([story(['🐠']), FX('V', '=', BOX, 'sm³', size=48)], 10))
-t.num('Kubun həcmi 27 sm³-dir. Onun tilini tapın.', [3], vstack([box3d(3, 3, 3, 34, labels=('?', '', '')), FX('a', '=', BOX, 'sm', size=48)], 10))
+t.num('Akvariumun ölçüləri 50 sm, 30 sm və 40 sm-dir. Onun həcmi neçə sm³-dir?', [60000], vstack([box3d(5, 3, 4, 30, col=(178, 235, 242), labels=('50 sm', '30 sm', '40 sm')), FX('V', '=', BOX, 'sm³', size=48)], 10))
+t.num('Kubun həcmi 27 sm³-dir. Onun tilini tapın.', [3], vstack([box3d(3, 3, 3, 34, labels=('?', '', '')), txt('V = 27 sm³', 42, INK), FX('a', '=', BOX, 'sm', size=48)], 10))
 t.choice('Kuboidin həcminin düsturuna toxunun.', ['V = a · b · c', 'V = a + b + c', 'V = 2(ab + bc + ac)'], 0)
 t.num('Fiqur 1 sm³-lik kublardan düzəlib. Onun həcmi neçə sm³-dir?', [12], vstack([stack([[2, 2, 2], [2, 2, 2]], 48), box(110, 86)], 10))
 
@@ -255,13 +255,13 @@ t = T(241, 'Ədədi orta',
       'Bir neçə ədədin ədədi ortasını tapmaq üçün onların cəmini ədədlərin sayına bölürük: 4, 6 və 8 ədədlərinin ədədi ortası (4 + 6 + 8) : 3 = 6.',
       txt('(4 + 6 + 8) : 3 = 6', 60, INK))
 AO = 'Ədədlərin ədədi ortasını tapın.'
-for nums in [(4, 6, 8), (10, 15, 20, 35), (7, 9, 11, 13, 15)]:
+for nums in [(3, 7, 8), (10, 15, 20, 35), (7, 9, 11, 13, 15)]:
     t.num(AO, [sum(nums) // len(nums)], vstack([hstack([nchip(v) for v in nums], 12), FX('Orta', '=', BOX, size=50)], 16))
 t.num('Şagirdin qiymətləri: 5, 4, 5, 3, 3. Orta qiyməti tapın.', [4], vstack([hstack([nchip(v) for v in (5, 4, 5, 3, 3)], 12), FX('Orta', '=', BOX, size=50)], 16))
-t.num('Üç gündə hava 12°, 15° və 18° olub. Orta temperaturu tapın.', [15], vstack([story(['🌡️']), FX('Orta', '=', BOX, '°', size=50)], 10))
-t.num('Üç ədədin ədədi ortası 9-dur. Bu ədədlərin cəmini tapın.', [27], FX('Cəm', '=', BOX, size=56))
-t.num('Velosipedçi 4 gündə 8, 12, 10 və 14 km yol getdi. O, gündə orta hesabla neçə km yol getdi?', [11], vstack([story(['🚴']), FX(BOX, 'km', size=50)], 10))
-t.num('Ədədi ortası 5 olan üç ədəddən ikisi 4 və 6-dır. Üçüncü ədədi tapın.', [5], hstack([nchip(4), nchip(6), box(100, 86)], 14))
+t.num('Üç gündə hava 12°, 15° və 18° olub. Orta temperaturu tapın.', [15], vstack([story(['🌡️'], data=['12°,  15°,  18°']), FX('Orta', '=', BOX, '°', size=50)], 10))
+t.num('Üç ədədin ədədi ortası 9-dur. Bu ədədlərin cəmini tapın.', [27], vstack([txt('3 ədəd,  orta = 9', 50, INK), FX('Cəm', '=', BOX, size=56)], 14))
+t.num('Velosipedçi 4 gündə 8, 12, 10 və 14 km yol getdi. O, gündə orta hesabla neçə km yol getdi?', [11], vstack([story(['🚴'], data=['8 km,  12 km,  10 km,  14 km']), FX(BOX, 'km', size=50)], 10))
+t.num('Ədədi ortası 5 olan üç ədəddən ikisi 4 və 6-dır. Üçüncü ədədi tapın.', [5], vstack([txt('Orta = 5', 50, INK), hstack([nchip(4), nchip(6), box(100, 86)], 14)], 14))
 danswer(t, AO, Dm('3.5'), vstack([hstack([nchip(v) for v in ('2,5', '3,5', '4,5')], 12), DEC('Orta', '=', 'BOX2', size=50)], 16))
 t.choice('Hansı ədədlərin ədədi ortası 10-dur? Toxunun.', ['8, 10, 14', '5, 10, 15', '9, 10, 12'], 1)
 

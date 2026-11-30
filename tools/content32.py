@@ -12,6 +12,17 @@ EQUI = [(0, 1), (0.5, 0.13), (1, 1)]
 ISO = [(0.12, 1), (0.5, 0.05), (0.88, 1)]
 SCAL = [(0, 1), (0.3, 0.1), (1, 1)]
 RIGHT = [(0, 1), (0, 0.1), (1, 1)]
+
+
+def needles(size=220):
+    """çarpaz qoyulmuş iki toxuma mili və yumaq"""
+    im, d = vec(size + 40, size)
+    for (x0, y0, x1, y1) in ((20, 30, size, size - 20), (size, 40, 30, size - 30)):
+        d.line([x0 * S, y0 * S, x1 * S, y1 * S], fill=(141, 110, 99), width=10 * S)
+        d.ellipse([(x1 - 11) * S, (y1 - 11) * S, (x1 + 11) * S, (y1 + 11) * S], fill=(229, 57, 53))
+    im = done(im)
+    im.alpha_composite(em('🧶', 80), (size - 70, size - 80))
+    return im
 OBT = [(0, 0.9), (0.3, 0.45), (1, 0.9)]
 SQ, CI, TR, RE = (lambda s=100: shape('square', s, (102, 187, 106))), (lambda s=100: shape('circle', s, (66, 165, 245))), (lambda s=100: shape('triangle', s, (255, 167, 38))), (lambda s=90: shape('rect', s, (171, 71, 188)))
 
@@ -26,7 +37,7 @@ t.choice('Bu düz xətlər necədir? Dairəyə alın.', LP, 2, stem=lines_pair('
 t.choice('Paralel düz xətləri dairəyə alın.', [lines_pair('cross', 150), lines_pair('parallel', 150), lines_pair('perp', 150)], 1, disp='2-ci şəkil')
 t.choice('Perpendikulyar düz xətləri dairəyə alın.', [lines_pair('parallel', 150), lines_pair('perp', 150), lines_pair('cross', 150)], 1, disp='2-ci şəkil')
 t.choice('Dəmir yolu relsləri hansı düz xətlərə bənzəyir? Dairəyə alın.', ['Paralel', 'Kəsişən'], 0, stem=em('🛤️', 130))
-t.choice('Toxuma milləri hansı düz xətlərə bənzəyir? Dairəyə alın.', ['Kəsişən', 'Paralel'], 0, stem=em('🧶', 120))
+t.choice('Toxuma milləri hansı düz xətlərə bənzəyir? Dairəyə alın.', ['Kəsişən', 'Paralel'], 0, stem=needles())
 t.num('Kəsişən iki düz xəttin neçə ortaq nöqtəsi var?', [1], hstack([lines_pair('cross'), arrow(), box()], 20))
 t.num('Perpendikulyar düz xətlər kəsişəndə neçə düz bucaq əmələ gəlir?', [4], hstack([lines_pair('perp'), arrow(), box()], 20))
 t.choice('Hansı cümlə doğrudur? Dairəyə alın.', ['Paralel düz xətlər kəsişmir.', 'Paralel düz xətlər bir nöqtədə kəsişir.'], 0)
@@ -38,11 +49,11 @@ t = T(118, 'Müstəvi fiqurlar',
 t.choice('Üçbucağın tərəflərinə baxın. Hansı üçbucaqdır? Dairəyə alın.', TS, 0, stem=tri(EQUI, ('6 sm', '6 sm', '6 sm')))
 t.choice('Üçbucağın tərəflərinə baxın. Hansı üçbucaqdır? Dairəyə alın.', TS, 1, stem=tri(ISO, ('7 sm', '7 sm', '3 sm')))
 t.choice('Üçbucağın tərəflərinə baxın. Hansı üçbucaqdır? Dairəyə alın.', TS, 2, stem=tri(SCAL, ('5 sm', '7 sm', '8 sm')))
-t.choice('Üçbucağın bucaqlarına baxın. Hansı üçbucaqdır? Dairəyə alın.', TA, 0, stem=tri(RIGHT, right=1))
+t.choice('Üçbucağın bucaqlarına baxın. Hansı üçbucaqdır? Dairəyə alın.', TA, 0, stem=tri(RIGHT, right=0))
 t.choice('Üçbucağın bucaqlarına baxın. Hansı üçbucaqdır? Dairəyə alın.', TA, 1, stem=tri(EQUI))
 t.choice('Üçbucağın bucaqlarına baxın. Hansı üçbucaqdır? Dairəyə alın.', TA, 2, stem=tri(OBT))
 t.num('Bərabərtərəfli üçbucağın bir tərəfi 6 sm-dir. Üç tərəfinin cəmi neçə santimetrdir?', [18], hstack([tri(EQUI, ('6 sm', '', ''), 150), expr2(['6', '+', '6', '+', '6', '=', BOX], 54)], 16))
-t.num('Düzbucaqlı üçbucağın neçə düz bucağı var?', [1], hstack([tri(RIGHT, right=1, size=150), arrow(), box()], 16))
+t.num('Düzbucaqlı üçbucağın neçə düz bucağı var?', [1], hstack([tri(RIGHT, right=0, size=150), arrow(), box()], 16))
 t.num('Bərabəryanlı üçbucağın neçə tərəfi bərabərdir?', [2], hstack([tri(ISO, ('5 sm', '5 sm', ''), 150), arrow(), box()], 16))
 t.num('Kvadratın neçə tərəfi bərabərdir?', [4], hstack([SQ(120), arrow(), box()], 16))
 
@@ -67,10 +78,10 @@ t = T(120, 'Fəza fiqurları',
 t.choice('Piramidanı dairəyə alın.', [solid('cube', 110), pyramid(110), solid('cylinder', 110)], 1, disp='piramida')
 t.choice('Silindri dairəyə alın.', [solid('cone', 110), solid('cylinder', 110), solid('sphere', 110)], 1, disp='silindr')
 for q, a in [('üzü', 5), ('təpəsi', 5), ('tili', 8)]:
-    t.num('Dördbucaqlı piramidanın neçə %s var?' % q, [a], hstack([pyramid(150), arrow(), box()], 16))
+    t.num('Dördbucaqlı piramidanın neçə %s var?' % q, [a], hstack([pyramid(150, dots=(q == 'təpəsi')), arrow(), box()], 16))
 t.num('Kubun neçə üzü var?', [6], hstack([solid('cube', 140), arrow(), box()], 16))
 t.num('Kubun neçə tili var?', [12], hstack([solid('cube', 140), arrow(), box()], 16))
-t.num('Üçbucaqlı piramidanın neçə üzü var?', [4], hstack([txt('üçbucaqlı piramida', 40, BLUE), arrow(), box()], 16))
+t.num('Üçbucaqlı piramidanın neçə üzü var?', [4], hstack([tetra(180), arrow(), box()], 16))
 t.choice('Top hansı fəza fiquruna bənzəyir? Dairəyə alın.', ['Kürə', 'Kub', 'Silindr'], 0, stem=em('⚽', 120))
 t.choice('Qutu hansı fəza fiquruna bənzəyir? Dairəyə alın.', ['Kuboid', 'Kürə', 'Konus'], 0, stem=em('📦', 120))
 
@@ -86,14 +97,14 @@ t.choice('Kuboidin üzləri hansı fiqurdur? Dairəyə alın.', [RE(), CI(), TR(
 t.choice('Stəkana üstdən baxanda hansı fiqur görünür? Dairəyə alın.', [CI(), SQ(), TR()], 0, stem=em('🥛', 120), disp='dairə')
 t.choice('Kitaba üstdən baxanda hansı fiqur görünür? Dairəyə alın.', [RE(), CI(), TR()], 0, stem=em('📕', 120), disp='düzbucaqlı')
 t.num('Silindrin neçə oturacağı var?', [2], hstack([solid('cylinder', 140), arrow(), box()], 16))
-t.num('Üçbucaqlı prizmanın neçə üzü üçbucaq şəklindədir?', [2], hstack([txt('üçbucaqlı prizma', 40, BLUE), arrow(), box()], 16))
+t.num('Üçbucaqlı prizmanın neçə üzü üçbucaq şəklindədir?', [2], hstack([triprism(170), arrow(), box()], 16))
 t.choice('Hansı fəza fiqurunun bütün üzləri kvadratdır? Dairəyə alın.', ['Kub', 'Kuboid', 'Piramida'], 0)
 
 # ============================================================ 122
 t = T(122, 'Vurmanın xassələri',
       'Cəmi ədədə vurmaq üçün hər toplananı bu ədədə vurub hasilləri toplamaq olar: (3 + 9) · 5 = 3 · 5 + 9 · 5 = 15 + 45 = 60.',
       vstack([expr2(['(', '3', '+', '9', ')', '·', '5', '=', '3', '·', '5', '+', '9', '·', '5'], 44), expr2(['=', '15', '+', '45', '=', '60'], 44)], 10))
-t.num('Paylama xassəsindən istifadə edin.', [60], stacked([['(', '3', '+', '9', ')', '·', '5', '=', '15', '+', '45'], ['=', BOX]], 50))
+t.num('Paylama xassəsindən istifadə edin.', [56], stacked([['(', '2', '+', '6', ')', '·', '7', '=', '14', '+', '42'], ['=', BOX]], 50))
 t.num('Paylama xassəsindən istifadə edin.', [20], stacked([['(', '8', '−', '3', ')', '·', '4', '=', '32', '−', '12'], ['=', BOX]], 50))
 t.num('Paylama xassəsindən istifadə edin.', [8, 48], E('4', '·', '(', '10', '+', '2', ')', '=', '40', '+', BOX, '=', BOX), disp='8, 48')
 t.num('Paylama xassəsindən istifadə edin.', [60, 78], E('6', '·', '(', '10', '+', '3', ')', '=', BOX, '+', '18', '=', BOX), disp='60, 78')
@@ -108,7 +119,7 @@ t.choice('Hansı bərabərlik doğrudur? Dairəyə alın.', ['(4 + 6) · 3 = 4 �
 t = T(123, 'İkirəqəmli ədədin birrəqəmli ədədə vurulması',
       'Alt-alta vuranda əvvəlcə təklikləri, sonra onluqları vururuq: 32 · 4 = 128.',
       hstack([vcolx(32, 4, '·', 60, show=True), expr2(['32', '·', '4', '=', '128'], 52)], 30))
-for a, b in [(32, 4), (23, 3), (47, 2), (36, 5)]:
+for a, b in [(42, 4), (23, 3), (47, 2), (36, 5)]:
     t.num('Alt-alta vurun.', [a * b], vcolx(a, b, '·'))
 for a, b in [(21, 4), (16, 6), (45, 3)]:
     t.num('Hasili tapın.', [a * b], E(str(a), '·', str(b), '=', BOX))
@@ -120,7 +131,7 @@ t.num('Bir bilet 15 manatdır. 6 bilet neçə manatdır?', [90], word(['🎫'], 
 t = T(124, 'Üçrəqəmli ədədin birrəqəmli ədədə vurulması',
       'Birrəqəmli ədədi əvvəlcə təkliklərə, sonra onluqlara, axırda yüzlüklərə vururuq: 234 · 2 = 468.',
       hstack([vcolx(234, 2, '·', 60, show=True), expr2(['234', '·', '2', '=', '468'], 52)], 30))
-for a, b in [(234, 2), (128, 3), (213, 4), (145, 6)]:
+for a, b in [(243, 2), (128, 3), (213, 4), (145, 6)]:
     t.num('Alt-alta vurun.', [a * b], vcolx(a, b, '·'))
 for a, b in [(312, 3), (205, 4)]:
     t.num('Hasili tapın.', [a * b], E(str(a), '·', str(b), '=', BOX))
@@ -133,7 +144,7 @@ t.choice('Hasili 600 olan ifadəni dairəyə alın.', ['150 · 4', '160 · 4', '
 t = T(125, 'Qalıqlı bölmə',
       '13 keksi hər boşqaba 3 keks qoymaqla 4 boşqaba paylamaq olar və 1 keks qalar: 13 : 3 = 4 (qalıq 1). Qalıq həmişə böləndən kiçikdir.',
       vstack([hstack([plates('🧁', (3, 3, 3, 3), 30), em('🧁', 50)], 20), expr2(['13', ':', '3', '=', '4', '(q', '1', ')'], 56)], 14))
-t.num('13 keksi hər boşqaba 3 keks qoydular. Neçə boşqab alındı və neçə keks qaldı? Soldan sağa yazın.', [4, 1], vstack([group('🧁', 13, 40, 7), E('13', ':', '3', '=', BOX, '(q', BOX, ')')], 12), disp='4 (q 1)')
+t.num('14 keksi hər boşqaba 4 keks qoydular. Neçə boşqab alındı və neçə keks qaldı? Soldan sağa yazın.', [3, 2], vstack([group('🧁', 14, 40, 7), E('14', ':', '4', '=', BOX, '(q', BOX, ')')], 12), disp='3 (q 2)')
 for a, b in [(17, 5), (23, 4), (29, 6), (40, 7), (50, 8)]:
     t.num('Qalıqlı bölməni yerinə yetirin: əvvəl qisməti, sonra qalığı yazın.', [a // b, a % b], E(str(a), ':', str(b), '=', BOX, '(q', BOX, ')'), disp='%d (q %d)' % (a // b, a % b))
 t.num('25 almanı 4 uşağa bərabər payladılar. Hər uşağa neçə alma düşdü, neçə alma qaldı?', [6, 1], word(['🍎', '🧒'], ['25', ':', '4', '=', BOX, '(q', BOX, ')'], 54), disp='6 (q 1)')
@@ -145,7 +156,7 @@ t.num('34 şagird 5 nəfərlik qayıqlara oturdu. Neçə qayıq tam doldu?', [6]
 t = T(126, 'İkirəqəmli ədədin birrəqəmli ədədə bölünməsi',
       'Əvvəlcə onluqlar, sonra təkliklər bölünür: 76 : 2 = 38. 7 onluq : 2 = 3 onluq (qalıq 1 onluq), 16 təklik : 2 = 8 təklik.',
       expr2(['76', ':', '2', '=', '38'], 70))
-for a, b in [(76, 2), (84, 4), (96, 3), (72, 4), (85, 5), (91, 7)]:
+for a, b in [(58, 2), (84, 4), (96, 3), (72, 4), (85, 5), (91, 7)]:
     t.num('Bölməni yerinə yetirin.', [a // b], E(str(a), ':', str(b), '=', BOX))
 t.num('Bölünəni onluq və təkliyə ayırıb bölün.', [20, 1, 21], stacked([['84', ':', '4', '=', '80', ':', '4', '+', '4', ':', '4'], ['=', BOX, '+', BOX, '=', BOX]], 50), disp='20 + 1 = 21')
 t.num('96 dəftəri 3 sinfə bərabər payladılar. Hər sinfə neçə dəftər düşdü?', [32], word(['📒', '🏫'], ['96', ':', '3', '=', BOX]))
@@ -156,7 +167,7 @@ t.num('Qalıqlı bölməni yerinə yetirin: əvvəl qisməti, sonra qalığı ya
 t = T(127, 'Üçrəqəmli ədədin birrəqəmli ədədə bölünməsi',
       'Əvvəlcə yüzlüklər, sonra onluqlar, axırda təkliklər bölünür: 732 : 3 = 244.',
       expr2(['732', ':', '3', '=', '244'], 70))
-for a, b in [(732, 3), (846, 2), (936, 4), (525, 5), (648, 6), (714, 7)]:
+for a, b in [(645, 3), (846, 2), (936, 4), (525, 5), (648, 6), (714, 7)]:
     t.num('Bölməni yerinə yetirin.', [a // b], E(str(a), ':', str(b), '=', BOX))
 t.num('Mərtəbələri ayrı-ayrı bölün.', [200, 20, 221], stacked([['600', ':', '3', '=', BOX], ['60', ':', '3', '=', BOX], ['663', ':', '3', '=', BOX]], 52), disp='200, 20, 221')
 t.num('450 kitabı 5 rəfə bərabər düzdülər. Hər rəfdə neçə kitab var?', [90], word(['📚'], ['450', ':', '5', '=', BOX]))
@@ -167,8 +178,8 @@ t.choice('Qisməti 120 olan ifadəni dairəyə alın.', ['360 : 3', '240 : 3', '
 t = T(128, 'Vurma və bölmənin digər üsulları',
       'Vuruğu iki ədədin cəmi və ya fərqi kimi yazıb asan vurmaq olar: 52 · 9 = 450 + 18 = 468, 39 · 6 = 240 − 6 = 234.',
       vstack([expr2(['52', '·', '9', '=', '(', '50', '+', '2', ')', '·', '9', '=', '468'], 44), expr2(['39', '·', '6', '=', '(', '40', '−', '1', ')', '·', '6', '=', '234'], 44)], 12))
-t.num('52 = 50 + 2. Hasili tapın.', [18, 468], E('52', '·', '9', '=', '450', '+', BOX, '=', BOX), disp='18, 468')
-t.num('39 = 40 − 1. Hasili tapın.', [6, 234], E('39', '·', '6', '=', '240', '−', BOX, '=', BOX), disp='6, 234')
+t.num('63 = 60 + 3. Hasili tapın.', [21, 441], E('63', '·', '7', '=', '420', '+', BOX, '=', BOX), disp='21, 441')
+t.num('29 = 30 − 1. Hasili tapın.', [8, 232], E('29', '·', '8', '=', '240', '−', BOX, '=', BOX), disp='8, 232')
 t.num('207 = 200 + 7. Hasili tapın.', [28, 828], E('207', '·', '4', '=', '800', '+', BOX, '=', BOX), disp='28, 828')
 t.num('196 = 200 − 4. Hasili tapın.', [12, 588], E('196', '·', '3', '=', '600', '−', BOX, '=', BOX), disp='12, 588')
 t.num('Hesablayın.', [0], E('10', '·', '30', '·', '0', '=', BOX))
@@ -200,7 +211,7 @@ t = T(130, 'Ədədin hissəsi',
 t.choice('Armudlar meyvələrin hansı hissəsidir? Dairəyə alın.', [F(2, 5), F(3, 5), F(2, 3)], 0, stem=hstack([em('🍐', 70)] * 2 + [em('🍎', 70)] * 3, 6), disp='2/5')
 t.choice('Qırmızı dairələr hansı hissədir? Dairəyə alın.', [F(1, 4), F(1, 3), F(3, 4)], 0, stem=hstack([em('🔴', 70)] + [em('🔵', 70)] * 3, 6), disp='1/4')
 for a, b, n_, sf in [(1, 2, 8, '-in'), (1, 3, 12, '-nin'), (1, 4, 20, '-nin'), (1, 5, 30, '-un')]:
-    t.num('Ədədin hissəsini tapın.', [n_ // b], hstack([txt(str(n_), 64), txt(sf, 34, GREY), F(a, b, 56), txt('hissəsi:', 34, GREY), E(str(n_), ':', str(b), '=', BOX)], 12))
+    t.num('Ədədin hissəsini tapın.', [n_ // b], vstack([hstack([txt(str(n_) + sf, 56, INK), F(a, b, 56), txt('hissəsi', 44, INK)], 12), E(str(n_), ':', str(b), '=', BOX)], 14))
 t.num('18 şarın üçdə biri qırmızıdır. Neçə qırmızı şar var?', [6], word(['🎈'], ['18', ':', '3', '=', BOX]))
 t.num('Sinifdə 24 şagird var. Onların yarısı qızdır. Neçə qız var?', [12], word(['👧', '👦'], ['24', ':', '2', '=', BOX]))
 t.num('10 qələmin beşdə biri göydür. Neçə göy qələm var?', [2], word(['🖊️'], ['10', ':', '5', '=', BOX]))
@@ -210,7 +221,7 @@ t.choice('6-nın yarısı neçədir? Dairəyə alın.', ['3', '2', '12'], 0)
 t = T(131, 'Kəsrlərin müqayisəsi',
       'Məxrəcləri bərabər olan kəsrlərdən surəti böyük olan kəsr böyükdür: 5/6 > 2/6.',
       vstack([hstack([frac_bar(6, 5, 300, 60), F(5, 6, 48)], 16), hstack([frac_bar(6, 2, 300, 60), F(2, 6, 48)], 16)], 12))
-t.sign('Kəsrləri müqayisə edin. Dairəyə >, < və ya = yazın.', [('5/6', '2/6')], ['>'], stem=vstack([frac_bar(6, 5, 300, 56), frac_bar(6, 2, 300, 56)], 10))
+t.sign('Kəsrləri müqayisə edin. Dairəyə >, < və ya = yazın.', [('4/6', '1/6')], ['>'], stem=vstack([frac_bar(6, 4, 300, 56), frac_bar(6, 1, 300, 56)], 10))
 t.sign('Kəsrləri müqayisə edin. Dairəyə işarə yazın.', [('3/7', '4/7')], ['<'], stem=vstack([frac_bar(7, 3, 300, 56), frac_bar(7, 4, 300, 56)], 10))
 t.sign('Kəsrləri müqayisə edin. Dairələrə işarə yazın.', [('2/5', '2/5'), ('7/9', '5/9')], ['=', '>'])
 t.sign('Kəsrləri müqayisə edin. Dairələrə işarə yazın.', [('6/13', '9/13'), ('1/4', '3/4')], ['<', '<'])
@@ -226,7 +237,7 @@ H4 = ('Minliklər', 'Yüzlüklər', 'Onluqlar', 'Təkliklər')
 t = T(132, 'Dördrəqəmli ədədlər',
       '10 yüzlük 1 minlik təşkil edir. Dördrəqəmli ədədlərdə sağdan dördüncü rəqəm minlikləri göstərir: 2 324 = 2 000 + 300 + 20 + 4.',
       vstack([place_table([2, 3, 2, 4], H4), expr2(['2324', '=', '2000', '+', '300', '+', '20', '+', '4'], 46)], 14))
-t.num('Mərtəbə cədvəlinə baxın və ədədi yazın.', [2324], hstack([place_table([2, 3, 2, 4], H4), arrow(), box(200, 100)], 16))
+t.num('Mərtəbə cədvəlinə baxın və ədədi yazın.', [3518], hstack([place_table([3, 5, 1, 8], H4), arrow(), box(200, 100)], 16))
 t.num('Mərtəbə cədvəlinə baxın və ədədi yazın.', [5071], hstack([place_table([5, 0, 7, 1], H4), arrow(), box(200, 100)], 16))
 t.num('Ədədi açıq şəkildə yazın.', [3000, 400, 50, 6], expr2(['3456', '=', BOX, '+', BOX, '+', BOX, '+', BOX], 56), disp='3000 + 400 + 50 + 6')
 t.num('Ədədi açıq şəkildə yazın.', [7000, 80], expr2(['7080', '=', BOX, '+', BOX], 66), disp='7000 + 80')
@@ -241,7 +252,7 @@ t.num('Ən böyük dördrəqəmli ədədi yazın.', [9999], hstack([txt('? ? ? ?
 t = T(133, 'Pullarla hesablamalar',
       '1 manat = 100 qəpik. 2 manat 68 qəpik = 268 qəpik. Hesablamaq üçün manatı qəpiklə ifadə edirik: 268 qəp + 345 qəp = 613 qəp = 6 manat 13 qəpik.',
       vstack([expr2(['1', 'man', '=', '100', 'qəp'], 50), expr2(['2', 'man', '68', 'qəp', '=', '268', 'qəp'], 50)], 12))
-for m, q in [(2, 68), (3, 45), (5, 9)]:
+for m, q in [(4, 72), (3, 45), (5, 9)]:
     t.num('Qəpiklə ifadə edin.', [m * 100 + q], unit_expr([str(m), 'man', str(q), 'qəp', '=', BOX, 'qəp'], 60), disp='%d qəpik' % (m * 100 + q))
 t.num('Manat və qəpiklə ifadə edin: soldan sağa yazın.', [6, 13], unit_expr(['613', 'qəp', '=', BOX, 'man', BOX, 'qəp'], 60), disp='6 man 13 qəp')
 t.num('Manat və qəpiklə ifadə edin: soldan sağa yazın.', [4, 50], unit_expr(['450', 'qəp', '=', BOX, 'man', BOX, 'qəp'], 60), disp='4 man 50 qəp')
@@ -255,11 +266,11 @@ t.choice('Hansı məbləğ 1 manat 50 qəpikdir? Dairəyə alın.', ['150 qəp',
 t = T(134, 'Gəlir, xərc, qazanc',
       'İşləyib və ya satıb əldə edilən pul gəlirdir. Xərclənən pul xərcdir. Gəlirdən xərci çıxanda qazanc qalır: 150 man − 90 man = 60 man.',
       vstack([expr2(['5', '·', '30', 'man', '=', '150', 'man'], 48), expr2(['150', 'man', '−', '90', 'man', '=', '60', 'man'], 48)], 12))
-t.num('Usta hər gün 30 manat qazanır. 5 gündə onun gəliri neçə manat olar?', [150], word(['🧑‍🔧'], ['5', '·', '30', '=', BOX]))
+t.num('Usta hər gün 40 manat qazanır. 6 gündə onun gəliri neçə manat olar?', [240], word(['🧑‍🔧'], ['6', '·', '40', '=', BOX]))
 t.num('Mağaza 24 manatlıq 10 kisə un satdı. Mağazanın gəliri neçə manatdır?', [240], word(['🌾', '🏪'], ['10', '·', '24', '=', BOX]))
 t.num('Usta 1 detalı 2 manata satır. 56 detaldan neçə manat gəlir əldə edər?', [112], word(['⚙️'], ['56', '·', '2', '=', BOX]))
 t.num('Əli usta 1 saata 10 manat alır. 8 saatlıq iş günündə neçə manat qazanar?', [80], word(['🔨'], ['8', '·', '10', '=', BOX]))
-t.num('Satıcının gəliri 150 manat, xərci 90 manatdır. Qazancı neçə manatdır?', [60], word(['💵'], ['150', '−', '90', '=', BOX]))
+t.num('Satıcının gəliri 180 manat, xərci 110 manatdır. Qazancı neçə manatdır?', [70], word(['💵'], ['180', '−', '110', '=', BOX]))
 t.num('Ailənin aylıq gəliri 900 manatdır. Ərzağa 350 manat xərclədilər. Neçə manat qaldı?', [550], word(['🏠', '🛒'], ['900', '−', '350', '=', BOX]))
 t.num('Lalə 3 rəsmi 15 manatdan satdı. Boyalara 20 manat xərcləmişdi. Əvvəl gəliri, sonra qazancı tapın.', [45, 25], vstack([em('🎨', 90), stacked([['3', '·', '15', '=', BOX], ['45', '−', '20', '=', BOX]], 52)], 12), disp='45, 25')
 t.choice('Gəlir 200 manat, xərc 120 manatdır. Qazanc nə qədərdir? Dairəyə alın.', ['80 manat', '320 manat', '120 manat'], 0)
@@ -284,9 +295,9 @@ t = T(136, 'Perimetr və sahə',
       hstack([rect_sides(6, 3, '6 sm', '3 sm', 30), area_grid({(c, r) for c in range(3) for r in range(2)}, 4, 3, 40)], 30))
 t.num('Düzbucaqlının perimetrini tapın.', [18], vstack([rect_sides(6, 3, '6 sm', '3 sm', 28), expr2(['6', '+', '3', '+', '6', '+', '3', '=', BOX], 52)], 10), disp='18 sm')
 t.num('Kvadratın perimetrini tapın.', [20], vstack([rect_sides(4, 4, '5 sm', '5 sm', 30), expr2(['4', '·', '5', '=', BOX], 56)], 10), disp='20 sm')
-t.num('Üçbucağın perimetrini tapın.', [21], hstack([tri(SCAL, ('5 sm', '7 sm', '9 sm'), 170), unit_expr(['=', BOX, 'sm'], 56)], 10), disp='21 sm')
+t.num('Üçbucağın perimetrini tapın.', [21], hstack([tri(SCAL, ('5 sm', '7 sm', '9 sm'), 170), unit_expr(['P', '=', BOX, 'sm'], 56)], 10), disp='21 sm')
 t.num('Beşbucaqlının tərəfləri 5, 6, 3, 4 və 3 sm-dir. Perimetri neçə santimetrdir?', [21], vstack([poly(5, 150, (255, 224, 178)), expr2(['5', '+', '6', '+', '3', '+', '4', '+', '3', '=', BOX], 48)], 10), disp='21 sm')
-t.num('Düzbucaqlının perimetrini tapın.', [22], vstack([rect_sides(8, 3, '8 m', '3 m', 26), unit_expr(['=', BOX, 'm'], 56)], 10), disp='22 m')
+t.num('Düzbucaqlının perimetrini tapın.', [22], vstack([rect_sides(8, 3, '8 m', '3 m', 26), unit_expr(['P', '=', BOX, 'm'], 56)], 10), disp='22 m')
 for cells, cols, rows, a in [({(c, r) for c in range(4) for r in range(2)}, 5, 3, 8), ({(0, 0), (1, 0), (2, 0), (0, 1), (1, 1), (0, 2)}, 4, 3, 6), ({(c, r) for c in range(3) for r in range(3)}, 4, 4, 9)]:
     t.num('Fiqurun sahəsi neçə kvadrat xanadır?', [a], hstack([area_grid(cells, cols, rows, 42), arrow(), box()], 16), disp='%d xana' % a)
 t.choice('Hansı fiqurun sahəsi böyükdür? Dairəyə alın.', [area_grid({(0, 0), (1, 0), (2, 0), (0, 1)}, 3, 2, 36), area_grid({(0, 0), (1, 0), (0, 1), (1, 1), (2, 1), (2, 0)}, 3, 2, 36)], 1, disp='2-ci fiqur (6 xana)')
@@ -309,7 +320,7 @@ t.choice('Hansı çox ağırdır? Dairəyə alın.', ['1 t', '100 kq', '1000 q']
 t = T(138, 'Tutum',
       'Kiçik qabların tutumunu millilitrlə ölçürük: 1 l = 1000 ml. Yarım litr 500 ml-dir. 2 l 500 ml = 2500 ml.',
       vstack([unit_expr(['1', 'l', '=', '1000', 'ml'], 52), unit_expr(['2', 'l', '500', 'ml', '=', '2500', 'ml'], 52)], 12))
-for toks, v, d_ in [(['3', 'l', '=', BOX, 'ml'], 3000, '3000 ml'), (['2', 'l', '500', 'ml', '=', BOX, 'ml'], 2500, '2500 ml'), (['1', 'l', '200', 'ml', '=', BOX, 'ml'], 1200, '1200 ml')]:
+for toks, v, d_ in [(['3', 'l', '=', BOX, 'ml'], 3000, '3000 ml'), (['2', 'l', '300', 'ml', '=', BOX, 'ml'], 2300, '2300 ml'), (['1', 'l', '200', 'ml', '=', BOX, 'ml'], 1200, '1200 ml')]:
     t.num('Millilitrlə ifadə edin.', [v], unit_expr(toks, 58), disp=d_)
 t.num('Litr və millilitrlə ifadə edin: soldan sağa yazın.', [4, 750], unit_expr(['4750', 'ml', '=', BOX, 'l', BOX, 'ml'], 56), disp='4 l 750 ml')
 t.num('Yarım litr neçə millilitrdir?', [500], unit_expr(['yarım', 'l', '=', BOX, 'ml'], 60), disp='500 ml')
@@ -328,7 +339,7 @@ t.num('Rəqəmsal saat neçəni göstərir? Saatı və dəqiqəni soldan sağa y
 t.choice('13:00 günün hansı yarısıdır? Dairəyə alın.', ['Günortadan sonra', 'Günortaya qədər'], 0, stem=digital('13:00', 64))
 t.choice('Saat 3 tamamdır (günortadan sonra). Rəqəmsal saatda necə görünür? Dairəyə alın.', ['15:00', '03:00', '13:00'], 0)
 t.num('1 saat neçə dəqiqədir?', [60], unit_expr(['1', 'saat', '=', BOX, 'dəq'], 60), disp='60 dəq')
-t.num('Dərs 9:00-da başladı və 45 dəqiqə davam etdi. Dərs neçədə bitdi? Saatı və dəqiqəni yazın.', [9, 45], hstack([digital('09:00', 56), arrow(), box(), txt(':', 56), box()], 12), disp='9:45')
+t.num('Dərs 9:00-da başladı və 45 dəqiqə davam etdi. Dərs neçədə bitdi? Saatı və dəqiqəni yazın.', [9, 45], hstack([digital('09:00', 56), vstack([txt('+45 dəq', 34, BLUE), arrow()], 2), box(), txt(':', 56), box()], 12), disp='9:45')
 t.num('Film 18:30-da başladı, 20:00-da bitdi. Film neçə dəqiqə davam etdi?', [90], vstack([hstack([digital('18:30', 50), arrow(), digital('20:00', 50)], 12), unit_expr([BOX, 'dəq'], 56)], 12), disp='90 dəqiqə')
 t.num('Saat neçə tamamdır?', [4], hstack([clock(4, 200), arrow(), box()], 16), disp='saat 4')
 t.num('Uzun əqrəb 3-ün üstündədir. Saat 11-ə neçə dəqiqə işləyib?', [15], hstack([clock(10, 200, 15), arrow(), box(), txt('dəq', 40, BLUE)], 16), disp='15 dəqiqə')

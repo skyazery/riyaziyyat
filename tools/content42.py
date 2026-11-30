@@ -152,9 +152,9 @@ def stack(hs, a=56, col=(255, 183, 77)):
 def box3d(a, b, c, unit=26, col=(144, 202, 249), labels=None):
     """düzbucaqlı paralelepiped; a uzunluq, b en (dərinlik), c hündürlük"""
     k = 0.5
-    W, H = a * unit + b * unit * k + 200, c * unit + b * unit * k + 70
+    W, H = a * unit + b * unit * k + 360, c * unit + b * unit * k + 140
     im, d = vec(int(W), int(H))
-    X, Y = 110, H - 40
+    X, Y = 170, H - 70
     fr_ = [(X, Y), (X + a * unit, Y), (X + a * unit, Y - c * unit), (X, Y - c * unit)]
     dx, dy = b * unit * k, -b * unit * k
     top_ = [fr_[3], fr_[2], (fr_[2][0] + dx, fr_[2][1] + dy), (fr_[3][0] + dx, fr_[3][1] + dy)]
@@ -166,7 +166,7 @@ def box3d(a, b, c, unit=26, col=(144, 202, 249), labels=None):
         d.text(((X + a * unit / 2) * S, (Y + 22) * S), la, font=font(28 * S), fill=INK, anchor='mm')
         d.text(((fr_[1][0] + dx / 2 + 26) * S, (Y + dy / 2 + 4) * S), lb, font=font(28 * S), fill=INK, anchor='lm')
         d.text(((X - 10) * S, (Y - c * unit / 2) * S), lc, font=font(28 * S), fill=INK, anchor='rm')
-    return done(im)
+    return trim(done(im))
 
 
 def U(val, unit_, size=60):
@@ -197,8 +197,8 @@ t.choice('Rənglənmiş hissələr bərabərdirmi? Dairəyə alın.', ['Bəli', 
 t = T(172, 'Kəsrlərin müqayisəsi',
       'Məxrəcləri eyni olan kəsrlərdən surəti böyük olan kəsr böyükdür: 5/8 > 3/8. Surətləri eyni olan kəsrlərdən məxrəci kiçik olan kəsr böyükdür: 1/3 > 1/5.',
       vstack([FX((5, 8), '>', (3, 8)), FX((1, 3), '>', (1, 5))], 16))
-t.sign('Kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('5/8', '3/8'), ('2/9', '7/9')], ['>', '<'])
-t.sign('Kəsrləri müqayisə edin. Dairələrə işarə yazın.', [('1/3', '1/5'), ('3/4', '3/7')], ['>', '>'])
+t.sign('Kəsrləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('4/7', '6/7'), ('2/9', '7/9')], ['<', '<'])
+t.sign('Kəsrləri müqayisə edin. Dairələrə işarə yazın.', [('1/4', '1/6'), ('3/4', '3/7')], ['>', '>'])
 t.sign('Kəsrləri müqayisə edin. Dairələrə işarə yazın.', [('1/2', '2/4'), ('2/10', '1/10')], ['=', '>'])
 t.choice('Ən böyük kəsri dairəyə alın.', ['3/10', '7/10', '5/10'], 1)
 t.choice('Ən kiçik kəsri dairəyə alın.', ['1/2', '1/6', '1/4'], 1)
@@ -212,7 +212,7 @@ t.sign('Kəsri 1 ilə müqayisə edin. Dairələrə işarə yazın.', [('7/7', '
 t = T(173, 'Məxrəcləri bərabər olan kəsrlərin toplanması və çıxılması',
       'Məxrəcləri eyni olan kəsrləri topladıqda surətləri toplayır, çıxdıqda isə surətləri çıxırıq. Məxrəc dəyişmir: 2/7 + 3/7 = 5/7, 5/9 − 2/9 = 3/9.',
       vstack([FX((2, 7), '+', (3, 7), '=', (5, 7)), FX((5, 9), '−', (2, 9), '=', (3, 9))], 16))
-for toks, ans in [(((2, 7), '+', (3, 7), '=', (BOX, 7)), 5), (((1, 5), '+', (3, 5), '=', (BOX, 5)), 4), (((5, 9), '−', (2, 9), '=', (BOX, 9)), 3),
+for toks, ans in [(((1, 7), '+', (4, 7), '=', (BOX, 7)), 5), (((1, 5), '+', (3, 5), '=', (BOX, 5)), 4), (((8, 9), '−', (3, 9), '=', (BOX, 9)), 5),
                   (((7, 10), '−', (4, 10), '=', (BOX, 10)), 3), (((3, 8), '+', (4, 8), '=', (BOX, 8)), 7), ((1, '−', (3, 8), '=', (BOX, 8)), 5),
                   (((4, 12), '+', (5, 12), '+', (2, 12), '=', (BOX, 12)), 11)]:
     t.num('Hesablayın. Boş xanaya surəti yazın.', [ans], FX(*toks, size=60))
@@ -228,7 +228,7 @@ t.choice('Şəkilə uyğun qarışıq ədəd hansıdır? Dairəyə alın.', [mix
 t.choice('Şəkilə uyğun qarışıq ədəd hansıdır? Dairəyə alın.', [mixed(1, 1, 4), mixed(1, 3, 4), mixed(2, 3, 4)], 1, stem=hstack([frac_circle(4, 4, 150), frac_circle(4, 3, 150)], 20))
 t.num('Qarışıq ədədin tam hissəsini yazın.', [3], hstack([mixed(3, 1, 2, 70), arrow(), box()], 14))
 t.num('Qarışıq ədədin kəsr hissəsinin surətini yazın.', [2], hstack([mixed(5, 2, 3, 70), arrow(), box()], 14))
-t.num('Boş xanaya uyğun ədədi yazın.', [2], FX((1, 2, 7), '=', 1, '+', (BOX, 7), size=64))
+t.num('Boş xanaya uyğun ədədi yazın.', [3], FX((2, 3, 5), '=', 2, '+', (BOX, 5), size=64))
 t.num('Boş xanaya uyğun ədədi yazın.', [8], FX(2, '=', (BOX, 4), size=64))
 t.num('Qarışıq ədədi kəsr şəklində yazın. Boş xanaya surəti yazın.', [7], FX((1, 3, 4), '=', (BOX, 4), size=64))
 t.num('Kəsri qarışıq ədəd şəklində yazın. Boş xanaya kəsr hissəsinin surətini yazın.', [1], FX((9, 4), '=', (2, BOX, 4), size=64) if False else hstack([fr(9, 4, 64), txt('=', 72, BLUE), txt('2', 80, INK), fr(BOX, 4, 64)], 14))
@@ -239,13 +239,13 @@ t.choice('Ən böyük ədədi dairəyə alın.', [mixed(1, 1, 3), mixed(2, 1, 5)
 t = T(175, 'Onluq kəsrlər',
       'Məxrəci 10 və 100 olan kəsrləri onluq kəsr şəklində yazmaq olar: 1/10 = 0,1; 4/10 = 0,4; 2 3/10 = 2,3. Tam hissədən sonra vergül qoyulur. Vergüldən sonra birinci mərtəbə ondabirlər, ikinci mərtəbə yüzdəbirlər mərtəbəsidir.',
       vstack([FX((4, 10), '=', '0,4'), FX((2, 3, 10), '=', '2,3'), tenths(4)], 14))
-for a_, b_, w_, ans in [(3, 10, 0, [0, 3]), (7, 10, 0, [0, 7]), (3, 10, 2, [2, 3]), (2, 10, 1, [1, 2])]:
+for a_, b_, w_, ans in [(3, 10, 0, [0, 3]), (7, 10, 0, [0, 7]), (9, 10, 2, [2, 9]), (2, 10, 1, [1, 2])]:
     stem = hstack([fr(a_, b_, 64) if not w_ else mixed(w_, a_, b_, 64), txt('=', 72, BLUE), DEC('BOX2')], 14)
     numsep(t, 'Onluq kəsr şəklində yazın: vergüldən əvvəl tam hissəni, sonra ondabirləri yazın.', ans, stem, ',', disp='%d,%d' % tuple(ans))
-t.num('Boş xanaya uyğun ədədi yazın.', [4], hstack([txt('0,4', 72), txt('=', 72, BLUE), fr(BOX, 10, 64)], 14))
+t.num('Boş xanaya uyğun ədədi yazın.', [8], hstack([txt('0,8', 72), txt('=', 72, BLUE), fr(BOX, 10, 64)], 14))
 t.num('Boş xanaya uyğun ədədi yazın.', [25], hstack([txt('0,25', 72), txt('=', 72, BLUE), fr(BOX, 100, 64)], 14))
 numsep(t, 'Şəkildə rənglənmiş hissəni onluq kəsrlə yazın.', [0, 6], vstack([tenths(6), DEC('BOX2')], 16), ',', disp='0,6')
-t.choice('«İki tam onda üç» necə yazılır? Dairəyə alın.', ['2,3', '3,2', '20,3'], 0)
+t.choice('«Üç tam onda beş» necə yazılır? Dairəyə alın.', ['3,5', '5,3', '30,5'], 0)
 t.num('1 ədədində neçə dənə 0,1 var?', [10], hstack([txt('1 = □ · 0,1', 64).copy() if False else txt('1', 72, INK), txt('=', 72, BLUE), box(), txt('· 0,1', 64, INK)], 14))
 t.choice('3,7 ədədində 7 rəqəmi hansı mərtəbədədir? Dairəyə alın.', ['Ondabirlər', 'Təkliklər', 'Yüzdəbirlər'], 0, stem=hstack([txt('3,', 90), txt('7', 90, RED)], 0))
 
@@ -253,8 +253,8 @@ t.choice('3,7 ədədində 7 rəqəmi hansı mərtəbədədir? Dairəyə alın.',
 t = T(176, 'Onluq kəsrlərin müqayisəsi',
       'Onluq kəsrləri müqayisə edərkən əvvəlcə tam hissələri, onlar bərabər olduqda ondabirləri, sonra yüzdəbirləri müqayisə edirik: 2,5 > 1,9; 0,7 > 0,4; 3,45 < 3,48.',
       vstack([DEC('2,5', '>', '1,9'), DEC('0,7', '>', '0,4'), DEC('3,45', '<', '3,48')], 12))
-t.sign('Ədədləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('2,5', '1,9'), ('0,7', '0,4')], ['>', '>'])
-t.sign('Ədədləri müqayisə edin. Dairələrə işarə yazın.', [('3,45', '3,48'), ('0,5', '0,50')], ['<', '='])
+t.sign('Ədədləri müqayisə edin. Dairələrə >, < və ya = yazın.', [('1,8', '2,1'), ('0,6', '0,3')], ['<', '>'])
+t.sign('Ədədləri müqayisə edin. Dairələrə işarə yazın.', [('2,67', '2,61'), ('0,5', '0,50')], ['>', '='])
 t.sign('Ədədləri müqayisə edin. Dairələrə işarə yazın.', [('1,2', '1,02'), ('4,3', '4,6')], ['>', '<'])
 t.choice('Ən böyük ədədi dairəyə alın.', ['0,8', '0,35', '0,6'], 0)
 t.choice('Ən kiçik ədədi dairəyə alın.', ['2,1', '1,9', '2,05'], 1)
@@ -268,7 +268,7 @@ t.choice('Ən böyük ədədi dairəyə alın.', ['5,07', '5,7', '5,17'], 1)
 t = T(177, 'Onluq kəsrlərin toplanması və çıxılması',
       'Onluq kəsrləri alt-alta toplayanda və ya çıxanda vergülü vergülün altında yazır və natural ədədlər kimi hesablayırıq. Cavabda vergülü eyni yerdə qoyuruq: 2,4 + 1,3 = 3,7; 5,6 − 2,3 = 3,3.',
       vstack([DEC('2,4', '+', '1,3', '=', '3,7'), DEC('5,6', '−', '2,3', '=', '3,3')], 14))
-for a_, op, b_, ans in [('2,4', '+', '1,3', [3, 7]), ('0,5', '+', '0,3', [0, 8]), ('1,6', '+', '2,3', [3, 9]), ('4,8', '−', '1,5', [3, 3]),
+for a_, op, b_, ans in [('3,2', '+', '1,4', [4, 6]), ('0,5', '+', '0,3', [0, 8]), ('1,6', '+', '2,3', [3, 9]), ('4,8', '−', '1,5', [3, 3]),
                         ('6,9', '−', '2,4', [4, 5]), ('3,7', '+', '1,5', [5, 2]), ('5,2', '−', '1,8', [3, 4]), ('12,5', '+', '7,3', [19, 8])]:
     numsep(t, 'Hesablayın. Vergüldən əvvəl tam hissəni, sonra ondabirləri yazın.', ans, DEC(a_, op, b_, '=', 'BOX2'), ',', disp='%d,%d' % tuple(ans))
 numsep(t, 'Lalə 1,5 kq alma və 2,3 kq armud aldı. Cəmi neçə kiloqram meyvə aldı?', [3, 8], vstack([hstack([em('🍎', 80), em('🍐', 80)], 10), DEC('1,5', '+', '2,3', '=', 'BOX2')], 14), ',', disp='3,8')
@@ -278,7 +278,7 @@ numsep(t, 'Lent 4,5 m idi. Ondan 1,2 m kəsdilər. Neçə metr qaldı?', [3, 3],
 t = T(178, 'Pullar və onluq kəsrlər',
       '1 manat 100 qəpikdir. Qəpikləri manatla onluq kəsr şəklində yazmaq olar: 50 qəpik = 0,50 manat; 2 manat 35 qəpik = 2,35 manat.',
       vstack([txt('1 manat = 100 qəpik', 54, BLUE), txt('2 man 35 qəp = 2,35 man', 54, INK)], 14))
-numsep(t, 'Manatla onluq kəsr şəklində yazın: vergüldən əvvəl manatı, sonra qəpiyi yazın.', [2, 35], hstack([txt('2 man 35 qəp', 56), txt('=', 64, BLUE), DEC('BOX2'), txt('man', 46, GREY)], 12), ',', disp='2,35')
+numsep(t, 'Manatla onluq kəsr şəklində yazın: vergüldən əvvəl manatı, sonra qəpiyi yazın.', [3, 15], hstack([txt('3 man 15 qəp', 56), txt('=', 64, BLUE), DEC('BOX2'), txt('man', 46, GREY)], 12), ',', disp='3,15')
 numsep(t, 'Manatla onluq kəsr şəklində yazın.', [5, 80], hstack([txt('5 man 80 qəp', 56), txt('=', 64, BLUE), DEC('BOX2'), txt('man', 46, GREY)], 12), ',', disp='5,80')
 numsep(t, 'Manatla onluq kəsr şəklində yazın.', [7, 25], hstack([txt('7 man 25 qəp', 56), txt('=', 64, BLUE), DEC('BOX2'), txt('man', 46, GREY)], 12), ',', disp='7,25')
 t.num('Boş xanaya uyğun ədədi yazın.', [45], hstack([txt('3,45 man = 3 man', 56), box(), txt('qəp', 46, GREY)], 12))
@@ -293,11 +293,11 @@ t.choice('Dəftər 0,80 manatdır. Bu neçə qəpikdir? Dairəyə alın.', ['80'
 t = T(179, 'Pullarla hesablamalar',
       'Pullarla hesablamada manatı manata, qəpiyi qəpiyə toplayırıq. 100 qəpik yığılanda onu 1 manata çeviririk: 2 man 60 qəp + 1 man 70 qəp = 4 man 30 qəp.',
       vstack([txt('2 man 60 qəp + 1 man 70 qəp', 48), txt('= 4 man 30 qəp', 48, BLUE)], 10))
-t.num('Toplayın. Soldan sağa manatı və qəpiyi yazın.', [4, 30], vstack([txt('2 man 60 qəp + 1 man 70 qəp =', 46), hstack([box(), txt('man', 40, GREY), box(), txt('qəp', 40, GREY)], 10)], 12), disp='4 manat 30 qəpik')
+t.num('Toplayın. Soldan sağa manatı və qəpiyi yazın.', [5, 20], vstack([txt('3 man 40 qəp + 1 man 80 qəp =', 46), hstack([box(), txt('man', 40, GREY), box(), txt('qəp', 40, GREY)], 10)], 12), disp='5 manat 20 qəpik')
 numsep(t, 'Hesablayın.', [5, 75], DEC('3,40', '+', '2,35', '=', 'BOX2'), ',', disp='5,75')
 numsep(t, 'Hesablayın.', [3, 75], DEC('5,00', '−', '1,25', '=', 'BOX2'), ',', disp='3,75')
 t.num('Bir çörək 0,60 manatdır. 3 çörək neçə qəpikdir?', [180], vstack([em('🍞', 90), hstack([txt('60 qəp · 3 =', 56), box(150, 90), txt('qəp', 40, GREY)], 10)], 12))
-t.num('Lalə 10 manat verib 6,50 manatlıq kitab aldı. Ona nə qədər qalıq qaytarıldı? Soldan sağa yazın.', [3, 50], vstack([em('📗', 90), hstack([box(), txt('man', 40, GREY), box(), txt('qəp', 40, GREY)], 10)], 12), disp='3 manat 50 qəpik')
+t.num('Lalə 10 manat verib 6,50 manatlıq kitab aldı. Ona nə qədər qalıq qaytarıldı? Soldan sağa yazın.', [3, 50], vstack([hstack([em('📗', 90), txt('6,50 man', 50, BLUE)], 10), txt('10 man − 6,50 man =', 46), hstack([box(), txt('man', 40, GREY), box(), txt('qəp', 40, GREY)], 10)], 12), disp='3 manat 50 qəpik')
 t.num('Dəftər 1,20 manat, qələm 0,80 manatdır. Birlikdə neçə manatdır?', [2], vstack([hstack([em('📓', 80), em('🖊️', 80)], 10), hstack([txt('1,20 + 0,80 =', 56), box(), txt('man', 40, GREY)], 10)], 12))
 t.num('2 kq alma 3,60 manatdır. 1 kq alma neçə qəpikdir?', [180], vstack([em('🍎', 90), hstack([txt('360 qəp : 2 =', 56), box(150, 90), txt('qəp', 40, GREY)], 10)], 12))
 t.choice('Samirin 15 manatı var. O, hansını ala bilər? Dairəyə alın.', ['Top', 'Kitab', 'Oyuncaq'], 0, stem=tab([['Top', '12,50 man'], ['Kitab', '16,20 man'], ['Oyuncaq', '15,90 man']], 32))
@@ -396,16 +396,16 @@ t = T(186, 'Zaman',
       vstack([txt('1 sutka = 24 saat', 50, BLUE), txt('1 saat = 60 dəq', 50, BLUE), txt('1 dəq = 60 san', 50, BLUE)], 10))
 for left, ru, ans in [('2 saat', 'dəq', 120), ('3 dəq', 'san', 180), ('2 sutka', 'saat', 48), ('1 saat 15 dəq', 'dəq', 75), ('3 il', 'ay', 36), ('180 dəq', 'saat', 3)]:
     t.num('Boş xanaya uyğun ədədi yazın.', [ans], conv(left, ru))
-numsep(t, 'Dərs saat 8:30-da başladı və 45 dəqiqə davam etdi. Dərs saat neçədə bitdi? Saatı və dəqiqəni yazın.', [9, 15], vstack([digital('08:30'), hstack([box(), txt(':', 70, INK), box()], 6)], 14), ':', disp='09:15')
+numsep(t, 'Dərs saat 8:30-da başladı və 45 dəqiqə davam etdi. Dərs saat neçədə bitdi? Saatı və dəqiqəni yazın.', [9, 15], vstack([hstack([digital('08:30'), txt('+ 45 dəq', 48, BLUE)], 14), hstack([box(), txt(':', 70, INK), box()], 6)], 14), ':', disp='09:15')
 t.num('Film saat 19:00-da başladı və 20:40-da bitdi. Film neçə dəqiqə çəkdi?', [100], vstack([hstack([digital('19:00', 56), arrow(), digital('20:40', 56)], 12), hstack([box(), txt('dəq', 46, GREY)], 10)], 12))
 t.choice('Ən uzun vaxtı dairəyə alın.', ['2 saat', '100 dəqiqə', '1 saat 50 dəqiqə'], 0)
-t.num('2 həftə neçə gündür?', [14], hstack([em('📅', 100), txt('7 · 2 =', 60), box()], 12))
+t.num('2 həftə neçə gündür?', [14], vstack([txt('1 həftə = 7 gün', 50, BLUE), hstack([txt('7 · 2 =', 60), box()], 12)], 14))
 
 # ============================================================ 187
 t = T(187, 'Sürət',
       'Sürət vahid zamanda qət olunan yoldur. Yolu tapmaq üçün sürəti zamana vururuq: 60 km/saat · 3 saat = 180 km. Sürəti tapmaq üçün yolu zamana, zamanı tapmaq üçün isə yolu sürətə bölürük.',
       vstack([em('🚗', 90), txt('60 km/saat · 3 saat = 180 km', 46, BLUE)], 10))
-t.num('Avtomobilin sürəti 60 km/saatdır. 3 saatda neçə kilometr yol gedər?', [180], vstack([em('🚗', 90), hstack([txt('60 · 3 =', 60), box(), txt('km', 46, GREY)], 10)], 12))
+t.num('Avtomobilin sürəti 70 km/saatdır. 4 saatda neçə kilometr yol gedər?', [280], vstack([em('🚗', 90), hstack([txt('70 · 4 =', 60), box(), txt('km', 46, GREY)], 10)], 12))
 t.num('Avtobusun sürəti 80 km/saatdır. 2 saatda neçə kilometr yol gedər?', [160], vstack([em('🚌', 90), hstack([txt('80 · 2 =', 60), box(), txt('km', 46, GREY)], 10)], 12))
 t.num('Maşın 4 saatda 240 km yol getdi. Onun sürəti neçə km/saatdır?', [60], vstack([em('🚙', 90), hstack([txt('240 : 4 =', 60), box(), txt('km/saat', 40, GREY)], 10)], 12))
 t.num('Qatarın sürəti 100 km/saatdır. O, 300 km yolu neçə saata gedər?', [3], vstack([em('🚆', 90), hstack([txt('300 : 100 =', 60), box(), txt('saat', 40, GREY)], 10)], 12))
