@@ -53,6 +53,12 @@ def front(suf):
     return suf.translate(str.maketrans('aıou', 'əiöü'))
 
 
+def km_word(s):
+    """«km» hərflə (ke-em) yox, «kilometr» kimi oxunsun: 340 km → 340 kilometr, km-dir → kilometrdir"""
+    s = re.sub(r'\bkm/saat(\w*)', lambda m: 'kilometr saatda' + m.group(1), s)
+    return re.sub(r'\bkm\b(?:-(\w+))?', lambda m: 'kilometr' + (m.group(1) or ''), s)
+
+
 def speakable(t):
     s = t
     s = s.replace('>, < və ya =', 'böyükdür, kiçikdir və ya bərabərdir işarəsini')
@@ -70,7 +76,8 @@ def speakable(t):
     s = re.sub(r'(\d+),(\d\d) manat(\w*)', lambda m: (('%s manat %s qəpik' % (m.group(1), int(m.group(2)))) if m.group(1) != '0' else '%d qəpik' % int(m.group(2))) + front(m.group(3)), s)
     s = re.sub(r'neçə km/saat(\w*)', lambda m: 'saatda neçə kilometr' + front(m.group(1)), s)
     s = re.sub(r'(\d+(?:,\d+)?)%(?:-(\w+))?', lambda m: m.group(1) + ' faiz' + front(re.sub(r'^[nsy](?=[aəıiouöüe])', '', m.group(2) or '')), s)  # 15%-i → 15 faizi
-    s = re.sub(r'(\d+) km/saat(\w*)', lambda m: 'saatda %s kilometr' % m.group(1) + front(m.group(2)), s)
+    s = re.sub(r'(\([^)]*\)|[\dx]+) km/saat(\w*)', lambda m: 'saatda %s kilometr' % m.group(1) + front(m.group(2)), s)
+    s = km_word(s)
     s = re.sub(r'kv\. sm', 'kvadrat santimetr', s)
     s = re.sub(r'kv\. m\b', 'kvadrat metr', s)
     s = re.sub(r'\((\d+); (\d+)\)', r'\1 və \2', s)
@@ -90,5 +97,5 @@ def speakable(t):
 
 if __name__ == '__main__':
     for x in ['2/3 = 4/6, 9/12 = 3/4.', 'Lalə tortun 2/6 hissəsini yedi.', '1 2/7 = 1 + 2/7', '2,5 > 1,9; 3,45 < 3,48', 'Dəftər 0,80 manatdır.', '1,20 manat',
-              'Avtomobilin sürəti 60 km/saatdır.', 'neçə km/saatdır?', '90°-dir, 60°-lik', 'A (3; 2) nöqtəsi', 'Dərs 08:30-da', 'Saat 3:00-da', '48 kv. sm', '(17 − 35 : 5) · 4 + 15 = 55', 'Dairələrə >, < və ya = yazın.']:
+              'Avtomobilin sürəti 60 km/saatdır.', 'neçə km/saatdır?', 'Bu ədəd 363 300 km-dir.', 'Avtobus 340 km yol getməlidir.', 'Velosipedçi 3 saat x km/saat, sonra 2 saat (x + 2) km/saat sürətlə getdi.', '1 km 780 m', '20 km²', '90°-dir, 60°-lik', 'A (3; 2) nöqtəsi', 'Dərs 08:30-da', 'Saat 3:00-da', '48 kv. sm', '(17 − 35 : 5) · 4 + 15 = 55', 'Dairələrə >, < və ya = yazın.']:
         print(x, '→', speakable(x))
